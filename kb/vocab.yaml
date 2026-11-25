@@ -1,7 +1,7 @@
 # Từ vựng chung cho kb/ và journey/ — BẢN KHOÁ sau lô 1 (15/11/2026, duyệt bởi "me").
 # check.py dùng file này để kiểm. Thêm giá trị mới ở đây (kèm giải thích) trước khi dùng; lô 2 chỉ được đề xuất qua `other` + tactic_note.
 
-channel_slug: [starter-story, starter-story-build, superwall, jason-lee]   # jason-lee: kênh lẻ user thêm 15/11 (transcript ở youtube-other/)
+channel_slug: [starter-story, starter-story-build, superwall, jason-lee, alex-slater]   # kênh lẻ user thêm (transcript ở youtube-other/): jason-lee 15/11, alex-slater 20/11
 kind: [founder_case, expert_talk, host_essay]
 depth: [full, mention]
 evidence: [measured, claimed, opinion]

@@ -1,0 +1,1477 @@
+[
+  {
+    "text": "All right. What is going on, nerds?",
+    "start": 0,
+    "duration": 2
+  },
+  {
+    "text": "Figured I would make this video so you can see what actual business owners use AI for. You're probably used to watching all of these YouTubers talk about",
+    "start": 2,
+    "duration": 8
+  },
+  {
+    "text": "different features and are saying that chat GPT just crush cloud or vice versa.",
+    "start": 10,
+    "duration": 5
+  },
+  {
+    "text": "Well, you probably don't get a chance to [music] watch what actual business owners are actually building with AI. So today I wanted to give you an inside look inside [music] my actual AI",
+    "start": 15,
+    "duration": 8
+  },
+  {
+    "text": "sessions and show you all of the things that I'm actually using AI to build and all of the shortcuts, all of [music] the tricks that I'm using to make myself",
+    "start": 23,
+    "duration": 8
+  },
+  {
+    "text": "more efficient, save credits, and actually [music] build things that make me money. I am not your average AI content creator or YouTuber. I'm",
+    "start": 31,
+    "duration": 8
+  },
+  {
+    "text": "actually building real businesses. And this is how I do it. So I'm going to give you an inside look inside of my computer. This is the first time I've ever done any video like this. So please let me know if you enjoy this format.",
+    "start": 39,
+    "duration": 10
+  },
+  {
+    "text": "It's very informal. [music] I don't have a script and I don't have an out. I'm just going to show you what I'm actually doing in my day-to-day. So, let's go inside of my computer and let's",
+    "start": 49,
+    "duration": 8
+  },
+  {
+    "text": "get started. All right. So, a couple things you need to know as you're looking at my screen right now. One, I've got a gigantic monitor where there's just no way to show you the",
+    "start": 57,
+    "duration": 8
+  },
+  {
+    "text": "entire thing. So, right now you can see about the right half. I usually keep all of my cloud code sessions on the right half of this monitor. And the second thing you need to know is this is not",
+    "start": 65,
+    "duration": 9
+  },
+  {
+    "text": "the clawed app. We are not in the web app. So, if you're brand new to AI and looking at this scares you, then you should probably skip this video. Go back",
+    "start": 74,
+    "duration": 8
+  },
+  {
+    "text": "and watch my introduction to Claude Code. It's a full 1 hour beginner's video. But if you're deep in the weeds like me, I think you are going to get a",
+    "start": 82,
+    "duration": 7
+  },
+  {
+    "text": "kick out of this. Now, hopefully there's nothing sensitive on the screen. If there is, I'm going to ask my video team to blur some things. But this is literally just a snapshot of what I'm",
+    "start": 89,
+    "duration": 8
+  },
+  {
+    "text": "doing right now. [music] I'm going to walk you through all of the different things that I'm building right now with Claude Code, how I'm using the different models to save credits, some of my",
+    "start": 97,
+    "duration": 7
+  },
+  {
+    "text": "shortcuts, and how I organize my thoughts and actually think through using AI. And I promise you, you're going to get some ideas, and hopefully this will make you better. Also, I would",
+    "start": 104,
+    "duration": 9
+  },
+  {
+    "text": "love your help. So, this is me asking for your help. If you're a nerd and you're deep in the weeds like me and you see a way that I can optimize or I can",
+    "start": 113,
+    "duration": 7
+  },
+  {
+    "text": "be more efficient and I can be more better with my AI use, please leave it in the comments. I want to know. I also want to get better. Now, let me show you what I'm working on. So, the first thing",
+    "start": 120,
+    "duration": 8
+  },
+  {
+    "text": "you might notice is we've got three different terminal sessions open. Each of these terminals is split into multiple sessions. So, why is this",
+    "start": 128,
+    "duration": 7
+  },
+  {
+    "text": "important? Each of these inbox insiders, web designer, [music] consulty, these are all essentially different apps and I keep them isolated in different terminal",
+    "start": 135,
+    "duration": 9
+  },
+  {
+    "text": "sessions, different projects, different folders on my computer. These are completely isolated softwares, different websites that you log in and go into.",
+    "start": 144,
+    "duration": 7
+  },
+  {
+    "text": "They all serve different purposes and do different things. This is my mailbox app, my web designer. This is actually like my lead genenj.com",
+    "start": 151,
+    "duration": 7
+  },
+  {
+    "text": "which also serves as a lot of other purposes such as sales tracking and all of my websites and AB testing. And then down here is consulting my software",
+    "start": 158,
+    "duration": 8
+  },
+  {
+    "text": "product. So obviously I've got a lot of sessions here. The other thing that you'll notice is each project each of these terminal windows is split into",
+    "start": 166,
+    "duration": 8
+  },
+  {
+    "text": "multiple different sessions. So these are all working on different features in one app all at the same time. And then you'll look at each of these sessions",
+    "start": 174,
+    "duration": 8
+  },
+  {
+    "text": "and you can see on the top here what it's actually working on. [music] So fix credit bypass limit. I'm actually adding some guardrails. Widget updates feed",
+    "start": 182,
+    "duration": 7
+  },
+  {
+    "text": "rebuild. So I'm actually rebuilding our support widget so it looks more like intercom and has more functionality.",
+    "start": 189,
+    "duration": 6
+  },
+  {
+    "text": "Refreshing our roadmap and then refreshing our onboarding and intake process up here in the inbox insiders.",
+    "start": 195,
+    "duration": 6
+  },
+  {
+    "text": "I'm doing a public updates and change log. And where we're stuck here now, it's actually using kit.com to do our email. So let me open up my window here.",
+    "start": 201,
+    "duration": 8
+  },
+  {
+    "text": "It actually added all of the contacts to this kit campaign and it drafted this email inside of Kit. I'm reviewing it. I haven't sent it yet. We use AI. We use",
+    "start": 209,
+    "duration": 9
+  },
+  {
+    "text": "Cloud Code to manage all of our email marketing both in Kit and in GoHigh Lee.",
+    "start": 218,
+    "duration": 4
+  },
+  {
+    "text": "But we use Kit because it's got stronger deliverability with our IP addresses.",
+    "start": 222,
+    "duration": 4
+  },
+  {
+    "text": "Now, we're not only using Cloud Code to build features, we're also using it as a co-pilot to manage [music] lots of different things going on inside of our business, which is what you see here.",
+    "start": 226,
+    "duration": 9
+  },
+  {
+    "text": "Cloud Code has access to all of our backend database. So it knows all of our customers, their domains, their mailboxes. So a lot of times I use it to",
+    "start": 235,
+    "duration": 8
+  },
+  {
+    "text": "check if there's any mismatches, any cancellations and process those. And I do that all within cloud code. Now over here in our web designer, we're actually",
+    "start": 243,
+    "duration": 7
+  },
+  {
+    "text": "building hyperargeted landing pages per industry. Let me show you what that looks like. So one of my big marketing pushes right now is instead of just",
+    "start": 250,
+    "duration": 8
+  },
+  {
+    "text": "using a single landing page to send to all the industries, this one is just going to be for agencies. So your agency needs an automated cold outbound system.",
+    "start": 258,
+    "duration": 7
+  },
+  {
+    "text": "It's really easy for me now with my cloud code to spin up hundreds of these landing pages that are the same offer, but they're hyperargeted to a specific",
+    "start": 265,
+    "duration": 9
+  },
+  {
+    "text": "vertical. So, that's what I'm doing in that session there. And I'm just refining the design, refining the copy.",
+    "start": 274,
+    "duration": 5
+  },
+  {
+    "text": "And if I refine it once across one vertical, now it can apply it to all of the other verticals. I'm creating rules.",
+    "start": 279,
+    "duration": 6
+  },
+  {
+    "text": "I'm creating repeatable commands. And in this session here, I'm creating a reusable command so I can check logs of all of my members and see what they're actually doing. Now, this one is done.",
+    "start": 285,
+    "duration": 9
+  },
+  {
+    "text": "So, I'm going to go ahead and hit command [music] end. And what that's going to do is it's a command that I actually built. When I'm done with the session, I want it to document what it",
+    "start": 294,
+    "duration": 8
+  },
+  {
+    "text": "did during that session. It'll store everything to the local documents. It'll go through the session and see if there's any lessons or rules [music] that it can actually use to update the",
+    "start": 302,
+    "duration": 9
+  },
+  {
+    "text": "docs to improve itself next time. And it'll finally prepare the [music] session for me to close it out. I like to run that before I close out any new session. Now, let's just look at",
+    "start": 311,
+    "duration": 8
+  },
+  {
+    "text": "Consulty for a second. Specifically, I'm going to go ahead and zoom in on this.",
+    "start": 319,
+    "duration": 4
+  },
+  {
+    "text": "So, let's start with this first one. It just finished a long session. As you can see, it says [music] soul built it. Now, let me explain some of the commands that",
+    "start": 323,
+    "duration": 7
+  },
+  {
+    "text": "I use because I really want Fable to be my mastermind. Fable is going to be my planner and my orchestrator. However, Fable credits cost a lot. So, instead of",
+    "start": 330,
+    "duration": 9
+  },
+  {
+    "text": "using Fable to actually execute the plan, I'm not using Opus. I'm not using Sonnet. I actually have GPT 5.6 Soul as",
+    "start": 339,
+    "duration": 9
+  },
+  {
+    "text": "the workers to execute the plan from Fable. And that's what I probably recommend most people do. Now, in order for me to pay for all of that, I",
+    "start": 348,
+    "duration": 7
+  },
+  {
+    "text": "actually have two Claude Max subscriptions that are $200 per month each. That's my main driver. I'm using Claude Code for most of these things. I",
+    "start": 355,
+    "duration": 8
+  },
+  {
+    "text": "also have one $100 per month ChatGBT subscription, and I use that with Soul 5.6. This is a super powerful model.",
+    "start": 363,
+    "duration": 8
+  },
+  {
+    "text": "It's unbelievably good at both helping to plan and making sure the plan is really rock solid. So, Fable and Soul 56 will go back and forth and actually",
+    "start": 371,
+    "duration": 8
+  },
+  {
+    "text": "review the plan. And then I [music] use Soul 5.6 six as the worker to execute and it's like three or four times more efficient with tokens and chatgbt is",
+    "start": 379,
+    "duration": 9
+  },
+  {
+    "text": "pretty generous. So I'm able to get away with just that one $100 plan [music] and it's been really really helpful so far.",
+    "start": 388,
+    "duration": 6
+  },
+  {
+    "text": "Now here's my skills stack leenj.com/skills.",
+    "start": 394,
+    "duration": 3
+  },
+  {
+    "text": "So let's actually go to codec and I've got this free package that you can download that actually has all of the the skills that I'm talking about and",
+    "start": 397,
+    "duration": 8
+  },
+  {
+    "text": "it's really just two. It's codeex review codeex execute and this is going to spawn soul 5.6 six agents to both review",
+    "start": 405,
+    "duration": 7
+  },
+  {
+    "text": "the plan and to spawn 5.6 soul workers to actually execute the plan. So the first thing this is going to do is install that codec cli. It's going to",
+    "start": 412,
+    "duration": 8
+  },
+  {
+    "text": "give you [music] a prompt to open up codecs and log into your chatbt. It takes 2 minutes and now all of the sudden you can actually call chatpt 5.6 from inside of your cloud code session.",
+    "start": 420,
+    "duration": 11
+  },
+  {
+    "text": "So if you want this legion.com/skills, this one is public and it's free. I'm going to go ahead and let it push that update live. Now I do have other",
+    "start": 431,
+    "duration": 7
+  },
+  {
+    "text": "commands that I like to use. So, for example, we've got this one here. Commit and open the PR. This one's actually done building that intercom style widget",
+    "start": 438,
+    "duration": 8
+  },
+  {
+    "text": "in my claw design skin. So, I want to kind of see what this looks like. Now, I know it already did a test improve session. So, another one of my commands",
+    "start": 446,
+    "duration": 8
+  },
+  {
+    "text": "that I really like to use over and over again is called test improve. And what test improve is going to do is anytime I'm building a feature or a page or",
+    "start": 454,
+    "duration": 8
+  },
+  {
+    "text": "something visual, I don't just want it to ship it. I don't just want to trust it that it looks good and it acts good.",
+    "start": 462,
+    "duration": 5
+  },
+  {
+    "text": "I want it to actually open it up in Playright, click through it, take screenshots, and make sure [music] that it works the way that it's supposed to work and looks the way that it's",
+    "start": 467,
+    "duration": 8
+  },
+  {
+    "text": "supposed to look. I also have all of these design [music] rules baked into my my projects, so it knows, okay, this headline is too big or it doesn't render",
+    "start": 475,
+    "duration": 8
+  },
+  {
+    "text": "properly on mobile to go back and fix it and iterate and only show me the final design once it's actually complete. I already saw it go through that, so I'm going to go ahead and say slash ship.",
+    "start": 483,
+    "duration": 11
+  },
+  {
+    "text": "And now it's going to actually push these changes live. It's going to update the feature documentation and it's going to do several other really important",
+    "start": 494,
+    "duration": 7
+  },
+  {
+    "text": "checks like a codeex code review to make sure nothing is [music] leaking. There's a lot of different things that go into that ship command. I actually built this with Fable and rebuilt it with Fable.",
+    "start": 501,
+    "duration": 9
+  },
+  {
+    "text": "So, it's perfectly optimized so the code is deployed the right way, especially since right now we've actually got two features pushing live, which I don't",
+    "start": 510,
+    "duration": 8
+  },
+  {
+    "text": "usually like to do at the same time because right now we're all all on the main branch and it could overlap with each other and the code could get confused. So, I like to ship one at a",
+    "start": 518,
+    "duration": 8
+  },
+  {
+    "text": "time, but because of how dialed in this command is, it's probably going to do the right thing. Switch the branch, open a PR, all that boring stuff that I don't even fully understand, but Fable does.",
+    "start": 526,
+    "duration": 10
+  },
+  {
+    "text": "Now, it's doing this in the correct way.",
+    "start": 536,
+    "duration": 2
+  },
+  {
+    "text": "Now, you might also notice that I'm doing these little hotkeys, and these terminal windows are like snapping to different locations on my computer.",
+    "start": 538,
+    "duration": 7
+  },
+  {
+    "text": "There's actually an app called Rectangle. It's It's free to download.",
+    "start": 545,
+    "duration": 3
+  },
+  {
+    "text": "And now I can just like hit different keys, and it goes to different locations on my computer. makes it really easy if you're managing a lot of different windows. All right. Now, what I want to",
+    "start": 548,
+    "duration": 8
+  },
+  {
+    "text": "do is open up a brand new terminal window and start a new project or task from scratch. Ideally, a hard one. And then, if you stick around for just a",
+    "start": 556,
+    "duration": 8
+  },
+  {
+    "text": "little bit, I want to show you something else really cool that I'm working on. If you check this out right here, it might be a little small for you to see. So, let's make it bigger. This is actually",
+    "start": 564,
+    "duration": 8
+  },
+  {
+    "text": "me remoting into my Mac Mini. And I've got another Fable session working over here. Let's close that out. And what I'm doing over here is actually have a Hermes agent running on this Mac Mini.",
+    "start": 572,
+    "duration": 9
+  },
+  {
+    "text": "And I'm using Fable to coordinate and train and reiterate and build this Hermes agent. And right now I'm actually working on having this Hermes agent",
+    "start": 581,
+    "duration": 8
+  },
+  {
+    "text": "manage my school, my YouTube, my Instagram, my Reddit, and my LinkedIn.",
+    "start": 589,
+    "duration": 5
+  },
+  {
+    "text": "It's going to have access to all of those platforms. It it already does. And I'm going to show you exactly what I'm training it to do and how I'm training it after I launch this new project. So,",
+    "start": 594,
+    "duration": 8
+  },
+  {
+    "text": "actually, let's go ahead and get this thing started on the next test. Continue to the next test. See, it hit about a 50% context window. And I like to keep",
+    "start": 602,
+    "duration": 8
+  },
+  {
+    "text": "it ideally under 30. Sometimes I'll let it balloon to 40, very rarely up to 50, but after that I'm almost always",
+    "start": 610,
+    "duration": 7
+  },
+  {
+    "text": "compacting and starting with that new test. So that's what happened here. It wanted to continue on to that Reddit test. So it wanted to find a post inside",
+    "start": 617,
+    "duration": 8
+  },
+  {
+    "text": "of my subreddit community and draft a comment. So my Hermes agent is going to be able to post in my subreddit, respond to comments inside of my subreddit, and",
+    "start": 625,
+    "duration": 7
+  },
+  {
+    "text": "do some really awesome things. And right now, Fable is bu building out the entire toolkit and skill set to do So, I'm going to go ahead and say continue to",
+    "start": 632,
+    "duration": 7
+  },
+  {
+    "text": "the next test. And Fable 5 is going to read this and build that next test and continue. So, I'm going to go ahead and minimize this. And then let's open up a",
+    "start": 639,
+    "duration": 8
+  },
+  {
+    "text": "brand new terminal window and start off with a new project. So, I'm going to come into file, open, and I'm going to open my social media tool. I actually",
+    "start": 647,
+    "duration": 8
+  },
+  {
+    "text": "have this configured in a really annoying way where I have to come down here, go back to my web designer, and then then open the social media tool.",
+    "start": 655,
+    "duration": 8
+  },
+  {
+    "text": "So, let's go ahead and make this bigger, and we're going to start a brand new project, a brand new session. I'm going to zoom in and make this easier for you to see. When I start a new Claude code",
+    "start": 663,
+    "duration": 8
+  },
+  {
+    "text": "session, I have a hotkey cdsp. That means claude dangerously skip permissions. So, it's going to open it up in bypass permissions mode. Now, as",
+    "start": 671,
+    "duration": 8
+  },
+  {
+    "text": "you can see, we're on Opus 4.8 with extra high effort. Now, I want to switch to Fable for this next task. So, I'm going to go to model and I'm [music]",
+    "start": 679,
+    "duration": 8
+  },
+  {
+    "text": "going to switch to Fable. Now, I don't want to use Fable on extra high effort cuz that is going to burn tokens like crazy. It does not need that. Fable only",
+    "start": 687,
+    "duration": 7
+  },
+  {
+    "text": "needs about medium effort to be twice as good as Opus. So now we're on Fable, we're on medium effort, we're ready to start the next project. Now this social",
+    "start": 694,
+    "duration": 9
+  },
+  {
+    "text": "media tool project is the one connected to all my ad accounts. So what I want to do now that I've got all of these avatar",
+    "start": 703,
+    "duration": 7
+  },
+  {
+    "text": "pages. So what are the these avatar pages? They're the ones that I just showed you. These avatar pages are hyperargeting specific industries,",
+    "start": 710,
+    "duration": 7
+  },
+  {
+    "text": "specific niches for my offers. That's going to make my marketing a lot more effective because now I'm going to be able to build audiences, [music] build",
+    "start": 717,
+    "duration": 7
+  },
+  {
+    "text": "copy, build graphics around that specific avatar. When somebody thinks you're talking directly to them, they're more likely to buy. But in the past, it",
+    "start": 724,
+    "duration": 9
+  },
+  {
+    "text": "was really hard to build all of these different pages at scale. Test all of these different pages at scale. Build all of these different ad creatives and add copy and manage it and launch it.",
+    "start": 733,
+    "duration": 10
+  },
+  {
+    "text": "However, now that I've got Claude connected to my ads, it can make ad creatives. can launch all of those ad creatives on meta Google open AAI and it can deploy all of these new pages.",
+    "start": 743,
+    "duration": 10
+  },
+  {
+    "text": "There's no excuse for me not to be doing this. So that's what I'm working on now.",
+    "start": 753,
+    "duration": 4
+  },
+  {
+    "text": "We just finished the landing page setup of that and now I'm going to ask the social media tool to do the ad side of this. So I'm going to go ahead and",
+    "start": 757,
+    "duration": 7
+  },
+  {
+    "text": "prompt it at what I want it to do. Now Fable's very good at thinking all the way through a task and doing it right the first time. So I'm going to say slashgo. This is only something that I",
+    "start": 764,
+    "duration": 9
+  },
+  {
+    "text": "use with Fable. And then I'm going to tell it exactly what I want to do, what I want, what what I want to achieve. All right, so let me read you what I just wrote to Fable. And I'm going to explain",
+    "start": 773,
+    "duration": 8
+  },
+  {
+    "text": "my reasoning for all of this goal. I want to build ad campaigns that are hyperargeted to specific client avatar such as agency owners, cyber security,",
+    "start": 781,
+    "duration": 8
+  },
+  {
+    "text": "staffing, SAS companies for our 97 cold email offer. We can build the custom landing pages separately. I don't want it to worry about that. That's going to be done on my web designer app. Please",
+    "start": 789,
+    "duration": 9
+  },
+  {
+    "text": "review our top client avatars and let's plan the meta and Google strategy for top offunnel ad campaigns that are hyperargeted with the ad copy and",
+    "start": 798,
+    "duration": 8
+  },
+  {
+    "text": "creative. Review our creative and plan to generate new hyperargeted creative using GPT image 2 edit to remix top performing creative. Do the full plan",
+    "start": 806,
+    "duration": 8
+  },
+  {
+    "text": "and use codeex review to help. This means it's going to call GPT soul 5.6 to actually make sure that the plan is",
+    "start": 814,
+    "duration": 8
+  },
+  {
+    "text": "solid and to interview me to clear up any unknowns. Now, this one's pretty important, too. I have an orchestration layer called Oh My Cloud. This is the",
+    "start": 822,
+    "duration": 7
+  },
+  {
+    "text": "one that I prefer. And it comes with a couple really important skills and commands and plugins. [music] One is this interview command. Now, what this",
+    "start": 829,
+    "duration": 7
+  },
+  {
+    "text": "interview does is it will assess how much clarity it has on the goal that I'm giving it. And if there's more than 10%",
+    "start": 836,
+    "duration": 8
+  },
+  {
+    "text": "unknowns, it's actually going to come up with questions and keep asking me questions until it clears up all of those unknowns so that it can do the",
+    "start": 844,
+    "duration": 7
+  },
+  {
+    "text": "very best that it can on the actual execution. Now, I always try and think like, is it is it going to do something I don't want it to do? Is it going to be effective with credits? Is there",
+    "start": 851,
+    "duration": 8
+  },
+  {
+    "text": "anything I'm forgetting or should be including in this? Is there anything I'm telling it that it won't understand? I already know it has access to my",
+    "start": 859,
+    "duration": 8
+  },
+  {
+    "text": "client's avatars. I already know it knows what GPT image 2 is, and it knows what remixing is. So, I'm going to go ahead and let that ride. Now, my",
+    "start": 867,
+    "duration": 7
+  },
+  {
+    "text": "expectation is this is going to take a while. I just got that started, and this is probably going to be 10 minutes before it has any questions for me. Main",
+    "start": 874,
+    "duration": 8
+  },
+  {
+    "text": "reason being is it's going through all of our meta ad strategy, Google ad strategy. It's got to go talk to codeex and make sure that the plan is solid.",
+    "start": 882,
+    "duration": 8
+  },
+  {
+    "text": "So, this is doing a whole lot of stuff.",
+    "start": 890,
+    "duration": 2
+  },
+  {
+    "text": "So, I'm going to go ahead and minimize this and let it do its thing. All right.",
+    "start": 892,
+    "duration": 3
+  },
+  {
+    "text": "Now, while that session runs, and that one's going to take a while cuz we're still in like a deep planning session.",
+    "start": 895,
+    "duration": 4
+  },
+  {
+    "text": "Let's come back and check on the progress of all of my other ones. Now, there's another way that I organize these. I don't necessarily need to see all all of these at once. I only really",
+    "start": 899,
+    "duration": 8
+  },
+  {
+    "text": "need to see the one that's active. So, in all of these sessions, this is the only one that I need to take immediate action on. So, I'm going to make sure that this one's up front. And I just drag those other ones into the same",
+    "start": 907,
+    "duration": 9
+  },
+  {
+    "text": "window. I'm waiting on that email campaign coming into here. I wanted to check if those pages are officially live. I think they are. I'm going to go ahead and tell Claude it's doing a good",
+    "start": 916,
+    "duration": 8
+  },
+  {
+    "text": "job. And then this one, I ran end and it's now done. So, I'm going to go ahead and close that one out. Down here, it looks like this update is in the process",
+    "start": 924,
+    "duration": 8
+  },
+  {
+    "text": "of shipping. And this one still needs me to merge a couple of these different updates. So, what I'm going to say here is wait for other updates to finish",
+    "start": 932,
+    "duration": 10
+  },
+  {
+    "text": "shipping and then merge your fixes in your recommended order to go live. So, now it's going to go ahead and monitor that other code that's getting shipped.",
+    "start": 942,
+    "duration": 9
+  },
+  {
+    "text": "Uh, and it's going to start a worker to keep checking. So, if you don't want to always just check and you're like, you want to wait for one code to finish for another one, I like to actually just tell it to wait for the other code to finish and then go ahead and run ship.",
+    "start": 951,
+    "duration": 11
+  },
+  {
+    "text": "This one here looks like it's done. It's shipped the important code. Everything else is not urgent. I'm going to go ahead and close that one out. Now, down here, it actually did find a little bug",
+    "start": 962,
+    "duration": 8
+  },
+  {
+    "text": "where we've got an old tea video everywhere that was not properly replaced with our correct video.",
+    "start": 970,
+    "duration": 6
+  },
+  {
+    "text": "However, it was on like old homepages, so it's not super important. I'm just going to say leave them for now and end.",
+    "start": 976,
+    "duration": 7
+  },
+  {
+    "text": "And on the web designer, everything set the spacing fix is live. So, I'm going to go ahead and say run test improve to",
+    "start": 983,
+    "duration": 7
+  },
+  {
+    "text": "make sure spacing fix is perfect. And then ship. So, it's going to actually check that its design changes were good.",
+    "start": 990,
+    "duration": 7
+  },
+  {
+    "text": "It's going to continue to iterate until it's good and then it will ship. And my social media tool is done. Ready for the Socratic interview. So, I'm reading this",
+    "start": 997,
+    "duration": 7
+  },
+  {
+    "text": "as five top level components. Avatar selection, yes. Meta Top ofunnel build, yes. Google top of funnel build, yes.",
+    "start": 1004,
+    "duration": 8
+  },
+  {
+    "text": "Creative generation, yes. Landing pages deferred, perfect. Looks right. It's essentially splitting this into the five phases and five things that it needs to",
+    "start": 1012,
+    "duration": 8
+  },
+  {
+    "text": "do. So, it's using this interview skill right now to clear up any unknowns. Running the interview to clear unknowns.",
+    "start": 1020,
+    "duration": 5
+  },
+  {
+    "text": "So, next one. Which avatars go in wave 1? See, datalled, J4. All right, let's go with the data. I usually just go with a recommended, but sometimes I don't.",
+    "start": 1025,
+    "duration": 9
+  },
+  {
+    "text": "So, I always like to like it to do this anyway and always present me with its recommended solution. And if it's fable, its recommended solution is likely going",
+    "start": 1034,
+    "duration": 9
+  },
+  {
+    "text": "to be right. Now, you might also be seeing some scary numbers down here.",
+    "start": 1043,
+    "duration": 4
+  },
+  {
+    "text": "Let's answer this one and then I'll talk about those numbers. Where does the budget for the three avatar pit campaigns come from? I'm going to say reallocate the budget. That is its",
+    "start": 1047,
+    "duration": 7
+  },
+  {
+    "text": "recommended solution. And now let's talk about these while it's coming up with the questions. So this is your command line interface or your HUD as Oh my",
+    "start": 1054,
+    "duration": 9
+  },
+  {
+    "text": "likes to call it. I like the things to be here that I want to see that are important to me dayto-day. For example, what sub aents are running? How much",
+    "start": 1063,
+    "duration": 8
+  },
+  {
+    "text": "credit usage have I gone through? And let's answer this next question. What's the decision rule for each avatar cell?",
+    "start": 1071,
+    "duration": 5
+  },
+  {
+    "text": "your existing doctrine, [music] fair chance gate, no pause under. So these are all of like the rules that I have for running meta ads, when to turn them off, when to lean in, when to increase",
+    "start": 1076,
+    "duration": 8
+  },
+  {
+    "text": "budget, all of these different skill sets that make up the AI system. So let me just take a little break right here and talk to you about these AI systems.",
+    "start": 1084,
+    "duration": 7
+  },
+  {
+    "text": "[music] So let's actually bring my browser over here and let's talk about systems. Lead Genj's AI systems. Now, if",
+    "start": 1091,
+    "duration": 8
+  },
+  {
+    "text": "you want to install any of these systems, they're all included in my AI automation insiders. So instead of you just figuring out how to use cloud code",
+    "start": 1099,
+    "duration": 8
+  },
+  {
+    "text": "to run your meta ads the right way so that you're actually profitable and not burning money, you'll download my meta ads pro system. It is not just a skill",
+    "start": 1107,
+    "duration": 8
+  },
+  {
+    "text": "on here's how to launch meta ads. It actually has all of the rules built in.",
+    "start": 1115,
+    "duration": 5
+  },
+  {
+    "text": "all of the gotchas, all of the mistakes that could possibly be made that I've made myself and other people have made all baked in so that when we're launching new campaigns or we're",
+    "start": 1120,
+    "duration": 8
+  },
+  {
+    "text": "analyzing campaigns and deciding whether to add budget, remove budget, this is an underperformer, or it's time to cut this creative cuz it's not working. It will",
+    "start": 1128,
+    "duration": 8
+  },
+  {
+    "text": "screw up if you don't have all of the right not just rules in place, but way of gathering information and processing information. If you don't have",
+    "start": 1136,
+    "duration": 8
+  },
+  {
+    "text": "conversion tracking set up right, if you don't have Hyros or something else to compare it to, you're going to make the wrong decision. So, all of these AI",
+    "start": 1144,
+    "duration": 7
+  },
+  {
+    "text": "systems are available to you as a part of the AI automation insiders. Highly recommend joining if you haven't already. And I really like its recommendation here. The decision rule",
+    "start": 1151,
+    "duration": 9
+  },
+  {
+    "text": "is I want it to beat the generic. I want it to beat the control, which is me just targeting everybody. If I'm doing top of funnel and I'm targeting a specific",
+    "start": 1160,
+    "duration": 7
+  },
+  {
+    "text": "niche with specific messaging, it should outperform a very broad advertising campaign. So, it's going through here.",
+    "start": 1167,
+    "duration": 7
+  },
+  {
+    "text": "Now, what do I have in my HUD? I have my 5-hour context window from Cloud Code, which is 63% right now with 2 hours remaining. I've got my weekly. We'll",
+    "start": 1174,
+    "duration": 9
+  },
+  {
+    "text": "come back to that in a second. Let's see. How should avatar hyperargeting actually work on meta? Now, this is awesome cuz I've never run hyperargeted",
+    "start": 1183,
+    "duration": 7
+  },
+  {
+    "text": "ad campaigns uh with Claude code yet, and it already knows the right answer, which is that it should use the copy and creative as the targeting. And it's",
+    "start": 1190,
+    "duration": 8
+  },
+  {
+    "text": "giving me some options here that I'm actually considering a lot more than just going with the recommended, using the creative as targeting, which I'm pretty sure is the right thing to do.",
+    "start": 1198,
+    "duration": 9
+  },
+  {
+    "text": "The other option is interest. So, if they're agency owners, actually check that interest in Facebook to say agency",
+    "start": 1207,
+    "duration": 7
+  },
+  {
+    "text": "owner. I would love to actually AB test both. So, I'm going to I'm going to go ahead and do that. I'm going to say And that way, it's going to build two separate audience types for each",
+    "start": 1214,
+    "duration": 9
+  },
+  {
+    "text": "one. One with broad targeting and let the copy and creative drive meta to put it in front of the right person. And the other with those interest stacked up.",
+    "start": 1223,
+    "duration": 9
+  },
+  {
+    "text": "Okay, let's come back to the HUD. We've got my 5-hour window, my weekly limit, and my current context window. All right, this is distracting. So, let me just finish telling you about my HUD",
+    "start": 1232,
+    "duration": 8
+  },
+  {
+    "text": "first. Let's look at this one. My current context window out of 100%. Now, Cloud Code has a context window of 1 million tokens, but I never like it to",
+    "start": 1240,
+    "duration": 9
+  },
+  {
+    "text": "get that high. The higher your context window gets, the more tokens you're consuming on every command, and the worse it's going to perform on every",
+    "start": 1249,
+    "duration": 8
+  },
+  {
+    "text": "command. Because if the context window is 29%, it's now reading through the entire 29% before it does the next",
+    "start": 1257,
+    "duration": 7
+  },
+  {
+    "text": "thing. So, if it doesn't need to do that, I like to compact or clear. Now, because this one's inflight, I can see that there's two active sub aents here",
+    "start": 1264,
+    "duration": 8
+  },
+  {
+    "text": "that are both doing something. I'm not going to compact or clear. I'm gonna skate, let this thing do its thing. But when my sessions do get to 30, 40%, I",
+    "start": 1272,
+    "duration": 9
+  },
+  {
+    "text": "almost always want to compact [music] and continue from there. It's going to make it a lot more efficient and it's going to save you a lot more tokens. All right, let's come back into my",
+    "start": 1281,
+    "duration": 8
+  },
+  {
+    "text": "interview. How should avatars be targeted on Google? It wants to try Pmax or a new search campaign. I actually want to see if it can do both. Let's try",
+    "start": 1289,
+    "duration": 8
+  },
+  {
+    "text": "both search and PMAX. So, I'm going to really put it through the ringer on this. [music] It's going to be doing a lot of stuff for me. And if you're interested in seeing the result of this,",
+    "start": 1297,
+    "duration": 9
+  },
+  {
+    "text": "seeing how I've set up all of my Google rules, my Google preferences, there's a a whole AI system, you guessed it, for",
+    "start": 1306,
+    "duration": 7
+  },
+  {
+    "text": "running Google ads and OpenAI ads that does all of this thing. It'll help you with tracking. It'll help you set up all of the code. It'll help you actually",
+    "start": 1313,
+    "duration": 8
+  },
+  {
+    "text": "build the creatives, deploy the creatives. It'll check if something's running efficiently, if you should cut budget on something. If something's not working, why? So, skip all of the pain",
+    "start": 1321,
+    "duration": 8
+  },
+  {
+    "text": "and just use my systems. They work really well. Oh, this is going to be fun. So, it's it's about to post on my subreddit from my remote agent. This is",
+    "start": 1329,
+    "duration": 8
+  },
+  {
+    "text": "going to be very cool if you want to see it. Uh, but for now, I want to finish my interview. Until the custom avatar landing pages are built, where do the avatars send traffic to? Wait until",
+    "start": 1337,
+    "duration": 8
+  },
+  {
+    "text": "landing pages. Good questions all around. It's really filling in a lot of context. Obviously, I don't want it to just like deploy all of the ads with no landing pages. Those landing pages are",
+    "start": 1345,
+    "duration": 9
+  },
+  {
+    "text": "actually ready. Uh, let's actually show you how how cool this is. Now, this is my customuilt like website dashboard.",
+    "start": 1354,
+    "duration": 5
+  },
+  {
+    "text": "LegendJ admin. So, if you go to lead legendj.com/admin, you obviously can't log in, but this is what it looks like. It's got all of my",
+    "start": 1359,
+    "duration": 8
+  },
+  {
+    "text": "marketing. So, you can see my ads command center, all of the things going on on meta, all of my change logs, all of my rules. It's got all of my website",
+    "start": 1367,
+    "duration": 8
+  },
+  {
+    "text": "pages, so all of my funnels. This is where the avatar pages are landing, my offers, tools, lead magnets, all of my AB tests live here as well. Now, I am",
+    "start": 1375,
+    "duration": 9
+  },
+  {
+    "text": "constantly running AB tests, and I've got an entire skill that literally just goes through the AB tests, sees what's working, checks previous tests, helps me",
+    "start": 1384,
+    "duration": 8
+  },
+  {
+    "text": "come up with the next one, reviews the heat map and user session recordings, and then we're just always testing different different [music] strategies and different things. Here, we built our",
+    "start": 1392,
+    "duration": 9
+  },
+  {
+    "text": "own live chat. So, if you go to any of our pages and interact with our live chat, it's completely by me. That way when I come into Claude Code, I can just",
+    "start": 1401,
+    "duration": 7
+  },
+  {
+    "text": "say, \"Go through all of our previous [music] conversations.\" And let's see if we can optimize the chat and cover more ground. That will decrease support tickets and increase conversions.",
+    "start": 1408,
+    "duration": 8
+  },
+  {
+    "text": "There's just a ton of really cool stuff on here. So, if you ever do want to migrate from like ClickFunnels or Go High Level or WordPress onto your own",
+    "start": 1416,
+    "duration": 7
+  },
+  {
+    "text": "custom site, there is a ton of learning curves that you're going to have to get through. I can't even tell you how many sales I probably lost with little",
+    "start": 1423,
+    "duration": 7
+  },
+  {
+    "text": "annoying just like gotchas like oh who knew like Cloudflare worked that way or who knew it would render my checkout page like that or people would bounce",
+    "start": 1430,
+    "duration": 9
+  },
+  {
+    "text": "for this reason. So all of those rules and gotchas are built into my AI systems. So if you do want to migrate over here, highly [music] recommend it.",
+    "start": 1439,
+    "duration": 6
+  },
+  {
+    "text": "It's also integrated with all of our sales tracking. So all of our forms, all of our sales routing forms, it's all integrated here. So I'm tracking our entire journey and we've got full sales intelligence. So, I've got lead scores.",
+    "start": 1445,
+    "duration": 11
+  },
+  {
+    "text": "I've got call scores. I've got a sales director evaluating all of our sales team's calls. We've got commission tracking and payouts all built in here,",
+    "start": 1456,
+    "duration": 7
+  },
+  {
+    "text": "all fully automated, fully up-to-date dashboard with reporting for sales and our marketing team. [music] There's just no way to do this all with any tool",
+    "start": 1463,
+    "duration": 8
+  },
+  {
+    "text": "that's on the market that I've ever seen. So, you got all these data sources all coming in. We've got Go High Level, we've got [music] we've got Stripe, got Hyros, and they all need to",
+    "start": 1471,
+    "duration": 7
+  },
+  {
+    "text": "communicate and be accurate. The only way to coalesce them nicely and have Claude Code help you do it is by building your own custom sales tracking",
+    "start": 1478,
+    "duration": 8
+  },
+  {
+    "text": "sales intelligence dashboard. So yeah, guys, if you want to build something like this for yourself, including like sales routing forms that scores the lead",
+    "start": 1486,
+    "duration": 8
+  },
+  {
+    "text": "and puts the best calls on your best closers calendar, does all of the research and sends your sales team of like a full research document before and after the call after the call is scored.",
+    "start": 1494,
+    "duration": 9
+  },
+  {
+    "text": "All custom, all here, all available to you as part of the AI automation insiders. It finally reached a confidence level that it was comfortable with. And now it's launching codeex",
+    "start": 1503,
+    "duration": 9
+  },
+  {
+    "text": "review. So it's using codeex to actually review the plan, find [music] holes in the plan before we actually execute it.",
+    "start": 1512,
+    "duration": 5
+  },
+  {
+    "text": "And when we do finally execute this plan, it's going to say, you know, ready, found this. I'm going to do codeex execute when ready. Now, I would",
+    "start": 1517,
+    "duration": 9
+  },
+  {
+    "text": "usually wait for the plan to be done before showing you that or before put putting it in there. But I'm confident enough because we did the interview process because it's planning and",
+    "start": 1526,
+    "duration": 8
+  },
+  {
+    "text": "orchestrating with Fable that when it does read that it's going to hold until the plan is ready and then it's going to use codeex execute which spawns soul 5.6",
+    "start": 1534,
+    "duration": 9
+  },
+  {
+    "text": "[music] sub aents to actually write the code to carry out everything that we just planned [music] and it's going to use Fable to orchestrate and mastermind",
+    "start": 1543,
+    "duration": 8
+  },
+  {
+    "text": "all of that. This is going to save me the most credits and it's [music] going to be the best possible work on the first try. I can almost guarantee that it gets it right [music] on the first",
+    "start": 1551,
+    "duration": 8
+  },
+  {
+    "text": "try. All right. Now, let's have some fun. Huh? I'm going to open this up so we can see it a little bit better. So, it looks like it sent me a text message",
+    "start": 1559,
+    "duration": 7
+  },
+  {
+    "text": "with this approval ready. So, [music] let's go ahead and check. This is my Hermes remote agent here. It's Bob and one social draft waiting for my",
+    "start": 1566,
+    "duration": 8
+  },
+  {
+    "text": "approval. So, let's go ahead and click it and see what happens. It's going to open up this link that it generated for me to oneclick approve the post. Reddit",
+    "start": 1574,
+    "duration": 9
+  },
+  {
+    "text": "comment reply urgent. It's 85% confident. You [music] nailed the pattern. I'm just going to go ahead and approve it so that it try it sends it.",
+    "start": 1583,
+    "duration": 7
+  },
+  {
+    "text": "So approval is done. Let's come back in and I'm going to say approved it. Send the reply and let's see if my Hermes",
+    "start": 1590,
+    "duration": 8
+  },
+  {
+    "text": "agent is successful. Uh you probably just saw a whole bunch of browsers open on localhost. This is likely my other cloud code session running test improve",
+    "start": 1598,
+    "duration": 8
+  },
+  {
+    "text": "on these pages. So this is the recruiting page. Look at this. Your staffing firm needs an automated cold outbound system. So, it's actually going to go through and run those tests on",
+    "start": 1606,
+    "duration": 8
+  },
+  {
+    "text": "these pages to make sure that they're solid before actually shipping the pages live. So, love that it's doing this.",
+    "start": 1614,
+    "duration": 6
+  },
+  {
+    "text": "Let's come back over here. This is the beauty of running all of these cloud code sessions at the same time. You get so much done. You do have to stay focused. You have to have a special type",
+    "start": 1620,
+    "duration": 8
+  },
+  {
+    "text": "of brain in order to do what I do. Uh, now let's see what it's doing here.",
+    "start": 1628,
+    "duration": 4
+  },
+  {
+    "text": "Comment posted. Calling Compose. So, I promise you some sauce. My Hermes agent is actually using a platform called",
+    "start": 1632,
+    "duration": 7
+  },
+  {
+    "text": "Composeio to orchestrate a lot of the APIs that [music] are more difficult.",
+    "start": 1639,
+    "duration": 4
+  },
+  {
+    "text": "Now, while it's running, let me just talk to you a little bit about Composio and AI agents. If you don't have an agent that you can text, you probably",
+    "start": 1643,
+    "duration": 7
+  },
+  {
+    "text": "need one. I'm actually working on an offer to set them up for my clients, especially AI Automation Insiders, with [music] like a single click where you",
+    "start": 1650,
+    "duration": 8
+  },
+  {
+    "text": "can just go through and integrate it and set it up in literally like 2 minutes with no background info. If you do have a little bit of experience, use Fable to",
+    "start": 1658,
+    "duration": 8
+  },
+  {
+    "text": "go through all of your projects, all of your preferences, all of your skills and rules, and build you a Hermes agent.",
+    "start": 1666,
+    "duration": 5
+  },
+  {
+    "text": "It's not that hard. Fable is going to do a really good job of it. And yes, I do have an AI system that's going to help you deploy one really quickly, really",
+    "start": 1671,
+    "duration": 8
+  },
+  {
+    "text": "easily with all of my rules and gotchas and skills that you're probably going to want to use in your own business, like managing your ad accounts, managing your",
+    "start": 1679,
+    "duration": 8
+  },
+  {
+    "text": "social media accounts, making graphics and images for you, making scripts for you. My Hermes agent is trained to do all of those things. And yours will come",
+    "start": 1687,
+    "duration": 7
+  },
+  {
+    "text": "pre-trained if you join AI Automation Insiders and get this AI system. Just like that, test two, Reddit is passed.",
+    "start": 1694,
+    "duration": 7
+  },
+  {
+    "text": "Let's go. It was able to post to my subreddit and reply to a comment on my subreddit. That is awesome. And test",
+    "start": 1701,
+    "duration": 7
+  },
+  {
+    "text": "three, LinkedIn comment on Jay's own latest post plus a DM to Justin or Madison via Unipile. Now, that is two",
+    "start": 1708,
+    "duration": 9
+  },
+  {
+    "text": "softwares that you now know about that it is [music] using to execute all of these actions. And because you're still here, and because this is a very",
+    "start": 1717,
+    "duration": 7
+  },
+  {
+    "text": "unscripted video, now you've already become aware of two very important [music] softwares that my agent is using in order to do things that your agent",
+    "start": 1724,
+    "duration": 9
+  },
+  {
+    "text": "probably can't, and that [music] is Composeio and Unipile. So, let's talk about those. I'm going to go ahead and hit start test three right now. So, it",
+    "start": 1733,
+    "duration": 8
+  },
+  {
+    "text": "goes ahead and gets started, and then let's talk about Composeio and Unipile. [music] This is still forming a plan.",
+    "start": 1741,
+    "duration": 6
+  },
+  {
+    "text": "Awesome. It hasn't even read codeex execute yet. So that's what I wanted.",
+    "start": 1747,
+    "duration": 4
+  },
+  {
+    "text": "Good. And now let's open back up my browser. Also, you'll probably see, you know, since this is unscripted, I'm just sharing stuff. This claude design",
+    "start": 1751,
+    "duration": 7
+  },
+  {
+    "text": "session, anytime I'm doing some kind of new design, new template, for example, I showed you earlier that I was having consulty build a new support widget",
+    "start": 1758,
+    "duration": 9
+  },
+  {
+    "text": "intercom style. I didn't just trust Fable or Claude Code to build the design for that widget. Well, so I wanted to build the widget here in Cloud Design.",
+    "start": 1767,
+    "duration": 9
+  },
+  {
+    "text": "Here it's much easier for me to go back and forth with it, suggest specific edits, specific changes, and it does a much better job understanding UX and UI",
+    "start": 1776,
+    "duration": 10
+  },
+  {
+    "text": "and design and mobile rendering and desktop rendering. So, anytime I'm building any kind of new design, I'll do it here in Cloud Design. And as you can see, we've got this fully interactive",
+    "start": 1786,
+    "duration": 8
+  },
+  {
+    "text": "support widget. This is what I'm installing in Consulty right now.",
+    "start": 1794,
+    "duration": 3
+  },
+  {
+    "text": "Probably looks familiar because it's based off of intercom. We've got this home section, help section, AI messages, updates, so you can see all the new",
+    "start": 1797,
+    "duration": 7
+  },
+  {
+    "text": "stuff we're shipping, all of the tasks remaining for your onboarding, and we've got tweaks. So, this is what the close state looks like. And when you click on this, it opens straight up to updates.",
+    "start": 1804,
+    "duration": 10
+  },
+  {
+    "text": "And then you close it, and it's gone.",
+    "start": 1814,
+    "duration": 1
+  },
+  {
+    "text": "So, all of even those like little interactions, little tweaks I built here in Claude Design, and then I'll just literally just grab the project HTML,",
+    "start": 1815,
+    "duration": 9
+  },
+  {
+    "text": "give it to Claude Code, and say use this design, and it will, and it'll be perfect the first time. So if you're doing any web design or widget design or app design, this has been the workflow",
+    "start": 1824,
+    "duration": 9
+  },
+  {
+    "text": "that works best for me. So that first software that you saw my AI agent using is called Composio. Composio is a free tool completely free to use and you",
+    "start": 1833,
+    "duration": 8
+  },
+  {
+    "text": "[music] can use this to integrate pretty much everything. Now what you'll notice, especially if you have an AI agent or a cloud code and you want to like get your",
+    "start": 1841,
+    "duration": 7
+  },
+  {
+    "text": "Claude code to use your QuickBooks or get it to use your Zoom, is it's a pain in the ass. You have to make a developer account on each of those platforms. Not",
+    "start": 1848,
+    "duration": 8
+  },
+  {
+    "text": "a lot of fun. However, with Composio, they have integrations for all of those things. So, you literally sign up for a free account on Composeio. You'll go to",
+    "start": 1856,
+    "duration": 9
+  },
+  {
+    "text": "connect [music] apps and they have pre-built apps for each of these and you can just come through and integrate pretty much all of your software.",
+    "start": 1865,
+    "duration": 7
+  },
+  {
+    "text": "There's almost nothing that it doesn't have. There's some weird ones it doesn't have, like Hyros, but all of the ones that you probably want to connect or that are a pain in the butt to connect",
+    "start": 1872,
+    "duration": 7
+  },
+  {
+    "text": "like Zoom, like Reddit. Reddit is a perfect example because it's what I'm using for this AI agent to [music] post to my subreddit, to comment on my",
+    "start": 1879,
+    "duration": 8
+  },
+  {
+    "text": "subreddit. It's doing that through Composio. Now, in order for me to have done this without Composio, I would need an approved Reddit developer app. That",
+    "start": 1887,
+    "duration": 8
+  },
+  {
+    "text": "is just not something I'm willing to go through in order to comment on my [music] subreddits. I would just rather have a human do it. However, Composio has already pre-built that app. And all",
+    "start": 1895,
+    "duration": 9
+  },
+  {
+    "text": "you have to do is connect everything on Composeio. Give your [music] agent or your Cloud Code access to Composeio, which is super easy. They've got a whole",
+    "start": 1904,
+    "duration": 7
+  },
+  {
+    "text": "little install page that just walks you through the install for AI agents or for cloud code. And it'll have all [music] of the tooling and the MCPS. So, not all",
+    "start": 1911,
+    "duration": 8
+  },
+  {
+    "text": "of these apps are easy to use with their API. They're in charge of keeping track of the tooling, making sure that the documentation is easy to read. So, when",
+    "start": 1919,
+    "duration": 8
+  },
+  {
+    "text": "it's using one of these apps through Composio, it's probably going to do a good job. So, Composio, highly recommend. Everybody who has an AI agent should be giving it access to your",
+    "start": 1927,
+    "duration": 8
+  },
+  {
+    "text": "Composeio so that it can access all of these apps without you having to manage the integrations for all of them. And the second software that you might have",
+    "start": 1935,
+    "duration": 9
+  },
+  {
+    "text": "seen is called Unipile. This one's a little bit more blackatty. Now, Unipile, as you can see here, we've got my LinkedIn and my Instagram accounts",
+    "start": 1944,
+    "duration": 8
+  },
+  {
+    "text": "logged in and [music] running. And now it can do things using my LinkedIn and my Instagram that would otherwise be impossible without really advanced",
+    "start": 1952,
+    "duration": 7
+  },
+  {
+    "text": "browser automation. Unipile manages the internal APIs, browser automations, proxies [music] to keep you safe, to keep your account safe. Now, no",
+    "start": 1959,
+    "duration": 8
+  },
+  {
+    "text": "promises. I'm not saying go use this and you'll be safe cuz it's probably against the terms of service for Instagram and LinkedIn. But it is a very popular tool.",
+    "start": 1967,
+    "duration": 7
+  },
+  {
+    "text": "A lot of people use Unipile. It is very affordable and now you can do all of these really cool things with these platforms like Instagram, like LinkedIn",
+    "start": 1974,
+    "duration": 9
+  },
+  {
+    "text": "and build entire apps off of it. So if you want to start a business building like a LinkedIn reply agent, we're actually doing that at Consulty right",
+    "start": 1983,
+    "duration": 6
+  },
+  {
+    "text": "now using the Uniile API. So this is still in beta, but if you come into Consulty-LinkedIn inbox, you can",
+    "start": 1989,
+    "duration": 7
+  },
+  {
+    "text": "actually sync your LinkedIn account and start building AI reply agents for your LinkedIn account. But once this goes live, you'll be able to come in here,",
+    "start": 1996,
+    "duration": 8
+  },
+  {
+    "text": "sync your LinkedIn account, and manage your LinkedIn inbox, build AI reply agents for LinkedIn all here in Consulty. And we didn't build those",
+    "start": 2004,
+    "duration": 8
+  },
+  {
+    "text": "LinkedIn integrations and [music] browser automation. I that was not worth the lift for me. We're just using Composeio as the backend to manage all",
+    "start": 2012,
+    "duration": 9
+  },
+  {
+    "text": "[music] the integrations, manage the connections, and manage all of the actions and features [music] that it can actually do. So, you build an AI agent,",
+    "start": 2021,
+    "duration": 8
+  },
+  {
+    "text": "you give it access to Composio and UniPile, and now it can do a lot of really, really cool things. All right, and now I'm going to wrap up this video.",
+    "start": 2029,
+    "duration": 6
+  },
+  {
+    "text": "So, let's just check all of my sessions, see if there's anything new to do, and then I will let you be on your way. And if you found this video valuable, and you've learned anything, even one thing",
+    "start": 2035,
+    "duration": 8
+  },
+  {
+    "text": "so far, please drop a comment. Let me know what you learned. Let me know if there's anything I can learn. And please follow this channel if you want to",
+    "start": 2043,
+    "duration": 8
+  },
+  {
+    "text": "actually build things with AI and not [music] just hear about the new feature announcements. So, what we see here, Codex Review hit the three round cap on iterate. I don't want it to iterate",
+    "start": 2051,
+    "duration": 8
+  },
+  {
+    "text": "unlimited numbers of times. That'll burn through all of my credits. So, I gave it three rounds and it found a lot of holes. 23 holes in round one, 15 in",
+    "start": 2059,
+    "duration": 8
+  },
+  {
+    "text": "round two, eight in round three have been addressed in plan version 4. This is why this planning phase is so critical cuz if you can identify all of",
+    "start": 2067,
+    "duration": 7
+  },
+  {
+    "text": "these bugs and gaps in the [music] planning phase, execution is really easy. And execution can be done with cheaper agents like Soul 5.6. We're",
+    "start": 2074,
+    "duration": 8
+  },
+  {
+    "text": "going to do one more round because it found eight in the previous round. It might find another one in the following round. Now, what's really great about these review sessions, letting Fable",
+    "start": 2082,
+    "duration": 9
+  },
+  {
+    "text": "talk to 5.6 solo and find all of [music] these gaps and holes, is you can turn them into rules. You can turn them into standing documentation so that future",
+    "start": 2091,
+    "duration": 9
+  },
+  {
+    "text": "requests like this to build a new ad campaign strategy already have all of those findings and gotchas documented.",
+    "start": 2100,
+    "duration": 6
+  },
+  {
+    "text": "So, it doesn't have to do this again. it can go check the documentation and avoid catching all of those potential downfalls. So, I'm actually going to go",
+    "start": 2106,
+    "duration": 8
+  },
+  {
+    "text": "ahead and hit the up arrow. I'm going to clear my command to execute because it found so many issues. And I'm going to",
+    "start": 2114,
+    "duration": 7
+  },
+  {
+    "text": "say based on findings, gotchas, bugs caught during planning, please update",
+    "start": 2121,
+    "duration": 7
+  },
+  {
+    "text": "our rules and documentation to improve future tasks that are similar. So before actually executing the plan, I want it",
+    "start": 2128,
+    "duration": 8
+  },
+  {
+    "text": "to document what it found, the bugs that it found so that future sessions can be more productive and they don't catch as many bugs. So I should probably make a",
+    "start": 2136,
+    "duration": 9
+  },
+  {
+    "text": "command for this cuz I use this all the time cuz it always finds problems and we fix the problems. [music] And you want to make sure that you never have to have",
+    "start": 2145,
+    "duration": 7
+  },
+  {
+    "text": "the same bug twice or fix the same bug twice. And this is how you do it. You have to [music] document the bugs, add it to the rules so that future sessions",
+    "start": 2152,
+    "duration": 7
+  },
+  {
+    "text": "can just read those rules and avoid the same problem. I'm going to go ahead and minimize this and let's see what else we're working with here. Still waiting on that draft to send. This one finished",
+    "start": 2159,
+    "duration": 8
+  },
+  {
+    "text": "test improve spacing fix is correct and live. Interaction sweep is clean so it interacts with everything. Two defects found and fixed. Awesome. So during that",
+    "start": 2167,
+    "duration": 9
+  },
+  {
+    "text": "live test improve session where it opened up playright, clicked through things, took screenshots, it actually found more defects and it fixed them",
+    "start": 2176,
+    "duration": 7
+  },
+  {
+    "text": "live before shipping. And all of it is now shipped and live. And I'm going to go ahead and end here, which is going to document everything we did in this",
+    "start": 2183,
+    "duration": 8
+  },
+  {
+    "text": "session. And that's it. All right, my friends. We covered a lot during this video. And most of [music] all, I enjoyed it because I actually got to do real work that I'm actually doing",
+    "start": 2191,
+    "duration": 9
+  },
+  {
+    "text": "dayto-day that's distracting me from making content. So, if you like this format, please let me know. I will do more of it. This is fun because I don't have to make something up for you. I can",
+    "start": 2200,
+    "duration": 8
+  },
+  {
+    "text": "just show you what I'm doing and teach along the way. Drop a like if you enjoyed this. If you hated it and you want me to go back to a more scripted, structured format, let me know that,",
+    "start": 2208,
+    "duration": 9
+  },
+  {
+    "text": "too. But either way, you should absolutely follow this channel and you should absolutely join our free AI automation community [music] inside of",
+    "start": 2217,
+    "duration": 8
+  },
+  {
+    "text": "school. We've got a free version and a paid one. The free version still has a lot of really great stuff and freebies in there. So, there's no reason not to be in there. But, if you want",
+    "start": 2225,
+    "duration": 7
+  },
+  {
+    "text": "everything, [music] you want all the AI systems, you want the agents, you want coaching with me, you should join the paid one. Link is down below as well. I will see you soon.",
+    "start": 2232,
+    "duration": 8
+  }
+]

@@ -1,0 +1,87 @@
+{
+  "videoId": "wIp-DukYmaU",
+  "title": "How I ACTUALLY Run My $12 Million Business with Claude Code",
+  "channel": "Lead Gen Jay",
+  "channelHandle": "@leadgenjay",
+  "channelId": "UC5TQ0_ORokxOHLcybp1QlNA",
+  "description": "Join my free AI Automation community here: https://www.skool.com/ai-automation-insiders/about\n\nMost AI YouTubers talk about features. I run real businesses with this stuff, so I hit record on my actual screen: Claude Code sessions running my email marketing, my ad campaigns, my landing pages, and an AI agent that texts me for approval before it posts to Reddit.\n\nJoin AI Insiders: https://leadgenjay.com/aia?utm_source=youtube&utm_medium=video&utm_campaign=real-ai-workflow-2026\n3,500+ members. Every AI system from this video: Meta Ads Pro, Google Ads, and the pre-trained Hermes agent.\n\nBook a Free Strategy Call: https://leadgenjay.com/consult?utm_source=youtube&utm_medium=video&utm_campaign=real-ai-workflow-2026\nQUALIFIED AGENCY OWNERS OR B2B FOUNDERS ONLY\n\nTIMESTAMPS:\n0:00 - Inside My Real AI Workflow\n2:07 - My Multi-Session Terminal Setup\n3:23 - Claude Code Runs My Marketing\n5:28 - Fable Plans, GPT Executes\n6:34 - Free Codex Skills Package\n7:32 - Test, Improve, And Ship\n12:46 - Planning Hyper Targeted Ads\n13:46 - The Socratic Interview Command\n20:42 - Managing Your Context Window\n22:36 - My Custom Admin Dashboard\n26:00 - Hermes Agent Posts To Reddit\n30:34 - Composio And Unipile\n34:15 - Turn Bugs Into Rules\n\nEvery app I own lives in its own terminal window, and every terminal is split into sessions building different features at the same time. Claude Code drafts my email campaigns in Kit, processes cancellations straight from my backend database, spins up hyper targeted landing pages per industry, and plans entire Meta and Google campaigns around specific client avatars.\n\nHere is the stack that pays for it all: two Claude Max plans and one ChatGPT plan. Fable 5 is the mastermind that plans and orchestrates, and GPT 5.6 Sol executes as the worker because it is 3 to 4 times more efficient with tokens. Before anything runs, my interview command keeps asking questions until the unknowns drop below 10%, and Codex Review caught 23 holes in the plan in the first round alone, before a single line of code was written. Then every bug gets documented into rules so no future session fixes the same bug twice.\n\nTOOLS & RESOURCES MENTIONED:\n- Claude Code (where this entire workflow runs): https://claude.com/claude-code\n- Codex CLI (lets Claude Code call GPT 5.6 Sol as a worker): https://openai.com/codex\n- Kit (email marketing with strong deliverability): https://kit.com\n- GoHighLevel (second email and CRM platform Claude manages)\n- Composio (free pre-built integrations so your agent can use Reddit, Zoom, QuickBooks): https://composio.dev\n- Unipile (LinkedIn and Instagram automation behind my Hermes agent): https://www.unipile.com\n- Hyros (ad attribution I check every ad decision against): https://hyros.com\n\nWATCH NEXT:\n- How Claude Code Replaced My Cold Email Strategy: https://youtu.be/26YGlf4IxQE\n- 8 Cold Email Tactics That Still Work In 2026: https://youtu.be/9duETtdZWGQ\n\nFREE RESOURCES:\n- Free Claude Code cheat sheets, app, and courses (start with the 1-hour beginner video): https://leadgenjay.com/value/ai-resources?utm_source=youtube&utm_medium=video&utm_campaign=real-ai-workflow-2026\n- Free Skool tier (AI Insiders): https://www.skool.com/ai-automation-insiders?utm_source=youtube&utm_medium=video&utm_campaign=real-ai-workflow-2026\n- Free Skool tier (Lead Gen): https://www.skool.com/lead-gen?utm_source=youtube&utm_medium=video&utm_campaign=real-ai-workflow-2026\n\nCONNECT WITH JAY:\nInstagram: https://instagram.com/leadgen\nTwitter/X: https://x.com/leadgenjay\nLinkedIn: https://linkedin.com/in/dr-jay-feldman\n\nABOUT LEAD GEN JAY:\nCold email, AI automation, and lead generation strategies for entrepreneurs. Two 8-figure companies built. 3,500+ community members. 9+ years in the game.\n\n#claudecode #aiworkflow #aiagents #aiautomation #claudeai #anthropic #fable5 #codex #composio #unipile #aiforbusiness #agenticcoding #vibecoding #aitools #leadgenjay",
+  "duration": 2240,
+  "publishDate": "2026-07-23",
+  "viewCount": 4432,
+  "url": "https://www.youtube.com/watch?v=wIp-DukYmaU",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/wIp-DukYmaU/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Inside My Real AI Workflow",
+      "start": 0,
+      "end": 127
+    },
+    {
+      "title": "My Multi-Session Terminal Setup",
+      "start": 127,
+      "end": 203
+    },
+    {
+      "title": "Claude Code Runs My Marketing",
+      "start": 203,
+      "end": 328
+    },
+    {
+      "title": "Fable Plans, GPT Executes",
+      "start": 328,
+      "end": 394
+    },
+    {
+      "title": "Free Codex Skills Package",
+      "start": 394,
+      "end": 452
+    },
+    {
+      "title": "Test, Improve, And Ship",
+      "start": 452,
+      "end": 766
+    },
+    {
+      "title": "Planning Hyper Targeted Ads",
+      "start": 766,
+      "end": 826
+    },
+    {
+      "title": "The Socratic Interview Command",
+      "start": 826,
+      "end": 1242
+    },
+    {
+      "title": "Managing Your Context Window",
+      "start": 1242,
+      "end": 1356
+    },
+    {
+      "title": "My Custom Admin Dashboard",
+      "start": 1356,
+      "end": 1560
+    },
+    {
+      "title": "Hermes Agent Posts To Reddit",
+      "start": 1560,
+      "end": 1834
+    },
+    {
+      "title": "Composio And Unipile",
+      "start": 1834,
+      "end": 2055
+    },
+    {
+      "title": "Turn Bugs Into Rules",
+      "start": 2055,
+      "end": 2240
+    }
+  ]
+}

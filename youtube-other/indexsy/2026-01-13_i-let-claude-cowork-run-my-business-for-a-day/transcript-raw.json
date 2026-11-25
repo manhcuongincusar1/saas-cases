@@ -1,0 +1,472 @@
+[
+  {
+    "text": "All right. What is up party people?",
+    "start": 0,
+    "duration": 2
+  },
+  {
+    "text": "Anthropic just launched Claude Co-work and yeah, it's nothing short of amazing.",
+    "start": 2,
+    "duration": 6
+  },
+  {
+    "text": "My co-founder Peter literally couldn't sleep last night cuz he was playing around with it all night. Um, I'm going to go through exactly how us normies",
+    "start": 8,
+    "duration": 9
+  },
+  {
+    "text": "could use it. And yeah, if you guys like episodes like this, let me know down in the comment section. Also comment claude cowwork for the YouTube algo and I'm",
+    "start": 17,
+    "duration": 9
+  },
+  {
+    "text": "going to eat some creatine plus report my numbers from the day before. If you guys aren't into that, simply skip on ahead using that YouTube progress bar.",
+    "start": 26,
+    "duration": 7
+  },
+  {
+    "text": "Hope you guys are all doing well. Happy uh what is this? [snorts] Tuesday. I was just on Edward Sturm's",
+    "start": 33,
+    "duration": 8
+  },
+  {
+    "text": "podcast. Last time I was on they hated me. But you know what? I I really don't care. Hater is giving me energy. Here we go.",
+    "start": 41,
+    "duration": 24
+  },
+  {
+    "text": "All right. So, yesterday we did 772 in total revenue down $60 from a day before. Amazon coming in at$112.",
+    "start": 65,
+    "duration": 7
+  },
+  {
+    "text": "Mediaine at $66 and the adult revenue source at $593. Let's get on with the episode, guys. All right, before we get started, this episode's sponsored by",
+    "start": 72,
+    "duration": 9
+  },
+  {
+    "text": "Local Rank. It's crazy because we just launched the LLM citation builder. What is it? Pretty much it just helps local",
+    "start": 81,
+    "duration": 9
+  },
+  {
+    "text": "businesses rank and get mentioned on ChadBt. We built this 500 citations. Pretty much you get",
+    "start": 90,
+    "duration": 7
+  },
+  {
+    "text": "listed 500 times number one on 500 listicles. And to prove to you that it",
+    "start": 97,
+    "duration": 7
+  },
+  {
+    "text": "works, if you search best PPF Vancouver, you'll see them at number two. They were never mentioned before and it's purely",
+    "start": 104,
+    "duration": 8
+  },
+  {
+    "text": "because of the LLM citations which we built like 4 days ago. So check it out.",
+    "start": 112,
+    "duration": 5
+  },
+  {
+    "text": "I'll leave in the first link in the pinned comment section and then we'll just get on with the episode. Now, if you sign up for the first link in the YouTube description, you get sent the",
+    "start": 117,
+    "duration": 8
+  },
+  {
+    "text": "URL to this sheet. Today's January 13th, episode 736 titled Claude Co is a game changer. All",
+    "start": 125,
+    "duration": 9
+  },
+  {
+    "text": "right, let's just go through their press release.",
+    "start": 134,
+    "duration": 5
+  },
+  {
+    "text": "I think if I were to describe it and how my business partner Peter would describe it is it's claude code for normies",
+    "start": 139,
+    "duration": 9
+  },
+  {
+    "text": "and he's like, \"Yo, this is perfect for you.\" Honestly, I was kind of offended, but I tested it out pretty solid. All",
+    "start": 148,
+    "duration": 7
+  },
+  {
+    "text": "right, I'm g I won't even go through my uh history because it's too spicy in terms of like there's too many too much sensitive data because I I I don't care.",
+    "start": 155,
+    "duration": 9
+  },
+  {
+    "text": "I'm I'm giving it all my data, right?",
+    "start": 164,
+    "duration": 2
+  },
+  {
+    "text": "And it's like giving me all the good stuff. Let me just go through a couple use cases. All right. In terms of",
+    "start": 166,
+    "duration": 9
+  },
+  {
+    "text": "Peter's I mean I mean in terms of the Claude use case like the the one Anthropic showed is like organizational for like desktop files. I tried that. It",
+    "start": 175,
+    "duration": 9
+  },
+  {
+    "text": "was great. I think it like deleted hell of my hella files that I don't need in the downloads and it really sifted",
+    "start": 184,
+    "duration": 7
+  },
+  {
+    "text": "through um stuff there. So yeah, but in terms of what Peter mentioned, he was",
+    "start": 191,
+    "duration": 6
+  },
+  {
+    "text": "like, let me just like in terms of max output, he says you can control multiple",
+    "start": 197,
+    "duration": 7
+  },
+  {
+    "text": "browsers in parallel, which is powerful in itself um via the the Claude browser Chrome",
+    "start": 204,
+    "duration": 10
+  },
+  {
+    "text": "extension. So, if you guys don't know about Cloud Code, it's probably Peter's go-to for um it's like cursor, but Cloud Code is apparently is way cheaper.",
+    "start": 214,
+    "duration": 12
+  },
+  {
+    "text": "Uh they have like a max plan that's like unlimited, but like subject to abuse policies or whatever. Um and yeah, he's been playing around with it quite a bit.",
+    "start": 226,
+    "duration": 11
+  },
+  {
+    "text": "He's been using it to design our businesses. So we have one that's like will be building in stealth and yeah",
+    "start": 237,
+    "duration": 8
+  },
+  {
+    "text": "it's looking really promising and what he's been able to do with cloud code and cloud in general has been nothing short of amazing. Anyways that's his use case.",
+    "start": 245,
+    "duration": 9
+  },
+  {
+    "text": "Let me walk you through normie use cases for us. All right. Um,",
+    "start": 254,
+    "duration": 6
+  },
+  {
+    "text": "anyways, first up, what I did was I uploaded like I I was like, \"Oh, go through all",
+    "start": 260,
+    "duration": 7
+  },
+  {
+    "text": "my credit card statements, find any like any uh expenses that are too high. Give",
+    "start": 267,
+    "duration": 9
+  },
+  {
+    "text": "me a shout. See if I can conver like close this up.\" Right? So, I found it found 8,700",
+    "start": 276,
+    "duration": 7
+  },
+  {
+    "text": "per month, multiple 2K charges. What is this? Couldn't identify it. I was like, \"All right, you know what? I'll figure it out. We got me paying Sean. All",
+    "start": 283,
+    "duration": 8
+  },
+  {
+    "text": "right. From uh advice, my advice co-founder, you know me. So, this is probably proof that I don't lie about my revenue. It's just it's just what it is.",
+    "start": 291,
+    "duration": 12
+  },
+  {
+    "text": "Domain registars, you know, spending like 2K per month. Crazy. It's telling me that we have both school and circle.",
+    "start": 303,
+    "duration": 7
+  },
+  {
+    "text": "Like, what are you doing? Um the per month isn't some of it's like annual payments, right? So, Convert Kit Active Campaign. So, I actually identified",
+    "start": 310,
+    "duration": 8
+  },
+  {
+    "text": "Active Campaign. Went in and asked for a refund and they gave it to me because I was on I had an active campaign on on annual bill. Got a refund. Got 1K back.",
+    "start": 318,
+    "duration": 10
+  },
+  {
+    "text": "Thank you so much, Cloud Code. Save me $1,000.",
+    "start": 328,
+    "duration": 4
+  },
+  {
+    "text": "AI tools. Great, great, great. So, this is like a finance auditor. I I really like that as well. Use it to delete a bunch of files. Look at this.",
+    "start": 332,
+    "duration": 9
+  },
+  {
+    "text": "Like my folders look hella hella like clean right now. Um, let me show you guys. kind of looks like this right now.",
+    "start": 341,
+    "duration": 10
+  },
+  {
+    "text": "Show you guys. I hope it's uh nothing sensitive, but whatever, man. Like, what are you what are you guys going to do?",
+    "start": 351,
+    "duration": 8
+  },
+  {
+    "text": "Right? It looks like this.",
+    "start": 359,
+    "duration": 4
+  },
+  {
+    "text": "Sick, right? Like, it's just so clean now.",
+    "start": 363,
+    "duration": 5
+  },
+  {
+    "text": "I've always like approached um my downloads folder like with caution because I need a lot of this stuff, but",
+    "start": 368,
+    "duration": 8
+  },
+  {
+    "text": "once it's categorized, I think it's uh yeah, pretty saucy. Anyways, I asked uh Grock as well as",
+    "start": 376,
+    "duration": 7
+  },
+  {
+    "text": "Claude and Chad to give me ideas of what this like what Claude cowork would clap and it gave me a huge list of use cases.",
+    "start": 383,
+    "duration": 12
+  },
+  {
+    "text": "And let's just go through it. I'll go through it and then I'll just like I don't know, shoot the with you guys. Expense trackers, light version.",
+    "start": 395,
+    "duration": 7
+  },
+  {
+    "text": "Yeah, that sounds good. I don't even need to upload receipts. I just simply download it and then it's done. Document generators, professional docs without",
+    "start": 402,
+    "duration": 9
+  },
+  {
+    "text": "templates. Um, yeah, that's fine. I think I'd probably still use a template though. [snorts] File organizers already done. 30 seconds. Yeah, it took 30",
+    "start": 411,
+    "duration": 7
+  },
+  {
+    "text": "seconds. PDM PDF form fillers. This is super interesting because I would probably give it like a MD file that with all my details. Maybe not my sin.",
+    "start": 418,
+    "duration": 12
+  },
+  {
+    "text": "I'd probably want to, you know, write that myself. Yeah, this is sick. Resume formatting. Meh. Don't like this.",
+    "start": 430,
+    "duration": 8
+  },
+  {
+    "text": "Invoice receipt generators. No more $5 for 47 templates. Meh. Not really excited about that.",
+    "start": 438,
+    "duration": 8
+  },
+  {
+    "text": "Contract template businesses. Make me an NDA. Yeah, actually this these con document conversion services document to",
+    "start": 446,
+    "duration": 9
+  },
+  {
+    "text": "PDF. Yeah. Yeah, I would probably do that. Data entry services. Yes. Hell yeah. So like a lot of the stuff that I",
+    "start": 455,
+    "duration": 9
+  },
+  {
+    "text": "used to give to VAS, I've just been doing it myself witht claude. In fact,",
+    "start": 464,
+    "duration": 7
+  },
+  {
+    "text": "majority of our in-house team now I it's like a requirement to just use chatbt and a lot of our support staff for for",
+    "start": 471,
+    "duration": 9
+  },
+  {
+    "text": "example local rank if a bug comes in they write the prompt for our developer to go in and clean up. Crazy, right?",
+    "start": 480,
+    "duration": 8
+  },
+  {
+    "text": "Sick setup. Basic web scrapers. Hell yeah. You could use claude um co-work",
+    "start": 488,
+    "duration": 8
+  },
+  {
+    "text": "uh with the Chrome extension as a scraper. Like just go through. Only thing I don't like about claude is it",
+    "start": 496,
+    "duration": 7
+  },
+  {
+    "text": "asks for permission. Like bro, just do whatever you want, man. Like go crazy. Competitive research. Love this. Comparison tables on demand. Yes. Great.",
+    "start": 503,
+    "duration": 9
+  },
+  {
+    "text": "Um we are doing this for several. So we can have cloud code browse all like I'll give it a list of my um competitors. Go browse. Find out what the difference is.",
+    "start": 512,
+    "duration": 11
+  },
+  {
+    "text": "What's the uh what's some features we should launch? Stuff like that. Awesome.",
+    "start": 523,
+    "duration": 4
+  },
+  {
+    "text": "Lead list builder. Find 500. Yep, this is fine. Like light web scraping is nice, you know, like I just need, I don't know, 10 people.",
+    "start": 527,
+    "duration": 10
+  },
+  {
+    "text": "Nothing too crazy. Data summarizers. Sick. Market research. Sick. I love that.",
+    "start": 537,
+    "duration": 9
+  },
+  {
+    "text": "Simple automation tools. Yeah, Zapier for basic single tasks like one offers.",
+    "start": 546,
+    "duration": 4
+  },
+  {
+    "text": "Yeah. Like I think this is taking a bite out of Zapier's lunch.",
+    "start": 550,
+    "duration": 7
+  },
+  {
+    "text": "Kind of clapped. basic virtual assistants definitely clap no more scheduling. Yes, because it has a connection um",
+    "start": 557,
+    "duration": 9
+  },
+  {
+    "text": "cloud has connections to like let me show you guys like in terms of their connectors they have",
+    "start": 566,
+    "duration": 7
+  },
+  {
+    "text": "Google drive, Gmail, Google calendar, GitHub and cloud code uh sorry uh cloud",
+    "start": 573,
+    "duration": 7
+  },
+  {
+    "text": "and chrome and you can do customer uh custom connectors which is in beta right now. Pretty crazy. meeting note services. Yeah.",
+    "start": 580,
+    "duration": 11
+  },
+  {
+    "text": "Yeah. I don't know if it'll take notes though. Does this transcribe me? Email draft assistance. Yeah. So, like",
+    "start": 591,
+    "duration": 9
+  },
+  {
+    "text": "Google already has that built in, but like superhuman pretty clapped.",
+    "start": 600,
+    "duration": 6
+  },
+  {
+    "text": "Yeah. Screenshot annotation. Meh.",
+    "start": 606,
+    "duration": 6
+  },
+  {
+    "text": "Presentation outline tools. Yes. already do that in chatbt but like having it as a desktop app would definitely help blog",
+    "start": 612,
+    "duration": 7
+  },
+  {
+    "text": "to Twitter thread to LinkedIn repurposing tools. Yes. So chat GBT for X chatbt for lawyers chatbt for real estate agents chatbt for recruiters",
+    "start": 619,
+    "duration": 10
+  },
+  {
+    "text": "pretty much chatbt for X is clapped because you can either just use chatbt or you use cloud um co-work because it's",
+    "start": 629,
+    "duration": 7
+  },
+  {
+    "text": "for normies. I think overall all all in all very promising. I still need to play around with it a bit more. So, it's",
+    "start": 636,
+    "duration": 8
+  },
+  {
+    "text": "jury's still out if I'm going to keep this cuz like it's 200 bucks per month, right? It's pretty saucy. I'm not going to go in and be like, \"Yo, everyone go",
+    "start": 644,
+    "duration": 7
+  },
+  {
+    "text": "drop 200 bucks.\" I'll keep you guys posted. Of course, I paid it so you guys don't have to. Don't buy it just yet.",
+    "start": 651,
+    "duration": 8
+  },
+  {
+    "text": "I'm still haven't decided if it's good.",
+    "start": 659,
+    "duration": 2
+  },
+  {
+    "text": "Anyways, let me answer some questions from the day before. Great information.",
+    "start": 661,
+    "duration": 4
+  },
+  {
+    "text": "Thank you. Thank you. Thank you. Top comments. Thank you.",
+    "start": 665,
+    "duration": 8
+  },
+  {
+    "text": "I use this ripped off. No support. Ruined the business. Yeah, sure, buddy.",
+    "start": 673,
+    "duration": 9
+  },
+  {
+    "text": "Uh, just search him. Couldn't find it.",
+    "start": 682,
+    "duration": 5
+  },
+  {
+    "text": "Great information. Was looking forward to Thank you. Thank you. Thank you. One more subscriber. Good. Thank you.",
+    "start": 687,
+    "duration": 10
+  },
+  {
+    "text": "Thank you.",
+    "start": 697,
+    "duration": 2
+  },
+  {
+    "text": "this or a geo agency on top of your offers. Which one's more high margin? I think if you're just starting out, geo agency is the play more videos like this. Thank you.",
+    "start": 699,
+    "duration": 11
+  },
+  {
+    "text": "Only problem was lip syncing.",
+    "start": 710,
+    "duration": 3
+  },
+  {
+    "text": "Oh, try uh I don't if you guys want me to do another one, I found a better one is with Hey Genen. So, check check that out first. Stop with this influencer",
+    "start": 713,
+    "duration": 8
+  },
+  {
+    "text": "stuff hurting your brand. Eh, I'll do whatever I want. Maybe add value instead of destroying it. I said this guy's not going to make it in life.",
+    "start": 721,
+    "duration": 8
+  },
+  {
+    "text": "Funny thing is, check out his um subscriptions. This guy's 100% confirmed not going to make it in life. Anyways, that's it for now.",
+    "start": 729,
+    "duration": 10
+  }
+]

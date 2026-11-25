@@ -1,0 +1,62 @@
+{
+  "videoId": "ghf8R_G9oNs",
+  "title": "I Let Claude Cowork Run My Business for a Day",
+  "channel": "Jacky Chou from Indexsy",
+  "channelHandle": "@indexsy",
+  "channelId": "UCS1LT_WoYAIHW5KcUNxXYEw",
+  "description": "📝 Get all my show notes\nhttps://marketingletter.com/bip-sheet/\n\n▶️ Subscribe to be a YouTube member https://www.youtube.com/channel/UCS1LT_WoYAIHW5KcUNxXYEw/join\n\n🔗 The rest of my links\nhttps://jackychou.com/\n\n📚 Chapters\n00:00 Introduction and Announcements\n01:05 Revenue Report and Sponsor Message\n02:11 Introducing Claude Cowork\n02:51 Claude Cowork Use Cases\n04:18 Personal Finance Management with Claude\n06:19 Additional Claude Cowork Features\n11:01 Q&A and Viewer Comments\n12:15 Conclusion and Sign-Off",
+  "duration": 739,
+  "publishDate": "2026-01-13",
+  "viewCount": 2509,
+  "url": "https://www.youtube.com/watch?v=ghf8R_G9oNs",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/ghf8R_G9oNs/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Introduction and Announcements",
+      "start": 0,
+      "end": 65
+    },
+    {
+      "title": "Revenue Report and Sponsor Message",
+      "start": 65,
+      "end": 131
+    },
+    {
+      "title": "Introducing Claude Cowork",
+      "start": 131,
+      "end": 171
+    },
+    {
+      "title": "Claude Cowork Use Cases",
+      "start": 171,
+      "end": 258
+    },
+    {
+      "title": "Personal Finance Management with Claude",
+      "start": 258,
+      "end": 379
+    },
+    {
+      "title": "Additional Claude Cowork Features",
+      "start": 379,
+      "end": 661
+    },
+    {
+      "title": "Q&A and Viewer Comments",
+      "start": 661,
+      "end": 735
+    },
+    {
+      "title": "Conclusion and Sign-Off",
+      "start": 735,
+      "end": 739
+    }
+  ]
+}

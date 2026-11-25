@@ -1,0 +1,77 @@
+{
+  "videoId": "o_eg2TtXAO0",
+  "title": "Claude runs my entire business",
+  "channel": "How I AI",
+  "channelHandle": "@howiaipodcast",
+  "channelId": "UCRYY7IEbkHLH_ScJCu9eWDQ",
+  "description": "Grace Clarke is an AI educator and former marketing consultant who taught herself Claude Code earlier this year and built a curriculum out of the process. She now runs her entire service business on the tools she builds with Claude, including a pipeline operator, a proposal maker, and a Gmail replacement she built in under 30 minutes, and teaches individuals and teams to do the same.\n\n*What you’ll learn:*\n1. How to build an hourly pipeline in Claude that moves clients through your process automatically\n2. Why Grace ditched traditional proposals for password-protected, interactive HTML documents built in Claude\n3. How she uses a “voice guide” skill file so every Claude output sounds like her, not like AI slop\n4. The two-step forcing function she teaches non-technical clients to build the muscle of opening Claude\n5. Why she built in Claude Code first, then handed off to Claude Cowork via a markdown session file\n6. How she replaced Gmail entirely with a custom inbox\n7. Why she teaches “intent engineering” instead of prompt engineering, and what that looks like in practice\n8. How she uses Claude on her phone, on walks, to track workouts and manage plants alongside client work\n\n*Brought to you by:*\nBolt.new—Turn your idea into a real product: https://bolt.new/partner/howiai\nHyperagent—Deploy fleets of agents that handle real work: https://www.hyperagent.com/howiai\n\n*In this episode, we cover:*\n(00:00) Grace’s background and why she started building with Claude\n(04:48) The pipeline operator: what it is and how it runs her business every hour\n(08:48) Building the muscle memory to use AI\n(12:02) What goes into building a skill file (voice guide, proposal rules, versioning)\n(13:50) How she built her proposal maker\n(16:15) The voice guide: teaching Claude how she thinks, not just how she writes\n(21:22) Live demo of the custom Gmail replacement built in Cowork\n(30:44) Workout tracking, plant photos, and tiny daily Claude habits\n(34:51) The biggest misconception holding people back from adopting AI\n(38:36) What Grace does when Claude is not giving her what she wants\n(40:38) Claude builds a proposal for Claire in real time\n\n*Blog and detailed workflow walkthroughs from this episode:*\nGrace Clarke’s Claude Workflows for Business Automation and Rebuilding Gmail\nhttps://www.chatprd.ai/how-i-ai/claude-workflows-for-business-automation-and-managing-gmail\n↳ Automate Client Proposals and Onboarding with a Claude “Pipeline Operator”\nhttps://www.chatprd.ai/how-i-ai/workflows/automate-client-proposals-and-onboarding-with-a-claude-pipeline-operator\n↳ How to Rebuild Your Gmail Inbox Inside Claude to Manage Email\nhttps://www.chatprd.ai/how-i-ai/workflows/how-to-rebuild-your-gmail-inbox-inside-claude-to-manage-email\n↳ Create an Automated Workout Tracker with a Simple Claude Voice Note\nhttps://www.chatprd.ai/how-i-ai/workflows/create-an-automated-workout-tracker-with-a-simple-claude-voice-note\n\n*Tools referenced:*\n• Claude: https://claude.ai\n• Claude Code: https://claude.ai/code\n• Netlify: https://www.netlify.com\n• Google Forms: https://forms.google.com\n• Google Sheets: https://sheets.google.com\n• Google Cloud (for service accounts and custom connectors): https://cloud.google.com\n\n*Other references:*\n• Stratechery by Ben Thompson: https://stratechery.com\n\n*Where to find Grace Clarke:*\nLinkedIn: https://www.linkedin.com/in/gracegclarke/\nX: https://x.com/graceclarke?lang=en\n\n*Where to find Claire Vo:*\nChatPRD: https://www.chatprd.ai/\nWebsite: https://clairevo.com/\nLinkedIn: https://www.linkedin.com/in/clairevo/\nX: https://x.com/clairevo\n\n_Production and marketing by https://penname.co/._\n_For inquiries about sponsoring the podcast, email jordan@penname.co._",
+  "duration": 2589,
+  "publishDate": "2026-08-10",
+  "viewCount": 20817,
+  "url": "https://www.youtube.com/watch?v=o_eg2TtXAO0",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/o_eg2TtXAO0/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Grace’s background and why she started building with Claude",
+      "start": 0,
+      "end": 288
+    },
+    {
+      "title": "The pipeline operator: what it is and how it runs her business every hour",
+      "start": 288,
+      "end": 528
+    },
+    {
+      "title": "Building the muscle memory to use AI",
+      "start": 528,
+      "end": 722
+    },
+    {
+      "title": "What goes into building a skill file (voice guide, proposal rules, versioning)",
+      "start": 722,
+      "end": 830
+    },
+    {
+      "title": "How she built her proposal maker",
+      "start": 830,
+      "end": 975
+    },
+    {
+      "title": "The voice guide: teaching Claude how she thinks, not just how she writes",
+      "start": 975,
+      "end": 1282
+    },
+    {
+      "title": "Live demo of the custom Gmail replacement built in Cowork",
+      "start": 1282,
+      "end": 1844
+    },
+    {
+      "title": "Workout tracking, plant photos, and tiny daily Claude habits",
+      "start": 1844,
+      "end": 2091
+    },
+    {
+      "title": "The biggest misconception holding people back from adopting AI",
+      "start": 2091,
+      "end": 2316
+    },
+    {
+      "title": "What Grace does when Claude is not giving her what she wants",
+      "start": 2316,
+      "end": 2438
+    },
+    {
+      "title": "Claude builds a proposal for Claire in real time",
+      "start": 2438,
+      "end": 2589
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "videoId": "OK2E3rpaun0",
+  "title": "Claude AI for Business: The Complete Marketing Tutorial",
+  "channel": "HubSpot Marketing",
+  "channelHandle": "@HubSpotMarketing",
+  "channelId": "UCVeuau7DLrg7zlAjxxDbdww",
+  "description": "Learn how to use Claude AI beyond the basics — 4 levels of tools that help marketers automate research, content, and entire workflows from one platform.\n*FREE Guide: How to Use Claude at Work (prompting frameworks, workflow templates + ready-to-steal prompts):* 🔗 https://clickhubspot.com/i9m7\n\nMost marketers are only using Claude for the basics — writing emails, blog posts, and subject lines. But there are actually 4 levels to the Claude ecosystem, and unlocking all of them means running entire marketing operations from a single AI platform.\n\nIn this tutorial, we break down every level of Claude — Chat, Cowork, Chrome, and Code — so you can go from casual AI user to running a full AI-powered marketing system. No other AI platform gives you this kind of stack.\n\nIn this video, you'll discover:\n\n-Why Claude's context window changes everything — and how to use it to eliminate constant re-explaining\n-How to set up Projects, Custom Styles, and Skills so Claude always knows your brand\n-How Claude Cowork connects directly to Google Drive, Gmail, Slack, and PowerPoint to deliver finished files — not just drafts\n-How the Claude Chrome extension can browse the web, extract analytics data, and automate repetitive browser tasks on your behalf\n-How to run multiple AI agents simultaneously for SEO audits, ad copy, and analytics — all in the background while you focus on strategy\n\nTimestamps:\n00:00 — Introduction: Why Claude Is Different From ChatGPT & Gemini\n01:15 — Level 1: Claude Chat — Context Windows, Artifacts, Projects & Custom Styles\n05:48 — Level 2: Claude Cowork — Let Claude Do the Work For You (Files, Folders & Integrations)\n07:31 — Level 3: Claude in Chrome — Browser Automation, Research & Workflow Recording\n08:59 — Level 4: Claude Code — How to Run an AI Marketing Team (No Coding Required)\n10:33 — Where to Start + Free Resources\n\nWhether you're an SMB owner, a marketer, or an entrepreneur looking to scale your output without scaling your headcount, this tutorial shows you exactly how to build an AI-powered marketing system using Claude — starting with level one and working all the way to a fully automated marketing operation.\n\nSubscribe for more HubSpot\n🔗 https://clickhubspot.com/t90m\n\n📙 FREE Certification Courses\nDigital Marketing Certification:\n👉 https://clickhubspot.com/od6\nSocial Media Marketing Course:\n👉 https://clickhubspot.com/Social-Media-Certification\nSEO Training Course:\n👉 https://clickhubspot.com/SEO-Training-Course\nEmail Marketing Course:\n👉 https://clickhubspot.com/Email-Marketing-Certification\n\nAbout HubSpot\nHubSpot is a customer platform that provides education, software, and support to help businesses grow better. The platform includes marketing, sales, service, commerce, operations, and website management products that start free and scale to meet our customers’ needs at any stage of growth. Today, thousands of customers around the world use HubSpot’s powerful and easy-to-use tools and apps to attract, engage, and delight customers.\n\n⚠️ Disclaimer\nThe videos on our YouTube channel are for informational purposes only, and are not intended as an endorsement for any of the products or services that we feature.\n\n#HubSpot #AIMarketing #ClaudeAI",
+  "duration": 687,
+  "publishDate": "2026-04-20",
+  "viewCount": 24220,
+  "url": "https://www.youtube.com/watch?v=OK2E3rpaun0",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/OK2E3rpaun0/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": false
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Introduction: Why Claude Is Different From ChatGPT & Gemini",
+      "start": 0,
+      "end": 75
+    },
+    {
+      "title": "Level 1: Claude Chat — Context Windows, Artifacts, Projects & Custom Styles",
+      "start": 75,
+      "end": 348
+    },
+    {
+      "title": "Level 2: Claude Cowork — Let Claude Do the Work For You (Files, Folders & Integrations)",
+      "start": 348,
+      "end": 451
+    },
+    {
+      "title": "Level 3: Claude in Chrome — Browser Automation, Research & Workflow Recording",
+      "start": 451,
+      "end": 539
+    },
+    {
+      "title": "Level 4: Claude Code — How to Run an AI Marketing Team (No Coding Required)",
+      "start": 539,
+      "end": 633
+    },
+    {
+      "title": "Where to Start + Free Resources",
+      "start": 633,
+      "end": 687
+    }
+  ]
+}

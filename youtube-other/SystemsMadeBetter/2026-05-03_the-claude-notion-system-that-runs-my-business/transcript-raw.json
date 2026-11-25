@@ -1,0 +1,1427 @@
+[
+  {
+    "text": "Oh, wow. Love this. How about that?",
+    "start": 0,
+    "duration": 3
+  },
+  {
+    "text": "Since I released my Claude Co-work video, the question I've had more than any other is, \"Are you still using Notion? And if so, how do you use them",
+    "start": 3,
+    "duration": 8
+  },
+  {
+    "text": "together?\" Well, this video answers [music] that question. Short answer, yes. And I'm using them together every",
+    "start": 11,
+    "duration": 7
+  },
+  {
+    "text": "day. I got to say, the results are absolutely awesome, including presentations like this. By the end of this video, then you'll know exactly",
+    "start": 18,
+    "duration": 8
+  },
+  {
+    "text": "when to reach for each one. Why notion is where I think teamwork and complex context gets managed and works. And",
+    "start": 26,
+    "duration": 9
+  },
+  {
+    "text": "co-work is where thinking, building, and strategy happen for me. I'll also show you how both my notion and my Claude",
+    "start": 35,
+    "duration": 8
+  },
+  {
+    "text": "setup have the same architecture, specialist agents, knowledge bases, and skills libraries running in both, and",
+    "start": 43,
+    "duration": 7
+  },
+  {
+    "text": "how you [music] can do the same. Now, I spent the last 6 months trying to work out which AI tools are the right choice for founders, small businesses,",
+    "start": 50,
+    "duration": 9
+  },
+  {
+    "text": "entrepreneurs right now without needing to be some technical wizard. The two that keep coming out on top have to be Notion and Claude. And whilst AI",
+    "start": 59,
+    "duration": 9
+  },
+  {
+    "text": "development seem to be shipping weekly, here's where my current setup sits.",
+    "start": 68,
+    "duration": 4
+  },
+  {
+    "text": "Notion personal agent [music] with specialist modes built for my own day-to-day work. notion custom agents",
+    "start": 72,
+    "duration": 7
+  },
+  {
+    "text": "running in the background for the jobs that earn their keep and offer a return on investment and then claude co-work on the desktop side for thinking writing",
+    "start": 79,
+    "duration": 9
+  },
+  {
+    "text": "and crossfile work. Now I recently released co-work OS a templated file system and instruction set that on",
+    "start": 88,
+    "duration": 7
+  },
+  {
+    "text": "boards you to claude co-work which really mirrors my business OS setup in notion. It's built for Claude desktop",
+    "start": 95,
+    "duration": 7
+  },
+  {
+    "text": "and thanks to all the current beta users using it. Send me your feedback via the links in the PDFs. I'd love to hear from you and well everyone else please go and",
+    "start": 102,
+    "duration": 8
+  },
+  {
+    "text": "check out Claude Co-work OS link below because people seem to be loving it and I am too. The best thing it actively onboards you better than 99% of users to",
+    "start": 110,
+    "duration": 9
+  },
+  {
+    "text": "use Claude Co-work. So go check it out if you're new here. If all this is starting to feel like you're the one falling behind, relax for a moment. The",
+    "start": 119,
+    "duration": 9
+  },
+  {
+    "text": "truth is that around 0.3% of people are actually using useful bespoke AI right",
+    "start": 128,
+    "duration": 7
+  },
+  {
+    "text": "now to get work done. So, you're not late. You're genuinely early, but that window is probably closing. And well, with this video, I'm about to move you",
+    "start": 135,
+    "duration": 8
+  },
+  {
+    "text": "further up the leaderboard. So, check you're actually subscribed here and let's get started.",
+    "start": 143,
+    "duration": 9
+  },
+  {
+    "text": "My notion setup has three layers. And once you see them, you'll spot the same pattern in everything that I'm doing across my systems. There's the business",
+    "start": 152,
+    "duration": 9
+  },
+  {
+    "text": "OS layer. This is essentially the workspace that we've built out that we can interact with. We've got a content manager where we manage our videos. We",
+    "start": 161,
+    "duration": 9
+  },
+  {
+    "text": "have areas uh dashboards, projects dashboards where we can view our projects and track processes. It allows",
+    "start": 170,
+    "duration": 9
+  },
+  {
+    "text": "me to look after my team resources, goal setting. There's a meeting notes system",
+    "start": 179,
+    "duration": 7
+  },
+  {
+    "text": "where I'm using AI meeting notes to record. you can start transcribing and then use AI notes to summarize. So all",
+    "start": 186,
+    "duration": 9
+  },
+  {
+    "text": "of that is just working in a pretty standard way in notion. Now the key to a good first part of a system is going to be a solid database system. And so we",
+    "start": 195,
+    "duration": 8
+  },
+  {
+    "text": "manage everything in system databases down here. They're all listed in this area. And that just allows me to be able to keep all my information consolidated",
+    "start": 203,
+    "duration": 8
+  },
+  {
+    "text": "in one place. [music] Now the personal [music] agent is the",
+    "start": 211,
+    "duration": 8
+  },
+  {
+    "text": "second layer and this is the kind of assistant of specialist coaches and tools within notion that knows notion",
+    "start": 219,
+    "duration": 7
+  },
+  {
+    "text": "better than any other agent. It's the closest thing I've got to a small team.",
+    "start": 226,
+    "duration": 5
+  },
+  {
+    "text": "It allows me to build things like a productivity coach, a decision coach, a content strategist. I've even got a business strategist. What's great about",
+    "start": 231,
+    "duration": 8
+  },
+  {
+    "text": "this is it's one entry point that picks the right mode based on what I ask it.",
+    "start": 239,
+    "duration": 5
+  },
+  {
+    "text": "Whatever I ask it, it will then pick a set of specialist instructions designed to work within notion and follow them, meaning that I get these specialists",
+    "start": 244,
+    "duration": 8
+  },
+  {
+    "text": "without burning through credits. And it allows me to do the same single chat with loads of specific specialists. Take",
+    "start": 252,
+    "duration": 8
+  },
+  {
+    "text": "a look at this. We have an agent hub as part of our system. The global instructions in Notion for personal agent, you can set a single page that",
+    "start": 260,
+    "duration": 8
+  },
+  {
+    "text": "will influence its behavior. And what I've done with agent OS, a templated system that I've built, is create a a mode protocol. It essentially selects",
+    "start": 268,
+    "duration": 9
+  },
+  {
+    "text": "specialist agents. They each have their own sub agent playbooks. Now, this will look different to my current templated version because I've been updating it.",
+    "start": 277,
+    "duration": 9
+  },
+  {
+    "text": "And what I'm doing is building out sub aents in this system here. I'm also creating a skills database that backs",
+    "start": 286,
+    "duration": 7
+  },
+  {
+    "text": "that up. So, it means that each agent is related to a set of skills. So if we go back to the agent hub, this is the latest development I've added to this",
+    "start": 293,
+    "duration": 9
+  },
+  {
+    "text": "below that a skills and standard operating procedure library. What's brilliant now about notion much like in Claude is you can create skills. And the",
+    "start": 302,
+    "duration": 9
+  },
+  {
+    "text": "reason that I want this in here is because notion's personal agent is an expert on using notion. The other thing if you're going to go and use Claude and",
+    "start": 311,
+    "duration": 8
+  },
+  {
+    "text": "action via the MCP take actions in notion big jobs like writing entire databases and pages. one, it's not as",
+    "start": 319,
+    "duration": 7
+  },
+  {
+    "text": "trained on it, but two, it's going to cost you a lot of tokens to connect via the MCP. Using it within notion is going to allow you with personal agent to",
+    "start": 326,
+    "duration": 9
+  },
+  {
+    "text": "select any of these models, Claude, Gemini, GPT, all of the rest of it. I have pretty unlimited use at the moment of it. So, it's super powerful. Now,",
+    "start": 335,
+    "duration": 9
+  },
+  {
+    "text": "yes, it's only prompt and response, but you can do a huge amount in there. So, I'm just going to test this new Proformer version out. And what's going",
+    "start": 344,
+    "duration": 8
+  },
+  {
+    "text": "to happen is when that's running for personal agent, it will follow this mode protocol, pick a specific mode that is",
+    "start": 352,
+    "duration": 8
+  },
+  {
+    "text": "most applicable to what we're doing and run it. And we could say, please explain how you operate with your sub modes and",
+    "start": 360,
+    "duration": 9
+  },
+  {
+    "text": "skills. There's an orchestration layer that runs the voice profile, which you can see here. My beliefs and stance, non-negotiable, personality structures.",
+    "start": 369,
+    "duration": 9
+  },
+  {
+    "text": "I've written all of this out. and then an anti-AII writing style guide very similar as you'll see in my Claude system. And then we have all of the",
+    "start": 378,
+    "duration": 8
+  },
+  {
+    "text": "modes that it will run and then there's a skills layer which it can select to use. So yeah, really cool. The joy of",
+    "start": 386,
+    "duration": 8
+  },
+  {
+    "text": "this is it then means we have all of our information consolidated not only for clear viewing as a team, as individuals,",
+    "start": 394,
+    "duration": 7
+  },
+  {
+    "text": "as humans in the process where we can actually see really solid reporting views. We then also have a set of specialists that we can call upon as we",
+    "start": 401,
+    "duration": 8
+  },
+  {
+    "text": "work. This allows me to do busy work, strategy, coaching, that kind of stuff with expert agents. And my favorite",
+    "start": 409,
+    "duration": 8
+  },
+  {
+    "text": "final addition to the personal agent layer is this that we could also create agent brains. So for example, I have an",
+    "start": 417,
+    "duration": 7
+  },
+  {
+    "text": "online business marketing knowledge base which essentially just takes loads of key strategies listed into the database",
+    "start": 424,
+    "duration": 8
+  },
+  {
+    "text": "that I've seeded and the agent that is served by it then answers only based on what's in that knowledge base. So if we",
+    "start": 432,
+    "duration": 8
+  },
+  {
+    "text": "go back to online business strategist mode, you'll see it will then be required to follow key instructions, but",
+    "start": 440,
+    "duration": 8
+  },
+  {
+    "text": "then also base all of its information on what's in that knowledge base. Really powerful. So in notion, let's select a",
+    "start": 448,
+    "duration": 8
+  },
+  {
+    "text": "mode. Let's do opus because it's really similar. And I'm going to say to it something like this. Let's make a plan",
+    "start": 456,
+    "duration": 5
+  },
+  {
+    "text": "for launching the Aentic Business OS and build on the work we've already done.",
+    "start": 461,
+    "duration": 8
+  },
+  {
+    "text": "Please check all of the related notes to the Aentic business big knowledge project that we're building in projects and come back to me with an overview of",
+    "start": 469,
+    "duration": 8
+  },
+  {
+    "text": "where we're currently at for launching this and what the next steps might be.",
+    "start": 477,
+    "duration": 3
+  },
+  {
+    "text": "So I've used Whisper Flow to drop that in. I'm going to send that to the agent and we can let that run. And while we do that, I can go and check where we're at",
+    "start": 480,
+    "duration": 9
+  },
+  {
+    "text": "myself. So we can go and find our Agentic Business Accelerator plans. And in here I can see what we've been working on, some of the ideas, where",
+    "start": 489,
+    "duration": 8
+  },
+  {
+    "text": "current tasks are at, and I can go and take a look at the new template that we are working on. Now, what's really cool",
+    "start": 497,
+    "duration": 7
+  },
+  {
+    "text": "is you can see here that it's actively selecting mode 7, the online business and marketing strategist. That is the correct mode for this planning process.",
+    "start": 504,
+    "duration": 10
+  },
+  {
+    "text": "It's checked out the information. It's had a think about where we're at. It's looked at the actual template system.",
+    "start": 514,
+    "duration": 5
+  },
+  {
+    "text": "It's doing a shedload of work that is all very specific to it being in notion that I just don't think Claude connecting into it would necessarily be",
+    "start": 519,
+    "duration": 8
+  },
+  {
+    "text": "able to find as easily. We've worked out our ecosystem. It's looking at pricing strategic decisions still to make adjacent work, how we're going to work",
+    "start": 527,
+    "duration": 8
+  },
+  {
+    "text": "through the next few months, and I can get this to save it as a report. I can build and work with it. Now, what I love about this is it kind of becomes your",
+    "start": 535,
+    "duration": 9
+  },
+  {
+    "text": "co-pilot. you can work alongside it, check in, ask questions, get opinions, and know that it's basing its feedback",
+    "start": 544,
+    "duration": 7
+  },
+  {
+    "text": "and responses on the knowledge base it's linked to. And there is that agentic business product ecosystem. It's",
+    "start": 551,
+    "duration": 7
+  },
+  {
+    "text": "relating into that. Now, I think what matters most about why I'm using personal agent in notion like this right",
+    "start": 558,
+    "duration": 8
+  },
+  {
+    "text": "now is because I don't switch tools to switch context. I work in one place where our business lives. And for a",
+    "start": 566,
+    "duration": 7
+  },
+  {
+    "text": "team, Notion is still the best place to do that in my opinion. One agent, multiple modes, the closest thing to a small team in your sidebar.",
+    "start": 573,
+    "duration": 14
+  },
+  {
+    "text": "So layer three is custom agents running in the background. These are the ones with their own page instructions, triggers, and schedules. I use these",
+    "start": 587,
+    "duration": 9
+  },
+  {
+    "text": "sparingly. They're credit based. So the rule is high leverage repetitive structured data jobs only. An example is",
+    "start": 596,
+    "duration": 8
+  },
+  {
+    "text": "something like this. Three custom agents that are really earning their keep right now. A customer support playbook curator. This sweeps the support inbox",
+    "start": 604,
+    "duration": 9
+  },
+  {
+    "text": "for better creating for templates and sales. It drafts SOPs and playbook responses that have proven to work. This",
+    "start": 613,
+    "duration": 9
+  },
+  {
+    "text": "means that we're gradually building a system that would allow an agent to triage first emails. Pretty cool. Things",
+    "start": 622,
+    "duration": 7
+  },
+  {
+    "text": "like a weekly briefer that can brief the team on what's coming up. And one of my favorite new features in Notion is the ability to autofill with database",
+    "start": 629,
+    "duration": 9
+  },
+  {
+    "text": "agents. So again, these are automated custom agents that work within databases, something Claude couldn't do specifically. I'll show you what that",
+    "start": 638,
+    "duration": 7
+  },
+  {
+    "text": "looks like in just a moment. But first, we need the qualifiers for how and when we would use these. And I'd answer these",
+    "start": 645,
+    "duration": 7
+  },
+  {
+    "text": "two questions before the agent earns its credits in notion. One, would you do",
+    "start": 652,
+    "duration": 7
+  },
+  {
+    "text": "this every week if the agent didn't? And does it have a clear, measurable return on investment? If both of these are yes,",
+    "start": 659,
+    "duration": 8
+  },
+  {
+    "text": "then it's worth setting it up in Notion and probably not in Claude. I'll talk to you about scheduled tasks, routine tasks, and saving money on automated",
+    "start": 667,
+    "duration": 8
+  },
+  {
+    "text": "processes with agents in a little bit when we move on to Claude co-work. So, let's take a little look at a custom agent in the wild for both databases and",
+    "start": 675,
+    "duration": 9
+  },
+  {
+    "text": "regular tasks. So, if we go into the sidebar here, you'll see my custom agents. So, here is Walt, my weekly briefer, and we have settings up here",
+    "start": 684,
+    "duration": 9
+  },
+  {
+    "text": "where we can have him scheduled on a trigger every Monday and he just sends me an email. He's got a workflow guide.",
+    "start": 693,
+    "duration": 8
+  },
+  {
+    "text": "He has tools and access and he has triggers that run him. The best thing about this is we then also have monthly usage reports for the credits up here.",
+    "start": 701,
+    "duration": 11
+  },
+  {
+    "text": "And we can set a limit to the amount of money we're happy to use now, which is really good. There's also great news on notion custom agents, which is Notion",
+    "start": 712,
+    "duration": 9
+  },
+  {
+    "text": "have slashed the prices. But not only that, they've also given us down the bottom here far more options for which",
+    "start": 721,
+    "duration": 7
+  },
+  {
+    "text": "model to use. And for a reporting agent like this, Opus is massively overkill.",
+    "start": 728,
+    "duration": 5
+  },
+  {
+    "text": "So, we could just strip it down to a much more affordable version, which is really nice and it's going to make the whole thing much more usable. But one of",
+    "start": 733,
+    "duration": 9
+  },
+  {
+    "text": "my favorite use cases is Andrea, our customer service analyzer. She runs on a schedule, builds a report from reading",
+    "start": 742,
+    "duration": 9
+  },
+  {
+    "text": "our emails and reporting on what's happening. And then the best thing about it is in settings, if we just go and see",
+    "start": 751,
+    "duration": 7
+  },
+  {
+    "text": "the connections she has, she is linked to our customer service weekly report database. And that allows her to create reports. So we can click into the report",
+    "start": 758,
+    "duration": 9
+  },
+  {
+    "text": "and we get a full list of trends, issues identified, successes, some nice quotations that we can then automate and",
+    "start": 767,
+    "duration": 9
+  },
+  {
+    "text": "send into our processes. Really cool stuff. And as for those database agents, if we swing down into our workspace,",
+    "start": 776,
+    "duration": 8
+  },
+  {
+    "text": "let's go and check out. So, here's a great example. We've got my productivity and life management knowledge base. This is a knowledge base for my productivity",
+    "start": 784,
+    "duration": 8
+  },
+  {
+    "text": "coach that can uh help me with specific frameworks and strategies and guide me.",
+    "start": 792,
+    "duration": 6
+  },
+  {
+    "text": "Now, let's say that we wanted the key insight to be updated automatically uh when we add new items. We can click onto",
+    "start": 798,
+    "duration": 8
+  },
+  {
+    "text": "this and use AI autofill. And you'll see we have the option to do either basic or custom agent. If we click on custom",
+    "start": 806,
+    "duration": 9
+  },
+  {
+    "text": "agent, we then have database agents which can be used to specifically work",
+    "start": 815,
+    "duration": 7
+  },
+  {
+    "text": "within a database. This increases intelligence. This allows you to work out credit usage. Select your agent",
+    "start": 822,
+    "duration": 8
+  },
+  {
+    "text": "model. So we could keep it as a simple one. And you can see intelligence is low, cost is low, speed is high. If we swap it to something like Opus 4.7, we",
+    "start": 830,
+    "duration": 9
+  },
+  {
+    "text": "see cost is high and intelligence is high. So this really allows you to be quite granular in how you build out your system. You can get it to update",
+    "start": 839,
+    "duration": 9
+  },
+  {
+    "text": "specific items. So it could fill out entire databases for you. You can set recurrences, onpage updates, onpage",
+    "start": 848,
+    "duration": 8
+  },
+  {
+    "text": "creation. There's a ton of stuff you can do here. And you can set in autofill. So there really is a lot that happens and this is why I think it's so important to",
+    "start": 856,
+    "duration": 8
+  },
+  {
+    "text": "remember that custom agents in notion are really worth using for the right use case. If they've got a return on investment, if they're managing detailed",
+    "start": 864,
+    "duration": 10
+  },
+  {
+    "text": "data or specific workflows that you manage with your team in the notion workspace, still the best place to manage it across your team. You can set",
+    "start": 874,
+    "duration": 7
+  },
+  {
+    "text": "them going with granular control, [music] hone them in for good value responses, and they'll do a lot. So really cool.",
+    "start": 881,
+    "duration": 11
+  },
+  {
+    "text": "[music] So that's where my team's work lives. Structured databases in Notion is where we're getting our work done and",
+    "start": 892,
+    "duration": 8
+  },
+  {
+    "text": "it's why Notion Agent is still really relevant to us. But there is a whole layer of work that doesn't really sit",
+    "start": 900,
+    "duration": 7
+  },
+  {
+    "text": "cleanly in a database that's shared and that is local files on your computer.",
+    "start": 907,
+    "duration": 5
+  },
+  {
+    "text": "Think of design exports, PDFs, cross tool research, messy personal admin, or just your general personal work that you",
+    "start": 912,
+    "duration": 8
+  },
+  {
+    "text": "need to do on a computer that you don't want to share in a shared workspace. And that's where co-work comes in. The way that I use it might surprise you because",
+    "start": 920,
+    "duration": 9
+  },
+  {
+    "text": "it's not loose or chaotic. It mirrors my notion setup almost exactly. For me, if notion is where teamwork gets done,",
+    "start": 929,
+    "duration": 9
+  },
+  {
+    "text": "co-work is where thinking, building, and strategy happens. It's the same architecture but a different tool for different jobs. Now I've written here",
+    "start": 938,
+    "duration": 8
+  },
+  {
+    "text": "power in notion close on disk. So what does that actually mean? Well, it means that my notion system loosely mirrors",
+    "start": 946,
+    "duration": 7
+  },
+  {
+    "text": "Thiago Forte's power method. That is the idea of organizing your work into projects, specific jobs with multiple",
+    "start": 953,
+    "duration": 7
+  },
+  {
+    "text": "tasks, areas, consistent continuous parts of your work or life that you need to organize information around",
+    "start": 960,
+    "duration": 8
+  },
+  {
+    "text": "resources. So that might be information, research, documentation, SOPs, and increasing with AI is things like",
+    "start": 968,
+    "duration": 7
+  },
+  {
+    "text": "templated pages and skills. And then archives, a place where you can keep archive material in case you need it later. What we're really talking about here is how to organize a second brain.",
+    "start": 975,
+    "duration": 11
+  },
+  {
+    "text": "So this video might help you decide which one you prefer, or it might convince you, like me, to use both together. So let's look at this power",
+    "start": 986,
+    "duration": 9
+  },
+  {
+    "text": "method in Co-work and how it compares in a moment to notion. First of all, a lot of you might have spotted something like this in Claude Coowwork projects. I'm",
+    "start": 995,
+    "duration": 8
+  },
+  {
+    "text": "not actually using it. And the reason is I think that using a folder structure can be far more effective. So, if we",
+    "start": 1003,
+    "duration": 7
+  },
+  {
+    "text": "jump to file structure here, co-work OS, this is the folder that you would point Claude at right here. Within that, I",
+    "start": 1010,
+    "duration": 8
+  },
+  {
+    "text": "then have a set of files. So, we've got an about me folder, which we'll talk about later, but then key to this is an",
+    "start": 1018,
+    "duration": 7
+  },
+  {
+    "text": "areas folder. And within that, you have an MD guide for Claude to be able to read, which talks it through what areas",
+    "start": 1025,
+    "duration": 8
+  },
+  {
+    "text": "are, broad ongoing parts of life and what projects are, and then how Claude decides to put things into it. And it",
+    "start": 1033,
+    "duration": 8
+  },
+  {
+    "text": "also gives it instructions about what each element is. And I've actually got a kind of admin PA area within areas which",
+    "start": 1041,
+    "duration": 7
+  },
+  {
+    "text": "is designed specifically to help you with tasks be an assistant and basically use this as a kind of captain's log",
+    "start": 1048,
+    "duration": 8
+  },
+  {
+    "text": "personal assistant. There's a plug-in that links to it. Most obviously in within this structure is for example if we these are templated examples but if",
+    "start": 1056,
+    "duration": 8
+  },
+  {
+    "text": "we took say finance as an area you then have an archive which can be where items are moved to when we're not using them",
+    "start": 1064,
+    "duration": 7
+  },
+  {
+    "text": "and an outputs folder. And each time I create a project, for example, I was building a slide deck creator skill, it",
+    "start": 1071,
+    "duration": 8
+  },
+  {
+    "text": "will have a memory MD which drops in bits of memory of the process that you've had on that project and then a",
+    "start": 1079,
+    "duration": 7
+  },
+  {
+    "text": "project brief which she's created which clarifies where Claude is in the work.",
+    "start": 1086,
+    "duration": 5
+  },
+  {
+    "text": "That means as you work on the project, you can pick it back up by just asking it to go to the project and it will read those project brief files, memory files,",
+    "start": 1091,
+    "duration": 9
+  },
+  {
+    "text": "and then only create items in the output folder. If you compare that to notion, this is designed much more as a dashboard system with a set of",
+    "start": 1100,
+    "duration": 8
+  },
+  {
+    "text": "databases. Areas, if we look at my life OS template, are really just filtered views. So if I go into say top of mind,",
+    "start": 1108,
+    "duration": 8
+  },
+  {
+    "text": "you then have views of all tasks, all projects, all goals, notes, references that are related to that area. And this",
+    "start": 1116,
+    "duration": 8
+  },
+  {
+    "text": "is an advantage of notion. You can build really powerful connections across different filters. So a project is a",
+    "start": 1124,
+    "duration": 7
+  },
+  {
+    "text": "filter, an area is a filter, tasks can be related to a specific project. And what you then have is a separate place",
+    "start": 1131,
+    "duration": 7
+  },
+  {
+    "text": "for knowledge, a section for adding notes, references, specific information that you might gather around your business. In my personal workspace, we",
+    "start": 1138,
+    "duration": 9
+  },
+  {
+    "text": "have a notes and meetings view where we collect all of our conversations and relate them to the projects and channels",
+    "start": 1147,
+    "duration": 9
+  },
+  {
+    "text": "so that when you want to see them, you can see them. And I think notion is still one of the best places to collect SOPs and specific subject knowledge to",
+    "start": 1156,
+    "duration": 9
+  },
+  {
+    "text": "then interact with your agents. And so I suppose this is what you would compare to resources. So if you take a look in",
+    "start": 1165,
+    "duration": 7
+  },
+  {
+    "text": "resources, we then have templated output examples. So take a little look at this.",
+    "start": 1172,
+    "duration": 6
+  },
+  {
+    "text": "This is a MD file which guides co-work to how it should output an invoice for",
+    "start": 1178,
+    "duration": 7
+  },
+  {
+    "text": "me. So when we run an agent to manage invoicing, it will follow these instructions and this is what it should end up looking like. It's just a simple",
+    "start": 1185,
+    "duration": 8
+  },
+  {
+    "text": "text file. We have the same for like what a project brief template looks like which you saw earlier. I suppose the direct comparison to something like my",
+    "start": 1193,
+    "duration": 7
+  },
+  {
+    "text": "agent specialist modes in here like my uh decision-making coach, social media repurposing specialist, all of these",
+    "start": 1200,
+    "duration": 8
+  },
+  {
+    "text": "things would be plugins. Plugins allow you to build a specialist like my personal assistant. So what that looks",
+    "start": 1208,
+    "duration": 8
+  },
+  {
+    "text": "like in the actual system here where you can see we've got this is the personal assistant that I've built as a plugin",
+    "start": 1216,
+    "duration": 6
+  },
+  {
+    "text": "and you can use forward slash commands to get it to do different jobs. So you know you can do an end of day summary",
+    "start": 1222,
+    "duration": 8
+  },
+  {
+    "text": "and it will run it just by typing end of day summary. But if we then go into customize and we look at plugins and personal assistant you'll see that each",
+    "start": 1230,
+    "duration": 9
+  },
+  {
+    "text": "personal assistant has a set of instructions on how it should operate.",
+    "start": 1239,
+    "duration": 5
+  },
+  {
+    "text": "But it also has key skills that it can run. So I can just type forward/log and it will help me and you can then view",
+    "start": 1244,
+    "duration": 8
+  },
+  {
+    "text": "each of these skills here. So these are all the direct equivalent to over in notion we have our specialist sub aents",
+    "start": 1252,
+    "duration": 8
+  },
+  {
+    "text": "with their instructions and then the skills is a library within notion that is created and aligns with sub aents",
+    "start": 1260,
+    "duration": 9
+  },
+  {
+    "text": "that should use it. What I love about this is I can create skills that work across multiple agents. So within my",
+    "start": 1269,
+    "duration": 7
+  },
+  {
+    "text": "co-work template, I've actually built a specialist sub agent builder. And what it will do is build you sub aents with",
+    "start": 1276,
+    "duration": 8
+  },
+  {
+    "text": "their own knowledge bases. So if you recall back when we were speaking about these knowledge bases, you can create that in co-work. If we go into my guides",
+    "start": 1284,
+    "duration": 9
+  },
+  {
+    "text": "folder, there is a guide. Let's just open this on that specialist sub agent.",
+    "start": 1293,
+    "duration": 5
+  },
+  {
+    "text": "And now the way this works is you will get prompted through building the specialist. It will def define the specialist. It will seed knowledge into",
+    "start": 1298,
+    "duration": 8
+  },
+  {
+    "text": "a knowledge base wherever you've got it from and it will then give you a means to be able to link that plugin to the",
+    "start": 1306,
+    "duration": 8
+  },
+  {
+    "text": "knowledge base. It packages it all and basically you'll then have a plugin that you can use in co-work that is reading from a knowledge base. It will lead you",
+    "start": 1314,
+    "duration": 8
+  },
+  {
+    "text": "through the whole process. So that's the kind of folder and layout shape.",
+    "start": 1322,
+    "duration": 5
+  },
+  {
+    "text": "Probably the most important thing in my system and how I'm using notion and co-work at the same time is about giving my system a place to [music] start from",
+    "start": 1327,
+    "duration": 9
+  },
+  {
+    "text": "that it already knows who I am. And that's really about an about me section.",
+    "start": 1336,
+    "duration": 8
+  },
+  {
+    "text": "[music] I have a voice profile, a context map of where information can be found and a who am I, what I'm building,",
+    "start": 1344,
+    "duration": 7
+  },
+  {
+    "text": "what I value page. so you then don't have to rebrief it. Now, I've had a lot of questions in the comments on co-work about why you would do this because it",
+    "start": 1351,
+    "duration": 9
+  },
+  {
+    "text": "will just burn through credits. I don't think that that is the case because in all honesty, I do think that there is a certain cost to using something like",
+    "start": 1360,
+    "duration": 7
+  },
+  {
+    "text": "clawed co-work. It's worth making sure it reads context before it does something. The difference is I get a much stronger first output rather than",
+    "start": 1367,
+    "duration": 9
+  },
+  {
+    "text": "having to keep prompting. And often reprompting and readding instructions will add to the costs. So, I think it's really worth doing this, but one thing I",
+    "start": 1376,
+    "duration": 8
+  },
+  {
+    "text": "would always do is make sure it reads your who am I page and then you could always hold things like voice profile",
+    "start": 1384,
+    "duration": 7
+  },
+  {
+    "text": "and anti anti-AI writing guides until it actually writes something for you, which is an interesting approach. But let's",
+    "start": 1391,
+    "duration": 8
+  },
+  {
+    "text": "just take a little look at how this compares. If I just ask Claude, hi, what do you know about me? As it runs, what",
+    "start": 1399,
+    "duration": 7
+  },
+  {
+    "text": "you're going to see is it's first of all read it Claude instructions. It's very likely from there going to start reading its voice profile and about me pages.",
+    "start": 1406,
+    "duration": 11
+  },
+  {
+    "text": "There you go. So, it's read the about me page and it's read the voice profile and it's read its memory. Yes, that's a lot of things for it to read, but genuinely",
+    "start": 1417,
+    "duration": 9
+  },
+  {
+    "text": "I would suggest it's really worth doing this because it just makes such a difference on how the system works. So,",
+    "start": 1426,
+    "duration": 7
+  },
+  {
+    "text": "there you go. It's given me the information and yeah, that's not really the point. I wanted you to see it. read these and if we click on these you can",
+    "start": 1433,
+    "duration": 9
+  },
+  {
+    "text": "then see what we have written about me so I have a voice profile core identity I've actually gone through and written questions and answered them so then my",
+    "start": 1442,
+    "duration": 8
+  },
+  {
+    "text": "voice profile is not only how I speak but it's also a kind of guides to my key ideas and thinking an about me page this",
+    "start": 1450,
+    "duration": 8
+  },
+  {
+    "text": "one lists who I am what makes me tick my background key information brand voice and it shows a bunch of information",
+    "start": 1458,
+    "duration": 8
+  },
+  {
+    "text": "about like how to speak and work like which is cool. And then the memory file is essentially working through and",
+    "start": 1466,
+    "duration": 8
+  },
+  {
+    "text": "sharing a huge amount of information on what has been done. Now the idea of this memory file is that there are",
+    "start": 1474,
+    "duration": 7
+  },
+  {
+    "text": "instructions on how it should work. So how it should format things and how it should prune things. I actually think that this is getting a little bit long",
+    "start": 1481,
+    "duration": 9
+  },
+  {
+    "text": "and probably is going to cost quite a lot of money. So, it's worth thinking about giving clear instructions to what global memory is and what project memory is. So, those are the kind of key ideas.",
+    "start": 1490,
+    "duration": 10
+  },
+  {
+    "text": "I also love using an anti-AII writing style guide. So, these are the writing rules. If you haven't heard of this before, what I've done is ask Claude to",
+    "start": 1500,
+    "duration": 8
+  },
+  {
+    "text": "take the entire contents of the wiki page on AI writing style and create itself some instructions to never do any of it. It's really, really effective.",
+    "start": 1508,
+    "duration": 9
+  },
+  {
+    "text": "So, yeah, worth considering that. I've also built in Claude a context map and this actually shows the key databases in",
+    "start": 1517,
+    "duration": 7
+  },
+  {
+    "text": "notion where it can find information. It can be quite expensive to use claude to connect into notion using the MCP. So",
+    "start": 1524,
+    "duration": 8
+  },
+  {
+    "text": "when you jump across you can use connectors to speak to it but it can be quite expensive on tokens. So this will reduce token use and get it to the",
+    "start": 1532,
+    "duration": 7
+  },
+  {
+    "text": "information quicker when you do want claude to be able to reference what's in notion. In terms of what this looks like in my notion setup, well, it's already",
+    "start": 1539,
+    "duration": 8
+  },
+  {
+    "text": "got all of its context built in. Really, the map is there. And in notion, if we go into settings and connections, you'll",
+    "start": 1547,
+    "duration": 9
+  },
+  {
+    "text": "also have all of these tools and it can search through those. So, it does have those options. In Claude, it's slightly",
+    "start": 1556,
+    "duration": 7
+  },
+  {
+    "text": "different. If we go into settings, connectors, you then have a similar setup. And I do find that Claude's",
+    "start": 1563,
+    "duration": 7
+  },
+  {
+    "text": "interaction and ability to use these tools is really strong. And while we're talking about instructions, let's just compare them. We have the main global",
+    "start": 1570,
+    "duration": 9
+  },
+  {
+    "text": "instructions. And that is where I am keeping context maps. There you go, my key databases linked in my main agent",
+    "start": 1579,
+    "duration": 10
+  },
+  {
+    "text": "instructions, personal agent instructions. And then we have about the user. And this is where I'm keeping my voice profile and my Anti-AII writing",
+    "start": 1589,
+    "duration": 8
+  },
+  {
+    "text": "style guide and my about me page. So really similar things. What I actually did was write these in notion, point Claude at them using the notion",
+    "start": 1597,
+    "duration": 9
+  },
+  {
+    "text": "connector and got it to recreate them in Claude. And I think there's a really easy thing to do. These things are not going to change that much. So it's",
+    "start": 1606,
+    "duration": 7
+  },
+  {
+    "text": "really worth getting your about me files really solid and syncing them across both systems. meaning that you can then operate locally in notion when you need",
+    "start": 1613,
+    "duration": 9
+  },
+  {
+    "text": "to but also in claude. And while we're on instructions, those global instructions that it used are these.",
+    "start": 1622,
+    "duration": 6
+  },
+  {
+    "text": "This is the key bit of information that you need to get right. Make sure that the first thing that's said in global instructions before every task is read",
+    "start": 1628,
+    "duration": 7
+  },
+  {
+    "text": "these files and you can adapt that to be however much you want it to be. Uh but yeah, it really really helps. And then I think other key things to do in Claude are being clear about what's read only.",
+    "start": 1635,
+    "duration": 12
+  },
+  {
+    "text": "I have an exception about when it wants to update certain things. I've given it naming conventions and I've given it operating rules. If",
+    "start": 1647,
+    "duration": 7
+  },
+  {
+    "text": "the brief is unclear, use ask us a question to clarify.",
+    "start": 1654,
+    "duration": 6
+  },
+  {
+    "text": "[music]",
+    "start": 1660,
+    "duration": 2
+  },
+  {
+    "text": "Now, we talked earlier about custom agents [music] and that they're based on run limits. So, here you can see a,000",
+    "start": 1662,
+    "duration": 7
+  },
+  {
+    "text": "credits is around $10. This is reasonably expensive for two runs.",
+    "start": 1669,
+    "duration": 4
+  },
+  {
+    "text": "You're talking for example a weekly customer service analyzer which will look through my emails on notion at",
+    "start": 1673,
+    "duration": 8
+  },
+  {
+    "text": "better creating and and give us a review of uh our customers feedback and information. You're talking about $250",
+    "start": 1681,
+    "duration": 10
+  },
+  {
+    "text": "a run which is a significant amount of money. If that's got a return on investment it's great. And that's why",
+    "start": 1691,
+    "duration": 8
+  },
+  {
+    "text": "scheduled tasks in co-work are so fantastic. The only thing you really need for scheduled tasks is to be able to make sure that your computer is",
+    "start": 1699,
+    "duration": 9
+  },
+  {
+    "text": "always on. And the great thing is you can now also speak to it using dispatch. So I was having conversations with it.",
+    "start": 1708,
+    "duration": 6
+  },
+  {
+    "text": "And this allows me to have a really quick conversation with Claude and be able to speak with it on the go.",
+    "start": 1714,
+    "duration": 5
+  },
+  {
+    "text": "Something that's much harder to do with notion in a consistent way. So scheduleled tasks I think are a brilliant choice for personal repeatable",
+    "start": 1719,
+    "duration": 9
+  },
+  {
+    "text": "tasks that you want to run automatically without having to pay a huge amount against your plan or on top of a plan.",
+    "start": 1728,
+    "duration": 7
+  },
+  {
+    "text": "Now I am using a max plan for my system but I will say you know if you look at your plan £90 sounds like a lot but if",
+    "start": 1735,
+    "duration": 9
+  },
+  {
+    "text": "you think about that as all of the work done a website built systems operating you know I'm doing a huge amount of work it genuinely does feel like having a",
+    "start": 1744,
+    "duration": 8
+  },
+  {
+    "text": "personal assistant for that which is worth it but these scheduled tasks would easily run on a pro plan for just like $20 a month. This is what a scheduled",
+    "start": 1752,
+    "duration": 9
+  },
+  {
+    "text": "task looks like and you just give it instructions really similarly. You just build the instructions. This will currently read information. It will work",
+    "start": 1761,
+    "duration": 9
+  },
+  {
+    "text": "through a bunch of processes and then give me a report. And actually what's really cool is I even coded myself this",
+    "start": 1770,
+    "duration": 9
+  },
+  {
+    "text": "little app which allows me to have a quick bit of feedback and information on my day. Really cool. You just edit it,",
+    "start": 1779,
+    "duration": 8
+  },
+  {
+    "text": "set the frequency and away you go. But more recently, Coowwork has also released live artifacts. Now, whilst it",
+    "start": 1787,
+    "duration": 8
+  },
+  {
+    "text": "can be much more useful to actually go into my task list and look in detail at where things are at and work on them, sometimes you just want a quick view.",
+    "start": 1795,
+    "duration": 8
+  },
+  {
+    "text": "And what I absolutely love about Live Artifacts is that you are able to very quickly build a dashboard. And I can",
+    "start": 1803,
+    "duration": 7
+  },
+  {
+    "text": "refresh that dashboard. This has basically coded me a schedule. This is a view of what's happening over the day.",
+    "start": 1810,
+    "duration": 7
+  },
+  {
+    "text": "I've got tasks that are due, 16 overdue tasks, which I should probably go and work on in notion. Emails that are left",
+    "start": 1817,
+    "duration": 7
+  },
+  {
+    "text": "unread within my inbox and Slack information that I should go and check out. Now, whilst this isn't interactive and I can't do stuff on it, I can click",
+    "start": 1824,
+    "duration": 9
+  },
+  {
+    "text": "and it will do things like take me to the calendar. You basically just ask for what you want and it will create it for you. I mean, let's just do a quick",
+    "start": 1833,
+    "duration": 8
+  },
+  {
+    "text": "example. If we go a new task, new artifact, chat with Claude, it just inputs this in explain what live",
+    "start": 1841,
+    "duration": 8
+  },
+  {
+    "text": "artifacts are. Then look at my connectors and ask me a few questions to figure out what kind of live artifact would be most useful for me. While that's running, I'm going to show you",
+    "start": 1849,
+    "duration": 7
+  },
+  {
+    "text": "one other schedule task that recently ran. And this is a weekly inbox triage.",
+    "start": 1856,
+    "duration": 6
+  },
+  {
+    "text": "This thing will look through my inbox and then it just shows me key bits of information that I need to address. This",
+    "start": 1862,
+    "duration": 7
+  },
+  {
+    "text": "is filtered by my Gmail tag for stuff that I need to look at, not my uh team members. Uh, and it's really effective.",
+    "start": 1869,
+    "duration": 7
+  },
+  {
+    "text": "So, I I really like this. You get a copy of the briefing as a file that goes into the folder system. And I'm increasingly finding that this is a really much more",
+    "start": 1876,
+    "duration": 10
+  },
+  {
+    "text": "cost-effective way to have something running on demand. So, here we go. What kind of live artifact would you like?",
+    "start": 1886,
+    "duration": 6
+  },
+  {
+    "text": "I'd love a YouTube content pipeline. So, let's go with that. How would you use it? Weekly review. And I'm going to say to it using whisperflow, you should have",
+    "start": 1892,
+    "duration": 8
+  },
+  {
+    "text": "an N8N flow which can gather YouTube data and share it as a report for both of my channels. Can you look into that",
+    "start": 1900,
+    "duration": 8
+  },
+  {
+    "text": "for me, please? Okay, I've enabled the MCP for the YouTube brief. Now, one of the reasons I love Claude for running",
+    "start": 1908,
+    "duration": 8
+  },
+  {
+    "text": "automated workflows is that N8, which is an automation platform, is pretty much AI native. And it means that Claude can",
+    "start": 1916,
+    "duration": 7
+  },
+  {
+    "text": "build directly in N8. So I jump into my workflows and take a look at this YouTube analytics brief flow. This",
+    "start": 1923,
+    "duration": 7
+  },
+  {
+    "text": "entire workflow to get analytics from YouTube and draw them as data into a report in GitHub and then be fed into",
+    "start": 1930,
+    "duration": 9
+  },
+  {
+    "text": "these systems was just built by it. I'm not technical. I don't understand this remember. And it has built it for me so that it can create a link to execute the",
+    "start": 1939,
+    "duration": 9
+  },
+  {
+    "text": "workflow for this task. I think it's all quite sandboxed and I'm finding it to be very very effective. So, let's see what we get with this live artifact. If this",
+    "start": 1948,
+    "duration": 9
+  },
+  {
+    "text": "works, this just shows you how easy and accessible using Claude is to run your systems. Okay, we've got it working.",
+    "start": 1957,
+    "duration": 6
+  },
+  {
+    "text": "It's gathering the information on the channels and the videos. Very cool.",
+    "start": 1963,
+    "duration": 4
+  },
+  {
+    "text": "We've got an artifact being built. I'm going to click create. It uses the N connection. It's now pulling it. YouTube",
+    "start": 1967,
+    "duration": 7
+  },
+  {
+    "text": "brief. All right. Interesting. When I trigger it, I get an error message. So, I don't understand that, but Claude",
+    "start": 1974,
+    "duration": 8
+  },
+  {
+    "text": "does. So, it's really about prompting leadership and we get something good.",
+    "start": 1982,
+    "duration": 5
+  },
+  {
+    "text": "I'm hoping we're going to get a little payoff here. Oh, wow. Love this. How about that? So, we've got a full YouTube",
+    "start": 1987,
+    "duration": 8
+  },
+  {
+    "text": "view, net subs, views. I mean, it's pretty damn good.",
+    "start": 1995,
+    "duration": 6
+  },
+  {
+    "text": "Let's just take a look at what credits we've used today. If we go into settings and usage, and I've used 27% of a max",
+    "start": 2001,
+    "duration": 8
+  },
+  {
+    "text": "plan for that session. It's not crazy, but it's a significant thing. But we've been doing a lot of coding and working.",
+    "start": 2009,
+    "duration": 6
+  },
+  {
+    "text": "Uh, not bad at all really. But get subscribed to systems made better where I'll go deep on each of these skills,",
+    "start": 2015,
+    "duration": 7
+  },
+  {
+    "text": "tools that you can use in both Claude, notion, and other key AI tools to simplify the technical stuff for you non-technical founders, solarreneurs,",
+    "start": 2022,
+    "duration": 9
+  },
+  {
+    "text": "[music]",
+    "start": 2031,
+    "duration": 0
+  },
+  {
+    "text": "and creative people. Nice.",
+    "start": 2031,
+    "duration": 4
+  },
+  {
+    "text": "Here's why I think co-work at the moment is hard to beat for most people getting started with AI. You can create full brand pack assets with Claude design.",
+    "start": 2035,
+    "duration": 12
+  },
+  {
+    "text": "And then of course you can code and build with Claude code. My favorite one has got to be my personal brand website that I coded literally in 8 hours over a",
+    "start": 2047,
+    "duration": 9
+  },
+  {
+    "text": "weekend feeding a baby milk. And more recently, live artifacts that allow us to create reports. So, here's what I",
+    "start": 2056,
+    "duration": 7
+  },
+  {
+    "text": "think Claude can do that notion isn't as good at yet. The whole file system being at hand, local PDFs, design, exports,",
+    "start": 2063,
+    "duration": 8
+  },
+  {
+    "text": "transcripts. It's really great for kind of multiode formats and form of outputs, things like PowerPoint presentations.",
+    "start": 2071,
+    "duration": 8
+  },
+  {
+    "text": "What is amazing about claude design is you can build design systems. Let's take a little look at the design system. My",
+    "start": 2079,
+    "duration": 7
+  },
+  {
+    "text": "colleague L built this with just a little bit of prompting and we ended up with a remarkable design system. It's",
+    "start": 2086,
+    "duration": 8
+  },
+  {
+    "text": "built on our new website design. It's kind of giving us an example of what a website might look like. We've got a stylesheet and look at this UI kit,",
+    "start": 2094,
+    "duration": 9
+  },
+  {
+    "text": "brand colors, spacing, shadow system, buttons, form inputs, icons,",
+    "start": 2103,
+    "duration": 9
+  },
+  {
+    "text": "logos. I mean, it's properly amazing what you can do in this. I absolutely love it. And the results. Well, let's",
+    "start": 2112,
+    "duration": 7
+  },
+  {
+    "text": "take a little look. Once you've built a design system, you can then also go and create slide decks, prototypes, and",
+    "start": 2119,
+    "duration": 9
+  },
+  {
+    "text": "let's take a look at our partnerships deck that we've been building. This was all built by Claude coded for us to be",
+    "start": 2128,
+    "duration": 7
+  },
+  {
+    "text": "able to begin a system to share with partners. Properly amazing. But my",
+    "start": 2135,
+    "duration": 7
+  },
+  {
+    "text": "favorite has to be the slide deck that we just created for this video. You just prompt it. This is what I'd like. Build",
+    "start": 2142,
+    "duration": 8
+  },
+  {
+    "text": "it for me. It answered some questions for me. And then we ended up with an animated HTML presentation. So that's",
+    "start": 2150,
+    "duration": 8
+  },
+  {
+    "text": "the honest answer to the question I keep getting. Yes, I'm still using Notion more than ever. Claude is just making it way more useful as a companion. If",
+    "start": 2158,
+    "duration": 8
+  },
+  {
+    "text": "you're trying to figure out where to start, assess if you want your files and information to be local on your computer or in a shared workspace. And second, if",
+    "start": 2166,
+    "duration": 7
+  },
+  {
+    "text": "you're already deep in Notion, stay with it and consider the combination. Build the structure first. Add a personal agent with one or two specialist modes.",
+    "start": 2173,
+    "duration": 9
+  },
+  {
+    "text": "Then bring co-work in for the work that doesn't fit cleanly into a database. If you want to fast track to a system for both, check out my co-work and agent OS",
+    "start": 2182,
+    "duration": 8
+  },
+  {
+    "text": "along with things like life OS for notion or templates that are linked below where I've done 80% of the building and setup for you. Now, to",
+    "start": 2190,
+    "duration": 8
+  },
+  {
+    "text": "finish off, I frame my thinking on all of this using my Cassa framework, consolidate, architect, systematize, and activate. I won't go deep on it here",
+    "start": 2198,
+    "duration": 9
+  },
+  {
+    "text": "because you can watch this video [music] next, but how to use it to build one focus system for your work and business.",
+    "start": 2207,
+    "duration": 7
+  },
+  {
+    "text": "The short version, for every job you do, you're making a clear choice about what happens and where it happens. Make sure to get subscribed and I'll see you on the next one.",
+    "start": 2214,
+    "duration": 10
+  }
+]

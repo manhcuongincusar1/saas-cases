@@ -10,3 +10,15 @@ product-10k/
 
 # Private: second $1k MRR product (Hairmint), own local repo, not pushed
 product-1k-2/
+
+# Private: $100k MRR real-estate product (Within28, formerly PRS Desk; UK letting agents), own local repo, not pushed.
+# The folder was called product-100k/ until 20 November 2026; both names stay ignored.
+within28/
+product-100k/
+
+# Derived database: built by kb/scripts/build.py from kb/videos and transcripts, never committed (see kb/README.md).
+kb/data/
+
+# Private: idea research and validation runs (own-site numbers, prospect lists, scraped datasets). Local only, not pushed.
+ideas/
+journey/
