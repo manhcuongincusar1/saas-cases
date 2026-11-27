@@ -9,7 +9,6 @@
 | [`00_transcript_full.md`](00_transcript_full.md) | Transcript đầy đủ 54 phút, chia theo 10 chapter, có timestamp |
 | [`01_FRAMEWORK.md`](01_FRAMEWORK.md) | **Framework chính** — idea, validate, build, marketing, timeline, toàn bộ con số |
 | [`02_TEMPLATES.md`](02_TEMPLATES.md) | Worksheet, script gọi/pitch/xin referral, Repeat Log, checklist, kế hoạch 90 ngày |
-| [`03_PHAN_BIEN_VA_AP_DUNG_VN.md`](03_PHAN_BIEN_VA_AP_DUNG_VN.md) | Phản biện video + cách điều chỉnh cho thị trường Việt Nam |
 | [`screenshots/`](screenshots/) | 13 slide quan trọng nhất, đặt tên theo timestamp |
 
 ## Một câu tóm tắt
@@ -20,5 +19,4 @@
 
 1. Đọc `01_FRAMEWORK.md` (30 phút)
 2. Điền worksheet A trong `02_TEMPLATES.md` (60 phút)
-3. Đọc `03_PHAN_BIEN_VA_AP_DUNG_VN.md` để chọn hướng A/B/C
-4. Đặt 1 cuộc hẹn trong tuần này
+3. Đặt 1 cuộc hẹn trong tuần này
