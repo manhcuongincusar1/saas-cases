@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $15K/Month From One Website"
 date: 2026-03-01
 url: https://www.youtube.com/watch?v=qIlX7cQ2UdU
-transcript: starter-story-kb/videos/2026-03-01_i-make-15k-month-from-one-website/transcript.md
+transcript: youtube/starter-story/2026-03-01_i-make-15k-month-from-one-website/transcript.md
 kind: founder_case
 speakers:
   - {name: Maddox, role: founder}

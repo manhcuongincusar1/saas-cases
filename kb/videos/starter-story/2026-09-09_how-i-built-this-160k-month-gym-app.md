@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Built This $160K/Month Gym App
 date: 2026-09-09
 url: https://www.youtube.com/watch?v=OV09yPLf8BI
-transcript: starter-story-kb/videos/2026-09-09_how-i-built-this-160k-month-gym-app/transcript.md
+transcript: youtube/starter-story/2026-09-09_how-i-built-this-160k-month-gym-app/transcript.md
 kind: founder_case
 speakers:
 - name: Mauro

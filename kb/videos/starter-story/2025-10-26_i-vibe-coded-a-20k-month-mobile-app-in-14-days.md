@@ -5,7 +5,7 @@ channel: starter-story
 title: "I vibe coded a $20K/month mobile app in 14 days"
 date: 2025-10-26
 url: https://www.youtube.com/watch?v=CwHD6Fg-Mjs
-transcript: starter-story-kb/videos/2025-10-26_i-vibe-coded-a-20k-month-mobile-app-in-14-days/transcript.md
+transcript: youtube/starter-story/2025-10-26_i-vibe-coded-a-20k-month-mobile-app-in-14-days/transcript.md
 kind: founder_case
 speakers:
 - {name: "Pat Walls", role: host}

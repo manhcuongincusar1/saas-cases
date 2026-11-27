@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $1.7M/Year In The Most Boring Niche Imaginable"
 date: 2026-05-21
 url: https://www.youtube.com/watch?v=BHhg-l9AZpM
-transcript: starter-story-kb/videos/2026-05-21_i-make-1-7m-year-in-the-most-boring-niche-imaginable/transcript.md
+transcript: youtube/starter-story/2026-05-21_i-make-1-7m-year-in-the-most-boring-niche-imaginable/transcript.md
 kind: founder_case
 speakers:
   - {name: Bo, role: founder}

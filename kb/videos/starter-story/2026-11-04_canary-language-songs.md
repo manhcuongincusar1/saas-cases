@@ -5,7 +5,7 @@ channel: starter-story
 title: I turned a viral idea into a $25K/month app
 date: 2026-11-04
 url: https://www.youtube.com/watch?v=KgS3hbpxTzE
-transcript: starter-story-kb/videos/2026-11-04_i-turned-a-viral-idea-into-a-25k-month-app/transcript.md
+transcript: youtube/starter-story/2026-11-04_i-turned-a-viral-idea-into-a-25k-month-app/transcript.md
 kind: founder_case
 speakers:
 - name: Ben

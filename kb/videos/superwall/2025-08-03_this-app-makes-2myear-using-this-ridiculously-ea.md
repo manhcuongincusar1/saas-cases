@@ -5,7 +5,7 @@ channel: superwall
 title: "This app makes $2m/year using this ridiculously easy strategy"
 date: 2025-08-03
 url: https://www.youtube.com/watch?v=r_JUxa3RZgM
-transcript: superwall/youtube-transcript/superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md
+transcript: youtube/superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md
 kind: founder_case
 speakers:
   - {name: Dan, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: I built this website in 8 hours with Claude. Now it makes $40K/month
 date: 2026-09-27
 url: https://www.youtube.com/watch?v=s9aLA4IOSZE
-transcript: starter-story-kb/videos/2026-09-27_i-built-this-website-in-8-hours-with-claude-now-it-m/transcript.md
+transcript: youtube/starter-story/2026-09-27_i-built-this-website-in-8-hours-with-claude-now-it-m/transcript.md
 kind: founder_case
 speakers:
 - name: Frank

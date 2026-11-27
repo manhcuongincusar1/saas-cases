@@ -5,7 +5,7 @@ channel: starter-story
 title: I make $120K/year from 3 mobile apps
 date: 2025-12-04
 url: https://www.youtube.com/watch?v=SJOFUBNHYqU
-transcript: starter-story-kb/videos/2025-12-04_i-make-120k-year-from-3-mobile-apps/transcript.md
+transcript: youtube/starter-story/2025-12-04_i-make-120k-year-from-3-mobile-apps/transcript.md
 kind: founder_case
 speakers:
 - name: Presh

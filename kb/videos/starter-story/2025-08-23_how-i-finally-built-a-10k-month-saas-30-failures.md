@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Finally Built a $10K/Month SaaS (30 Failures)
 date: 2025-08-23
 url: https://www.youtube.com/watch?v=rPguT9z6kRQ
-transcript: starter-story-kb/videos/2025-08-23_how-i-finally-built-a-10k-month-saas-30-failures/transcript.md
+transcript: youtube/starter-story/2025-08-23_how-i-finally-built-a-10k-month-saas-30-failures/transcript.md
 kind: founder_case
 speakers:
 - name: Thomas Sanlis

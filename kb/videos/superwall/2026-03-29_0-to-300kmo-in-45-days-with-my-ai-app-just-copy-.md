@@ -5,7 +5,7 @@ channel: superwall
 title: "0 to $300k/mo in 45 days with my ai app (just copy me)"
 date: 2026-03-29
 url: https://www.youtube.com/watch?v=PFfo4JySptw
-transcript: superwall/youtube-transcript/superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md
+transcript: youtube/superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md
 kind: founder_case
 speakers:
   - {name: Dillion, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: I quit my job to build this micro-saas. Now it makes $30K/month
 date: 2026-10-21
 url: https://www.youtube.com/watch?v=RSlhgyAXsBI
-transcript: starter-story-kb/videos/2026-10-21_i-quit-my-job-to-build-this-micro-saas-now-it-makes/transcript.md
+transcript: youtube/starter-story/2026-10-21_i-quit-my-job-to-build-this-micro-saas-now-it-makes/transcript.md
 kind: founder_case
 speakers:
 - name: Charlie

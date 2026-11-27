@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $10K/Month App from My Mom’s Basement"
 date: 2025-03-25
 url: https://www.youtube.com/watch?v=qeY283nBhIA
-transcript: starter-story-kb/videos/2025-03-25_i-built-a-10k-month-app-from-my-moms-basement/transcript.md
+transcript: youtube/starter-story/2025-03-25_i-built-a-10k-month-app-from-my-moms-basement/transcript.md
 kind: founder_case
 speakers:
 - name: Jack Friks

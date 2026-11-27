@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $10K/Month SaaS Using Other People's Customers"
 date: 2026-03-08
 url: https://www.youtube.com/watch?v=LKARRA0MvY4
-transcript: starter-story-kb/videos/2026-03-08_i-built-a-10k-month-saas-using-other-peoples-custome/transcript.md
+transcript: youtube/starter-story/2026-03-08_i-built-a-10k-month-saas-using-other-peoples-custome/transcript.md
 kind: founder_case
 speakers:
 - {name: Ivan, role: founder}

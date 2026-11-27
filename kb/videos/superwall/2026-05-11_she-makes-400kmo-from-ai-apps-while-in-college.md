@@ -5,7 +5,7 @@ channel: superwall
 title: she makes $400k/mo from ai apps (while in college)
 date: 2026-05-11
 url: https://www.youtube.com/watch?v=Bf12MNPO-Js
-transcript: superwall/youtube-transcript/superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md
+transcript: youtube/superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md
 kind: founder_case
 speakers:
 - name: Nicole

@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $100K/Year From 2 AI Side Projects
 date: 2025-06-18
 url: https://www.youtube.com/watch?v=CoqAxV6b6j4
-transcript: starter-story-kb/videos/2025-06-18_i-make-100k-year-from-2-ai-side-projects/transcript.md
+transcript: youtube/starter-story/2025-06-18_i-make-100k-year-from-2-ai-side-projects/transcript.md
 kind: founder_case
 speakers:
 - name: Ramsri

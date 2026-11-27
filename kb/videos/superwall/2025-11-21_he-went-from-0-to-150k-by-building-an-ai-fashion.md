@@ -5,7 +5,7 @@ channel: superwall
 title: "He went from 0 to $150k by building an ai fashion app (no-code)"
 date: 2025-11-21
 url: https://www.youtube.com/watch?v=9655E10fxsk
-transcript: superwall/youtube-transcript/superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md
+transcript: youtube/superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md
 kind: founder_case
 speakers:
   - {name: Reed Moncada, role: founder}

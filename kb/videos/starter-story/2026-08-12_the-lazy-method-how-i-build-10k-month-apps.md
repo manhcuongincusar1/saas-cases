@@ -5,7 +5,7 @@ channel: starter-story
 title: 'The Lazy Method: How I Build $10K/Month Apps'
 date: 2026-08-12
 url: https://www.youtube.com/watch?v=zrsGDDLP7WM
-transcript: starter-story-kb/videos/2026-08-12_the-lazy-method-how-i-build-10k-month-apps/transcript.md
+transcript: youtube/starter-story/2026-08-12_the-lazy-method-how-i-build-10k-month-apps/transcript.md
 kind: founder_case
 speakers:
 - name: Will

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How This $250K/Month SaaS Got Its First 100 Users (Steal This Playbook)"
 date: 2026-03-11
 url: https://www.youtube.com/watch?v=l4WEqPX52Cg
-transcript: starter-story-kb/videos/2026-03-11_how-this-250k-month-saas-got-its-first-100-users-ste/transcript.md
+transcript: youtube/starter-story/2026-03-11_how-this-250k-month-saas-got-its-first-100-users-ste/transcript.md
 kind: founder_case
 speakers:
   - {name: Joseph, role: founder}

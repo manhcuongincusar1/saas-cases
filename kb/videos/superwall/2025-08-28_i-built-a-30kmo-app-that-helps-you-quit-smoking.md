@@ -5,7 +5,7 @@ channel: superwall
 title: "I Built a $30k/mo App That Helps You Quit Smoking"
 date: 2025-08-28
 url: https://www.youtube.com/watch?v=cYcU4_HQdIk
-transcript: superwall/youtube-transcript/superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md
+transcript: youtube/superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md
 kind: founder_case
 speakers:
   - {name: Asher Hurstman, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built It: $30K/month Micro-SaaS (Subscribr Breakdown)"
 date: 2025-12-02
 url: https://www.youtube.com/watch?v=7KqlwjBM_tM
-transcript: starter-story-kb/videos/2025-12-02_how-i-built-it-30k-month-micro-saas-subscribr-breakd/transcript.md
+transcript: youtube/starter-story/2025-12-02_how-i-built-it-30k-month-micro-saas-subscribr-breakd/transcript.md
 kind: founder_case
 speakers:
   - {name: Gil, role: founder}

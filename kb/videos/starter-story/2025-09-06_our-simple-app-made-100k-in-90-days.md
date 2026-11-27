@@ -5,7 +5,7 @@ channel: starter-story
 title: "Our simple app made $100K in 90 days"
 date: 2025-09-06
 url: https://www.youtube.com/watch?v=1nfPvJKrYYQ
-transcript: starter-story-kb/videos/2025-09-06_our-simple-app-made-100k-in-90-days/transcript.md
+transcript: youtube/starter-story/2025-09-06_our-simple-app-made-100k-in-90-days/transcript.md
 kind: founder_case
 speakers:
   - {name: Nikita, role: founder}

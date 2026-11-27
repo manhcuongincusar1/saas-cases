@@ -5,7 +5,7 @@ channel: superwall
 title: he had nothing.. until he built a stupid simple $30k/mo app with AI
 date: 2026-01-04
 url: https://www.youtube.com/watch?v=CyaWU1qxQg4
-transcript: superwall/youtube-transcript/superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md
+transcript: youtube/superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md
 kind: founder_case
 speakers:
 - name: Dmitri

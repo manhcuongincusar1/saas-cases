@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Copied a $100M SaaS, Undercut Their Prices, and Hit $10K/Month"
 date: 2025-08-02
 url: https://www.youtube.com/watch?v=_KaFS4Dxs5k
-transcript: starter-story-kb/videos/2025-08-02_i-copied-a-100m-saas-undercut-their-prices-and-hit-1/transcript.md
+transcript: youtube/starter-story/2025-08-02_i-copied-a-100m-saas-undercut-their-prices-and-hit-1/transcript.md
 kind: founder_case
 speakers:
   - {name: Abhishek, role: founder}

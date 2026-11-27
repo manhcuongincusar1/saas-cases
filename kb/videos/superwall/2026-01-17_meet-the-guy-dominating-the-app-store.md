@@ -5,7 +5,7 @@ channel: superwall
 title: Meet The Guy Dominating The App Store
 date: 2026-01-17
 url: https://www.youtube.com/watch?v=DcDOgWGh4bc
-transcript: superwall/youtube-transcript/superwall/meet-the-guy-dominating-the-app-store/transcript.md
+transcript: youtube/superwall/meet-the-guy-dominating-the-app-store/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

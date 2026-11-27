@@ -5,7 +5,7 @@ channel: starter-story
 title: I built an app that makes $2K PER DAY
 date: 2026-10-18
 url: https://www.youtube.com/watch?v=NuYO7DWzlaM
-transcript: starter-story-kb/videos/2026-10-18_i-built-an-app-that-makes-2k-per-day/transcript.md
+transcript: youtube/starter-story/2026-10-18_i-built-an-app-that-makes-2k-per-day/transcript.md
 kind: founder_case
 speakers:
 - name: Rasty

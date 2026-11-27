@@ -5,7 +5,7 @@ channel: starter-story
 title: "Zero to $40K/Month With One Marketing Channel (No Social Media)"
 date: 2026-03-04
 url: https://www.youtube.com/watch?v=E_rX4JJrYkY
-transcript: starter-story-kb/videos/2026-03-04_zero-to-40k-month-with-one-marketing-channel-no-soci/transcript.md
+transcript: youtube/starter-story/2026-03-04_zero-to-40k-month-with-one-marketing-channel-no-soci/transcript.md
 kind: founder_case
 speakers:
 - {name: Mickey, role: founder}

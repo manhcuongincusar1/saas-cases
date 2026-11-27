@@ -5,7 +5,7 @@ channel: superwall
 title: "This App Makes $2M/Year With This Viral TikTok Strategy"
 date: 2025-07-07
 url: https://www.youtube.com/watch?v=AtYlYzw40vo
-transcript: superwall/youtube-transcript/superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md
+transcript: youtube/superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md
 kind: founder_case
 speakers: [{name: Jay, role: founder}, {name: Joseph Choi, role: host}]
 bias: "Jay là CEO Bloom (video không nói là đồng sáng lập). Video plug Consumer Club và Superwall (tài trợ); host nhận referral cho các đối tác (Pebble, Handshake, Sideshift). Số liệu lớn là lời host và Jay, không có dashboard."

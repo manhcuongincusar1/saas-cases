@@ -5,7 +5,7 @@ channel: starter-story
 title: "The Underdog: From $200K in Debt to $1M App Maker"
 date: 2025-02-26
 url: https://www.youtube.com/watch?v=h9R6ZeNruuI
-transcript: starter-story-kb/videos/2025-02-26_the-underdog-from-200k-in-debt-to-1m-app-maker/transcript.md
+transcript: youtube/starter-story/2025-02-26_the-underdog-from-200k-in-debt-to-1m-app-maker/transcript.md
 kind: founder_case
 speakers:
 - name: Adam Lyttle

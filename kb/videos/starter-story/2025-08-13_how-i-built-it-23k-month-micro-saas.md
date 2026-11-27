@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built It: $23K/month micro-saas"
 date: 2025-08-13
 url: https://www.youtube.com/watch?v=NvtsM8Nk72c
-transcript: starter-story-kb/videos/2025-08-13_how-i-built-it-23k-month-micro-saas/transcript.md
+transcript: youtube/starter-story/2025-08-13_how-i-built-it-23k-month-micro-saas/transcript.md
 kind: founder_case
 speakers:
 - {name: Andy Cloak, role: founder}

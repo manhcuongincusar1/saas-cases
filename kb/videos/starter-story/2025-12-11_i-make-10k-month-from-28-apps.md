@@ -5,7 +5,7 @@ channel: starter-story
 title: "I make $10K/month from 28 apps"
 date: 2025-12-11
 url: https://www.youtube.com/watch?v=vw2Yc4Y1PsU
-transcript: starter-story-kb/videos/2025-12-11_i-make-10k-month-from-28-apps/transcript.md
+transcript: youtube/starter-story/2025-12-11_i-make-10k-month-from-28-apps/transcript.md
 kind: founder_case
 speakers:
   - {name: "Max", role: founder}

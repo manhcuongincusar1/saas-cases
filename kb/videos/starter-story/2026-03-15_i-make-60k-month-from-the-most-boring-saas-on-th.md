@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $60K/Month From the Most Boring SaaS on the Internet"
 date: 2026-03-15
 url: https://www.youtube.com/watch?v=LRX8TWC2hTM
-transcript: starter-story-kb/videos/2026-03-15_i-make-60k-month-from-the-most-boring-saas-on-the-in/transcript.md
+transcript: youtube/starter-story/2026-03-15_i-make-60k-month-from-the-most-boring-saas-on-the-in/transcript.md
 kind: founder_case
 speakers:
   - {name: Thomas, role: founder}

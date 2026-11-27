@@ -5,7 +5,7 @@ channel: starter-story
 title: "This App Makes $25,000/Month"
 date: 2025-06-25
 url: "https://www.youtube.com/watch?v=HBCwzfFbopE"
-transcript: "starter-story-kb/videos/2025-06-25_this-app-makes-25-000-month/transcript.md"
+transcript: "youtube/starter-story/2025-06-25_this-app-makes-25-000-month/transcript.md"
 kind: founder_case
 speakers: [{name: "Lucas", role: founder}, {name: "Pat Walls", role: host}]
 bias: "Starter Story có tài trợ monday.com (app marketplace) và ZenBusiness (đăng ký LLC) trong video, và quảng bá Starter Story Build. Số doanh thu là lời founder, không có dashboard."

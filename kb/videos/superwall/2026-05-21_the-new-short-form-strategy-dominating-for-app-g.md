@@ -5,7 +5,7 @@ channel: superwall
 title: "The NEW Short Form Strategy Dominating For App Growth"
 date: 2026-05-21
 url: https://www.youtube.com/watch?v=eh1SDHX84vQ
-transcript: superwall/youtube-transcript/superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md
+transcript: youtube/superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md
 kind: expert_talk
 speakers:
   - {name: Joseph Choi, role: host}

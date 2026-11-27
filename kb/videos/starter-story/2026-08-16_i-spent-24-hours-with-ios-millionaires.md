@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Spent 24 Hours With iOS Millionaires"
 date: 2026-08-16
 url: https://www.youtube.com/watch?v=sAr9FWEQZAk
-transcript: starter-story-kb/videos/2026-08-16_i-spent-24-hours-with-ios-millionaires/transcript.md
+transcript: youtube/starter-story/2026-08-16_i-spent-24-hours-with-ios-millionaires/transcript.md
 kind: founder_case
 speakers:
 - name: Blake Anderson

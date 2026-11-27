@@ -5,7 +5,7 @@ channel: starter-story
 title: "Teen From Kazakhstan Makes $1M/Year Online"
 date: 2025-10-14
 url: https://www.youtube.com/watch?v=YtyJ4reSQY0
-transcript: starter-story-kb/videos/2025-10-14_teen-from-kazakhstan-makes-1m-year-online/transcript.md
+transcript: youtube/starter-story/2025-10-14_teen-from-kazakhstan-makes-1m-year-online/transcript.md
 kind: founder_case
 speakers:
   - {name: "Mark Vassilevskiy", role: founder}

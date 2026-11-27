@@ -5,7 +5,7 @@ channel: starter-story
 title: This Stupidly Simple App Makes $100K/Month
 date: 2026-07-19
 url: https://www.youtube.com/watch?v=EQfZCe3MkTU
-transcript: starter-story-kb/videos/2026-07-19_this-stupidly-simple-app-makes-100k-month/transcript.md
+transcript: youtube/starter-story/2026-07-19_this-stupidly-simple-app-makes-100k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Michael

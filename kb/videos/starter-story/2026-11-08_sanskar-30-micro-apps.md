@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Made $1M Building 30 Micro-Apps
 date: 2026-11-08
 url: https://www.youtube.com/watch?v=X2T92MVx7xs
-transcript: starter-story-kb/videos/2026-11-08_how-i-made-1m-building-30-micro-apps/transcript.md
+transcript: youtube/starter-story/2026-11-08_how-i-made-1m-building-30-micro-apps/transcript.md
 kind: founder_case
 speakers:
 - name: Sanskar Tiwari

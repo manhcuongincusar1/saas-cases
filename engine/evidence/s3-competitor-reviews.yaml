@@ -1,4 +1,4 @@
-- transcript: starter-story-kb/videos/2025-08-31_this-app-made-over-1m/transcript.md
+- transcript: youtube/starter-story/2025-08-31_this-app-made-over-1m/transcript.md
   ts: 00:02:07
   speaker: '?'
   kind: step
@@ -8,7 +8,7 @@
   text: So my idea at the time was to download and try existing apps. And uh I noticed a common theme
     in the user reviews that there was this gap when it came to identifying what a panic attack is and
     also solutions for how to
-- transcript: starter-story-kb/videos/2025-08-31_this-app-made-over-1m/transcript.md
+- transcript: youtube/starter-story/2025-08-31_this-app-made-over-1m/transcript.md
   ts: 00:09:44
   speaker: '?'
   kind: step
@@ -18,7 +18,7 @@
   text: Step two, listen to your users. So user reviews are super important. Oftentimes everything you
     need to know is written in the user reviews and sometimes your own assumption of what a user needs
     might not actually be what they do need.
-- transcript: starter-story-kb/videos/2025-08-31_this-app-made-over-1m/transcript.md
+- transcript: youtube/starter-story/2025-08-31_this-app-made-over-1m/transcript.md
   ts: 00:10:32
   speaker: '?'
   kind: result
@@ -27,7 +27,7 @@
     theo dõi review là lý do app tăng trưởng; con số: giữ rating 4.8.'
   text: Well, for me, and I think especially being in the mental health space, it's been about user reviews.
     So, our rating, we've been able to maintain a 4.8 out of five rating.
-- transcript: starter-story-kb/videos/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
+- transcript: youtube/starter-story/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
   ts: 09:02
   speaker: '?'
   kind: step
@@ -36,7 +36,7 @@
     các app đó để tìm ý tưởng.
   text: Uh next step is what I would do is look for these other apps and come up with ideas off of it.
     I would literally go through every single review on all these apps.
-- transcript: starter-story-kb/videos/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
+- transcript: youtube/starter-story/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
   ts: 09:19
   speaker: '?'
   kind: tool
@@ -46,7 +46,7 @@
   text: Um like I said before, find what people like, what they don't like, what they wish the app had,
     and then take all that and give it to Claude or ChatGPT and have them come up with your app idea so
     that you have at least a foundation of what you want to build.
-- transcript: starter-story-kb/videos/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
+- transcript: youtube/starter-story/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
   ts: 09:34
   speaker: '?'
   kind: result
@@ -57,7 +57,7 @@
   text: they took all their reviews, they took all their cancellation reasons in stripe, they took all
     their support requests, they pumped it into Claude and they completely rebranded their app and then
     after the rebrand they grew like 350% or something like that.
-- transcript: starter-story-kb/videos/2026-02-05_i-make-16k-month-even-in-a-tiny-niche/transcript.md
+- transcript: youtube/starter-story/2026-02-05_i-make-16k-month-even-in-a-tiny-niche/transcript.md
   ts: 00:10:02
   speaker: '?'
   kind: step
@@ -67,7 +67,7 @@
   text: Second step is Google what already exists on the market. Research their G2 reviews, maybe Absumo
     reviews, Capterara. If there are any YouTube videos, watch every single one of them and understand
     what are the pain points, what people say they [music] don't like about the tool, etc.
-- transcript: starter-story-kb/videos/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
+- transcript: youtube/starter-story/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
   ts: 00:07:02
   speaker: Bikash
   kind: step
@@ -76,7 +76,7 @@
     danh sách và tìm nỗi đau lặp lại hằng ngày.'
   text: I silently go there and I read through those conversation. I make a list and see if there's a
     pain that is being repeated day after day.
-- transcript: starter-story-kb/videos/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
+- transcript: youtube/starter-story/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
   ts: 00:08:19
   speaker: Bikash
   kind: threshold
@@ -86,7 +86,7 @@
   text: And the fourth touchpoint for harvesting customer pain is YouTube comments. I go to my niche,
     find out videos that has not high views but high number of comments. High comments signals customer
     pain which is unresolved and then make a list of all the objections that the customers have
-- transcript: superwall/youtube-transcript/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
+- transcript: youtube/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
   ts: 00:28:09
   speaker: '?'
   kind: result
@@ -95,7 +95,7 @@
     năng và thay bằng tính năng devotional không dùng chữ AI.
   text: We had like an AI chat feature we added to the app very briefly and we had like some backlash
     in our Discord.
-- transcript: superwall/youtube-transcript/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
+- transcript: youtube/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
   ts: 00:28:09
   speaker: '?'
   kind: step
@@ -105,7 +105,7 @@
   text: I would say always listen to your user especially if it's like a common theme throughout your
     community. You should always be listening to your user because they're the ones that you're building
     for.
-- transcript: superwall/youtube-transcript/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
+- transcript: youtube/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
   ts: 00:34:01
   speaker: '?'
   kind: step
@@ -114,7 +114,7 @@
     và nói chuyện với creator.'
   text: Uh there's a thing in the app, you know, where they can do that. We get emails. We go through
     all our reviews. We get Instagram messages, TikTok DMs. Um we talk to all our creators.
-- transcript: superwall/youtube-transcript/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
+- transcript: youtube/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
   ts: 00:34:14
   speaker: '?'
   kind: step
@@ -123,7 +123,7 @@
     ngũ phát hành 2-3 bản cập nhật mỗi tuần.
   text: We'll walk through the app with them, see what they like, what they don't like, what they think
     could be better, and then we'll take that feedback and, you know, add to the app.
-- transcript: superwall/youtube-transcript/superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md
+- transcript: youtube/superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md
   ts: 00:04:09
   speaker: '?'
   kind: step
@@ -134,7 +134,7 @@
     that information is literally gold because it tells me firsthand about the experiences of people and
     how I can make the app better for the users and how I can do the marketing that will get the most
     views, get the most downloads.
-- transcript: superwall/youtube-transcript/superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md
+- transcript: youtube/superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md
   ts: 00:04:19
   speaker: Joseph Choi
   kind: step
@@ -144,7 +144,7 @@
   text: It's really just like start with the market. Like understand what does the market want? And one
     way to do that is to look at TikTok and see what people are like what content are people consuming
     cuz that's an insight into like what are the pain points, what do people talk about?
-- transcript: starter-story-kb/videos/2026-11-04_i-turned-a-viral-idea-into-a-25k-month-app/transcript.md
+- transcript: youtube/starter-story/2026-11-04_i-turned-a-viral-idea-into-a-25k-month-app/transcript.md
   ts: 08:13
   speaker: '?'
   kind: step
@@ -152,7 +152,7 @@
   what: Tìm ý tưởng app bằng cách xem người ta phàn nàn hoặc đang vật lộn với điều gì trên mạng xã hội
     (ví dụ người theo dõi không nhớ gì sau khi học Duolingo).
   text: do a product for and you can see what people complain about or what they're struggling with.
-- transcript: starter-story-kb/videos/2025-10-01_my-two-apps-made-30m/transcript.md
+- transcript: youtube/starter-story/2025-10-01_my-two-apps-made-30m/transcript.md
   ts: 00:04:23
   speaker: '?'
   kind: step
@@ -162,7 +162,7 @@
   text: So, go look at the one and two star reviews and see what people are complaining about. See what
     they dislike about the best players in the market. That's our twist. Our twist is what people dislike
     about the biggest companies in the space because those are the easiest customers to go after and acquire.
-- transcript: starter-story-kb/videos/2026-07-26_this-simple-app-makes-18k-month/transcript.md
+- transcript: youtube/starter-story/2026-07-26_this-simple-app-makes-18k-month/transcript.md
   ts: '10:35'
   speaker: '?'
   kind: step
@@ -171,7 +171,7 @@
     để làm khác đi.'
   text: deeper on your competitions, like study all the App Store reviews, social media, everything and
     then think about how you can remix features or mechanics from other industries.
-- transcript: starter-story-kb/videos/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
+- transcript: youtube/starter-story/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
   ts: 00:06:29
   speaker: Avneesh
   kind: tool
@@ -180,7 +180,7 @@
     toàn bộ bài để tìm nhu cầu và phản hồi về sản phẩm.'
   text: Step four is you want to set up keyword alerts on a product like F5bot for anytime people are
     talking about your product or topic areas.
-- transcript: starter-story-kb/videos/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
+- transcript: youtube/starter-story/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
   ts: 00:05:12
   speaker: Avneesh
   kind: step
@@ -189,7 +189,7 @@
     gì và nói như thế nào.
   text: Some of the things that I would try to pay attention to were what were the kinds of things people
     were talking about? How were they talking about them?
-- transcript: starter-story-kb/videos/2026-01-07_how-i-grew-my-app-to-13k-month-even-though-i-hate-ma/transcript.md
+- transcript: youtube/starter-story/2026-01-07_how-i-grew-my-app-to-13k-month-even-though-i-hate-ma/transcript.md
   ts: 00:12:16
   speaker: '?'
   kind: tool
@@ -197,7 +197,7 @@
   what: Dùng Featurebase để thu feature request và báo lỗi từ khách hàng (một kênh thu feedback có cấu
     trúc).
   text: And I use Featurebase for getting feature requests and bug reports from customers.
-- transcript: starter-story-kb/videos/2025-10-26_i-vibe-coded-a-20k-month-mobile-app-in-14-days/transcript.md
+- transcript: youtube/starter-story/2025-10-26_i-vibe-coded-a-20k-month-mobile-app-in-14-days/transcript.md
   ts: 00:07:31
   speaker: '?'
   kind: step
@@ -208,7 +208,7 @@
     if anyone's talking about the problem that you're trying to solve. [music] You want to make sure that
     there's an easy path for you to market this app by looking at the comments and seeing like are people
     asking questions
-- transcript: starter-story-kb/videos/2025-12-17_my-mobile-app-made-800k-in-365-days/transcript.md
+- transcript: youtube/starter-story/2025-12-17_my-mobile-app-made-800k-in-365-days/transcript.md
   ts: 00:09:36
   speaker: '?'
   kind: pitfall

@@ -5,7 +5,7 @@ channel: starter-story
 title: I cloned 3 apps and now make $35K/month
 date: 2025-07-26
 url: https://www.youtube.com/watch?v=8BtHk-oNlN0
-transcript: starter-story-kb/videos/2025-07-26_i-cloned-3-apps-and-now-make-35k-month/transcript.md
+transcript: youtube/starter-story/2025-07-26_i-cloned-3-apps-and-now-make-35k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Samuel

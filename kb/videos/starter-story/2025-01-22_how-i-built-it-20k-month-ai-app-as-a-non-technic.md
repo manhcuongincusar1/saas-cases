@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Built It: $20K/Month AI App as a Non-Technical Founder'
 date: 2025-01-22
 url: https://www.youtube.com/watch?v=yue9in5oh64
-transcript: starter-story-kb/videos/2025-01-22_how-i-built-it-20k-month-ai-app-as-a-non-technical-f/transcript.md
+transcript: youtube/starter-story/2025-01-22_how-i-built-it-20k-month-ai-app-as-a-non-technical-f/transcript.md
 kind: founder_case
 speakers:
 - name: Colin McIntosh

@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built A Micro-Version Of A $1B SaaS. Now I Make $50K/Month"
 date: 2026-05-28
 url: https://www.youtube.com/watch?v=Nnpz1wsTjBI
-transcript: starter-story-kb/videos/2026-05-28_i-built-a-micro-version-of-a-1b-saas-now-i-make-50k/transcript.md
+transcript: youtube/starter-story/2026-05-28_i-built-a-micro-version-of-a-1b-saas-now-i-make-50k/transcript.md
 kind: founder_case
 speakers: [{name: David, role: founder}, {name: Pat Walls, role: host}, {name: Gus, role: host}]
 bias: "Starter Story quảng bá 'free database' 50+ ý tưởng app AI qua link mô tả (lead magnet). David tự báo cáo số, đọc từ dashboard trong video nhưng không kiểm chứng ngoài. Gus nêu quan điểm ngược lại nhưng không có ví dụ thất bại."

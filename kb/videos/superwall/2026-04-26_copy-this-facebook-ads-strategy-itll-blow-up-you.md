@@ -5,7 +5,7 @@ channel: superwall
 title: "Copy This Facebook Ads Strategy, It'll Blow Up Your App"
 date: 2026-04-26
 url: https://www.youtube.com/watch?v=7JtttjbTRAQ
-transcript: superwall/youtube-transcript/superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md
+transcript: youtube/superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md
 kind: founder_case
 speakers:
 - name: Joseph Choi

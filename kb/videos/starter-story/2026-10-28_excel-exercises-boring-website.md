@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $30K/Month From the Most Boring Website on the Internet
 date: 2026-10-28
 url: https://www.youtube.com/watch?v=pwvnH9S4j60
-transcript: starter-story-kb/videos/2026-10-28_i-make-30k-month-from-the-most-boring-website-on-the/transcript.md
+transcript: youtube/starter-story/2026-10-28_i-make-30k-month-from-the-most-boring-website-on-the/transcript.md
 kind: founder_case
 speakers:
 - name: Jake

@@ -5,7 +5,7 @@ channel: superwall
 title: Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive
 date: 2026-02-16
 url: https://www.youtube.com/watch?v=pb4JIH8FubE
-transcript: superwall/youtube-transcript/superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md
+transcript: youtube/superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md
 kind: founder_case
 speakers:
 - name: Joseph Choi

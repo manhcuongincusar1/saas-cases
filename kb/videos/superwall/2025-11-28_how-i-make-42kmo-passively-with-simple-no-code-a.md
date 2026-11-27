@@ -5,7 +5,7 @@ channel: superwall
 title: "How I make $42k/mo passively with simple no-code apps (copy me)"
 date: 2025-11-28
 url: https://www.youtube.com/watch?v=CAi50V_eIRA
-transcript: superwall/youtube-transcript/superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md
+transcript: youtube/superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md
 kind: founder_case
 speakers:
   - {name: Kyle Fowler, role: founder}

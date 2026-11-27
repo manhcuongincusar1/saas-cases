@@ -5,7 +5,7 @@ channel: starter-story
 title: "My website makes $35K/month (built in 3 hours)"
 date: 2025-11-16
 url: https://www.youtube.com/watch?v=LWPN-PAhtLA
-transcript: starter-story-kb/videos/2025-11-16_my-website-makes-35k-month-built-in-3-hours/transcript.md
+transcript: youtube/starter-story/2025-11-16_my-website-makes-35k-month-built-in-3-hours/transcript.md
 kind: founder_case
 speakers:
   - {name: Pontus Abrahamsson, role: founder}

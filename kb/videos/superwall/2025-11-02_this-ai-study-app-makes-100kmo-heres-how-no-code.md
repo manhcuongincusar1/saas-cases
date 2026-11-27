@@ -5,7 +5,7 @@ channel: superwall
 title: this ai study app makes $100k/mo. here's how (no-code)
 date: 2025-11-02
 url: https://www.youtube.com/watch?v=zdbimhZjm7k
-transcript: superwall/youtube-transcript/superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md
+transcript: youtube/superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md
 kind: founder_case
 speakers:
 - name: Joseph Choi

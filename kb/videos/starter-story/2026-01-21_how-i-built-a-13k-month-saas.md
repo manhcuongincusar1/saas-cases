@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built a $13K/Month SaaS"
 date: 2026-01-21
 url: https://www.youtube.com/watch?v=R4BS_UiTBPw
-transcript: starter-story-kb/videos/2026-01-21_how-i-built-a-13k-month-saas/transcript.md
+transcript: youtube/starter-story/2026-01-21_how-i-built-a-13k-month-saas/transcript.md
 kind: founder_case
 speakers:
   - {name: Ayush, role: founder}

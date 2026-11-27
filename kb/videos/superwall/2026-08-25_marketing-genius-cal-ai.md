@@ -5,7 +5,7 @@ channel: superwall
 title: Meet The Marketing Genius Behind Cal AI
 date: 2026-08-25
 url: https://www.youtube.com/watch?v=l0vswWcGmMs
-transcript: superwall/youtube-transcript/superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md
+transcript: youtube/superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

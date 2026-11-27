@@ -5,7 +5,7 @@ channel: starter-story
 title: "From Zero to $42K/Month in 90 Days with AI"
 date: 2025-05-21
 url: https://www.youtube.com/watch?v=0T55DRYqeeA
-transcript: starter-story-kb/videos/2025-05-21_from-zero-to-42k-month-in-90-days-with-ai/transcript.md
+transcript: youtube/starter-story/2025-05-21_from-zero-to-42k-month-in-90-days-with-ai/transcript.md
 kind: founder_case
 speakers:
 - name: CJ Zafir

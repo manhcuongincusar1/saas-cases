@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Built It: $400K/Month iOS App'
 date: 2026-11-01
 url: https://www.youtube.com/watch?v=hnxn16HtLIk
-transcript: starter-story-kb/videos/2026-11-01_how-i-built-it-400k-month-ios-app/transcript.md
+transcript: youtube/starter-story/2026-11-01_how-i-built-it-400k-month-ios-app/transcript.md
 kind: founder_case
 speakers:
 - name: Yoni Smolyar

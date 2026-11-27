@@ -5,7 +5,7 @@ channel: superwall
 title: I speedran an ai app from 0 to $1m/yr in 10 months
 date: 2026-03-23
 url: https://www.youtube.com/watch?v=zFfBuyKoaDM
-transcript: superwall/youtube-transcript/superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md
+transcript: youtube/superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md
 kind: founder_case
 speakers:
 - name: Kobe

@@ -5,7 +5,7 @@ channel: starter-story
 title: "My AI App Makes $100K/Month"
 date: 2025-07-30
 url: https://www.youtube.com/watch?v=miEUhwSR2-0
-transcript: starter-story-kb/videos/2025-07-30_my-ai-app-makes-100k-month/transcript.md
+transcript: youtube/starter-story/2025-07-30_my-ai-app-makes-100k-month/transcript.md
 kind: founder_case
 speakers:
   - {name: Nico, role: founder}

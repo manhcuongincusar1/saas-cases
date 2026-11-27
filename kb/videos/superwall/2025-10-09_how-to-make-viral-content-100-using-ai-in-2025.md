@@ -5,7 +5,7 @@ channel: superwall
 title: "How to Make Viral Content 100% Using AI in 2025"
 date: 2025-10-09
 url: https://www.youtube.com/watch?v=kMO0VYTBC7U
-transcript: superwall/youtube-transcript/superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md
+transcript: youtube/superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md
 kind: founder_case
 speakers:
 - name: Zuhair Lani

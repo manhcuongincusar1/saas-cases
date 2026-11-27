@@ -5,7 +5,7 @@ channel: starter-story
 title: "I built a $14K/month SaaS using Discord"
 date: 2026-01-14
 url: https://www.youtube.com/watch?v=9r0qPeSJGog
-transcript: starter-story-kb/videos/2026-01-14_i-built-a-14k-month-saas-using-discord/transcript.md
+transcript: youtube/starter-story/2026-01-14_i-built-a-14k-month-saas-using-discord/transcript.md
 kind: founder_case
 speakers:
   - {name: "Sam Adeniyi", role: founder}

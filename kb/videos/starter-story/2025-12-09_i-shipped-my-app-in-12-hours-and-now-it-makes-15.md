@@ -5,7 +5,7 @@ channel: starter-story
 title: I shipped my app in 12 hours and now it makes $15K/month
 date: 2025-12-09
 url: https://www.youtube.com/watch?v=k2jecxFu2as
-transcript: starter-story-kb/videos/2025-12-09_i-shipped-my-app-in-12-hours-and-now-it-makes-15k-mo/transcript.md
+transcript: youtube/starter-story/2025-12-09_i-shipped-my-app-in-12-hours-and-now-it-makes-15k-mo/transcript.md
 kind: founder_case
 speakers:
 - name: Louis Pereira

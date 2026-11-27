@@ -5,7 +5,7 @@ channel: superwall
 title: "This 20yr old girl is a marketing genius…"
 date: 2025-09-14
 url: https://www.youtube.com/watch?v=MsJNJfFeOCg
-transcript: superwall/youtube-transcript/superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md
+transcript: youtube/superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md
 kind: expert_talk
 speakers:
   - {name: Joseph Choi, role: host}

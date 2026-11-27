@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $50K Per Month Working 5 Hours A Week
 date: 2026-07-23
 url: https://www.youtube.com/watch?v=DPb-M0Vt4uI
-transcript: starter-story-kb/videos/2026-07-23_i-make-50k-per-month-working-5-hours-a-week/transcript.md
+transcript: youtube/starter-story/2026-07-23_i-make-50k-per-month-working-5-hours-a-week/transcript.md
 kind: founder_case
 speakers:
 - name: Timo

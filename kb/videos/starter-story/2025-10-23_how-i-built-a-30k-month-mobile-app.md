@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I built a $30K/month mobile app"
 date: 2025-10-23
 url: https://www.youtube.com/watch?v=T5zMsTw8GWQ
-transcript: starter-story-kb/videos/2025-10-23_how-i-built-a-30k-month-mobile-app/transcript.md
+transcript: youtube/starter-story/2025-10-23_how-i-built-a-30k-month-mobile-app/transcript.md
 kind: founder_case
 speakers:
   - {name: John, role: founder}

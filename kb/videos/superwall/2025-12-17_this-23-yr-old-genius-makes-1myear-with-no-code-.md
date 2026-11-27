@@ -5,7 +5,7 @@ channel: superwall
 title: This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How
 date: 2025-12-17
 url: https://www.youtube.com/watch?v=zpTXi8WxeM0
-transcript: superwall/youtube-transcript/superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md
+transcript: youtube/superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md
 kind: founder_case
 speakers:
 - name: Joseph Choi

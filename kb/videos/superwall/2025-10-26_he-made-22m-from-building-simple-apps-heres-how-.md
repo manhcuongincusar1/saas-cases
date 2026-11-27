@@ -5,7 +5,7 @@ channel: superwall
 title: "He made $2.2M from building simple apps. Here's how (no-code)"
 date: 2025-10-26
 url: https://www.youtube.com/watch?v=2cDIFx4WWD0
-transcript: superwall/youtube-transcript/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
+transcript: youtube/superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md
 kind: founder_case
 speakers:
 - {name: "Joseph Choi", role: host}

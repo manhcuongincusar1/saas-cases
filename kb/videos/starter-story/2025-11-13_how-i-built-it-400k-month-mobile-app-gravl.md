@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Built It: $400K/Month Mobile App (Gravl)'
 date: 2025-11-13
 url: https://www.youtube.com/watch?v=2dfMUtHlQik
-transcript: starter-story-kb/videos/2025-11-13_how-i-built-it-400k-month-mobile-app-gravl/transcript.md
+transcript: youtube/starter-story/2025-11-13_how-i-built-it-400k-month-mobile-app-gravl/transcript.md
 kind: founder_case
 speakers:
 - name: Pat Walls

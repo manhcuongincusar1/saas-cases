@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $13K/Month From This Simple App
 date: 2026-10-07
 url: https://www.youtube.com/watch?v=aLidq3_FwW0
-transcript: starter-story-kb/videos/2026-10-07_i-make-13k-month-from-this-simple-app/transcript.md
+transcript: youtube/starter-story/2026-10-07_i-make-13k-month-from-this-simple-app/transcript.md
 kind: founder_case
 speakers:
 - name: Max

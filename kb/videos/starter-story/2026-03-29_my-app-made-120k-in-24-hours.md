@@ -5,7 +5,7 @@ channel: starter-story
 title: "My App Made $120K in 24 Hours"
 date: 2026-03-29
 url: https://www.youtube.com/watch?v=DkmStHS8NP0
-transcript: starter-story-kb/videos/2026-03-29_my-app-made-120k-in-24-hours/transcript.md
+transcript: youtube/starter-story/2026-03-29_my-app-made-120k-in-24-hours/transcript.md
 kind: founder_case
 speakers:
   - {name: Umberto, role: founder}

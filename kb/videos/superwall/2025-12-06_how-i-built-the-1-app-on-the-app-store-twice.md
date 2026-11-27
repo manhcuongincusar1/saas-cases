@@ -5,7 +5,7 @@ channel: superwall
 title: "How I Built the #1 App on The App Store (Twice)"
 date: 2025-12-06
 url: https://www.youtube.com/watch?v=jZ1W85VdIBk
-transcript: superwall/youtube-transcript/superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md
+transcript: youtube/superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md
 kind: founder_case
 speakers:
   - {name: Roger Chen, role: founder}

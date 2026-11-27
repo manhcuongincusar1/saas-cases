@@ -5,7 +5,7 @@ channel: superwall
 title: I Studied 100+ Profitable Apps, Here’s What Actually Works
 date: 2026-11-14
 url: https://www.youtube.com/watch?v=2sLUhYP6a6k
-transcript: superwall/youtube-transcript/superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md
+transcript: youtube/superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md
 kind: host_essay
 speakers:
 - name: Joseph Choi

@@ -5,7 +5,7 @@ channel: superwall
 title: "He Went From Struggling to Make $1 From His App to Turning Down $1M"
 date: 2025-12-21
 url: https://www.youtube.com/watch?v=CtqEbgutSb4
-transcript: superwall/youtube-transcript/superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md
+transcript: youtube/superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md
 kind: founder_case
 speakers:
   - {name: Joseph Choi, role: host}

@@ -5,7 +5,7 @@ channel: starter-story
 title: My app failed, then I changed one thing, and made $80K
 date: 2025-10-08
 url: https://www.youtube.com/watch?v=hYW9YDwHE20
-transcript: starter-story-kb/videos/2025-10-08_my-app-failed-then-i-changed-one-thing-and-made-80k/transcript.md
+transcript: youtube/starter-story/2025-10-08_my-app-failed-then-i-changed-one-thing-and-made-80k/transcript.md
 kind: founder_case
 speakers:
 - name: Praneeth

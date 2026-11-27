@@ -5,7 +5,7 @@ channel: superwall
 title: "I speedran a new app from 0 to $2m/year in 6 months (here's how)"
 date: 2026-05-05
 url: https://www.youtube.com/watch?v=ukGtpnfBpvU
-transcript: superwall/youtube-transcript/superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md
+transcript: youtube/superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md
 kind: founder_case
 speakers:
 - name: Daniel

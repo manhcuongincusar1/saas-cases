@@ -5,7 +5,7 @@ channel: starter-story
 title: My Side Project Makes $15K/Month (Quit My 9-5)
 date: 2025-07-24
 url: https://www.youtube.com/watch?v=ZGwQoRw7mh8
-transcript: starter-story-kb/videos/2025-07-24_my-side-project-makes-15k-month-quit-my-9-5/transcript.md
+transcript: youtube/starter-story/2025-07-24_my-side-project-makes-15k-month-quit-my-9-5/transcript.md
 kind: founder_case
 speakers:
 - name: Ben Bozzay

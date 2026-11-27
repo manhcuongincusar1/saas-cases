@@ -5,7 +5,7 @@ channel: starter-story
 title: "How to Use AI to Find a $1M Idea [Reddit, Claude]"
 date: 2025-06-04
 url: https://www.youtube.com/watch?v=L_FY6aW9cJ4
-transcript: starter-story-kb/videos/2025-06-04_how-to-use-ai-to-find-a-1m-idea-reddit-claude/transcript.md
+transcript: youtube/starter-story/2025-06-04_how-to-use-ai-to-find-a-1m-idea-reddit-claude/transcript.md
 kind: expert_talk
 speakers: [{name: Steph France, role: expert}, {name: Pat Walls, role: host}]
 bias: "Steph France là marketer làm framework và tải prompt miễn phí qua link trong mô tả (phễu); Starter Story Build (chương trình trả phí) được quảng bá cuối video (23:28). Ví dụ landing page là bản demo, không có sản phẩm thật."

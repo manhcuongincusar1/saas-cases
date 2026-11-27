@@ -5,7 +5,7 @@ channel: superwall
 title: "Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)"
 date: 2026-03-01
 url: https://www.youtube.com/watch?v=szgT-8gXd3s
-transcript: superwall/youtube-transcript/superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md
+transcript: youtube/superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md
 kind: founder_case
 speakers:
   - {name: Dris, role: founder}

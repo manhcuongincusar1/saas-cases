@@ -5,7 +5,7 @@ channel: starter-story
 title: I Built a $20K/Month App in 83 Days
 date: 2026-05-10
 url: https://www.youtube.com/watch?v=r4R_Hlw7sbo
-transcript: starter-story-kb/videos/2026-05-10_i-built-a-20k-month-app-in-83-days/transcript.md
+transcript: youtube/starter-story/2026-05-10_i-built-a-20k-month-app-in-83-days/transcript.md
 kind: founder_case
 speakers:
 - name: Brian Shin

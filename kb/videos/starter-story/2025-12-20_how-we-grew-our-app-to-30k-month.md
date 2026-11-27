@@ -5,7 +5,7 @@ channel: starter-story
 title: "How We Grew Our App to $30K/Month"
 date: 2025-12-20
 url: https://www.youtube.com/watch?v=ST2ROUFbdvU
-transcript: starter-story-kb/videos/2025-12-20_how-we-grew-our-app-to-30k-month/transcript.md
+transcript: youtube/starter-story/2025-12-20_how-we-grew-our-app-to-30k-month/transcript.md
 kind: founder_case
 speakers:
   - {name: Pat Walls, role: host}

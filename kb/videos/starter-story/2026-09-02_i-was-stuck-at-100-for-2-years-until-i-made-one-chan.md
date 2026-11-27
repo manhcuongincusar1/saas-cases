@@ -5,7 +5,7 @@ channel: starter-story
 title: "I was stuck at $100 for 2 years until I made one change. Now my app makes $10K/month"
 date: 2026-09-02
 url: https://www.youtube.com/watch?v=TUN8Y8__QGU
-transcript: starter-story-kb/videos/2026-09-02_i-was-stuck-at-100-for-2-years-until-i-made-one-chan/transcript.md
+transcript: youtube/starter-story/2026-09-02_i-was-stuck-at-100-for-2-years-until-i-made-one-chan/transcript.md
 kind: founder_case
 speakers:
   - {name: Piotr, role: founder}

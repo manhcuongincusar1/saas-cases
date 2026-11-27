@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built A $1M Business in 117 Days"
 date: 2025-07-02
 url: "https://www.youtube.com/watch?v=E_sPvPHwpuk"
-transcript: "starter-story-kb/videos/2025-07-02_how-i-built-a-1m-business-in-117-days/transcript.md"
+transcript: "youtube/starter-story/2025-07-02_how-i-built-a-1m-business-in-117-days/transcript.md"
 kind: founder_case
 speakers: [{name: "Yasser", role: founder}, {name: "Pat Walls", role: host}]
 bias: "Starter Story có ad read Brex và quảng bá chương trình Starter Story Build (link mô tả). Câu chuyện thành công này bán chương trình; số ARR là lời founder, không có dashboard."

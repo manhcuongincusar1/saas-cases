@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Built a $12K/Month Micro-SaaS
 date: 2026-02-11
 url: https://www.youtube.com/watch?v=W48emwbUlUE
-transcript: starter-story-kb/videos/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
+transcript: youtube/starter-story/2026-02-11_how-i-built-a-12k-month-micro-saas/transcript.md
 kind: founder_case
 speakers:
 - name: Vikash

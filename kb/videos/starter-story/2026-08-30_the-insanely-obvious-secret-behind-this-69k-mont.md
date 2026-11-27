@@ -5,7 +5,7 @@ channel: starter-story
 title: The Insanely Obvious Secret Behind This $69K/Month SaaS
 date: 2026-08-30
 url: https://www.youtube.com/watch?v=BA_fC95p43c
-transcript: starter-story-kb/videos/2026-08-30_the-insanely-obvious-secret-behind-this-69k-month-sa/transcript.md
+transcript: youtube/starter-story/2026-08-30_the-insanely-obvious-secret-behind-this-69k-month-sa/transcript.md
 kind: founder_case
 speakers:
 - name: Gaurav

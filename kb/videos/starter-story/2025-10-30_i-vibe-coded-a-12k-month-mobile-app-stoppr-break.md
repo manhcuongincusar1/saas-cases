@@ -5,7 +5,7 @@ channel: starter-story
 title: I vibe coded a $12K/month mobile app (Stoppr Breakdown)
 date: 2025-10-30
 url: https://www.youtube.com/watch?v=orYTlk_BhW8
-transcript: starter-story-kb/videos/2025-10-30_i-vibe-coded-a-12k-month-mobile-app-stoppr-breakdown/transcript.md
+transcript: youtube/starter-story/2025-10-30_i-vibe-coded-a-12k-month-mobile-app-stoppr-breakdown/transcript.md
 kind: founder_case
 speakers:
 - name: Pat Walls

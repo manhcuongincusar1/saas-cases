@@ -5,7 +5,7 @@ channel: superwall
 title: The 1 Billion Views Content Strategy Every App Should Steal in 2026
 date: 2026-10-05
 url: https://www.youtube.com/watch?v=VGJWRjz6nq8
-transcript: superwall/youtube-transcript/superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md
+transcript: youtube/superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md
 kind: expert_talk
 speakers:
 - name: Dawson Gibbs

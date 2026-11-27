@@ -5,7 +5,7 @@ channel: starter-story
 title: 'I Make $16K/Month... Even In A "Tiny" Niche'
 date: 2026-02-05
 url: https://www.youtube.com/watch?v=hYF4fQYlrso
-transcript: starter-story-kb/videos/2026-02-05_i-make-16k-month-even-in-a-tiny-niche/transcript.md
+transcript: youtube/starter-story/2026-02-05_i-make-16k-month-even-in-a-tiny-niche/transcript.md
 kind: founder_case
 speakers:
 - name: Nick

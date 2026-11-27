@@ -5,7 +5,7 @@ channel: starter-story
 title: This crazy simple app makes $50K/month
 date: 2026-10-04
 url: https://www.youtube.com/watch?v=RypUD_Fuaqw
-transcript: starter-story-kb/videos/2026-10-04_this-crazy-simple-app-makes-50k-month/transcript.md
+transcript: youtube/starter-story/2026-10-04_this-crazy-simple-app-makes-50k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Lino

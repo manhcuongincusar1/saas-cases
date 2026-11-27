@@ -5,7 +5,7 @@ channel: superwall
 title: Beginners Guide to Buying & Selling Apps 2026
 date: 2026-07-19
 url: https://www.youtube.com/watch?v=Y6RstwPUWdU
-transcript: superwall/youtube-transcript/superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md
+transcript: youtube/superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md
 kind: expert_talk
 speakers:
 - name: Steve Young

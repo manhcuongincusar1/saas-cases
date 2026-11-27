@@ -5,7 +5,7 @@ channel: starter-story
 title: I make $25K/month from one simple website
 date: 2026-09-06
 url: https://www.youtube.com/watch?v=xEoLsAQFnOY
-transcript: starter-story-kb/videos/2026-09-06_i-make-25k-month-from-one-simple-website/transcript.md
+transcript: youtube/starter-story/2026-09-06_i-make-25k-month-from-one-simple-website/transcript.md
 kind: founder_case
 speakers:
 - name: Roman

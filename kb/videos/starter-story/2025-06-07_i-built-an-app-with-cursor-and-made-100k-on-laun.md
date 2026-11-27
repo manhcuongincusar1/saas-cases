@@ -5,7 +5,7 @@ channel: starter-story
 title: I Built an App with Cursor and Made $100K on Launch Day
 date: 2025-06-07
 url: https://www.youtube.com/watch?v=4hMg_CZauJs
-transcript: starter-story-kb/videos/2025-06-07_i-built-an-app-with-cursor-and-made-100k-on-launch-d/transcript.md
+transcript: youtube/starter-story/2025-06-07_i-built-an-app-with-cursor-and-made-100k-on-launch-d/transcript.md
 kind: founder_case
 speakers:
 - name: Alex Finn

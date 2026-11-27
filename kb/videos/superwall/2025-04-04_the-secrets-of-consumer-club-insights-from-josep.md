@@ -5,7 +5,7 @@ channel: superwall
 title: "The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast"
 date: 2025-04-04
 url: https://www.youtube.com/watch?v=_9agAuKOOPg
-transcript: superwall/youtube-transcript/superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md
+transcript: youtube/superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md
 kind: expert_talk
 speakers: [{name: Joseph Choi, role: expert}, {name: Taylor Fox, role: host}]
 bias: "Video thuộc kênh Superwall (công cụ paywall), và Superwall đang quảng bá sản phẩm web-to-app của họ. Joseph điều hành cộng đồng Consumer Club (Discord) và hay giới thiệu công cụ phân tích TikTok do chính ông build. Các ví dụ app và số liệu là nghe kể."

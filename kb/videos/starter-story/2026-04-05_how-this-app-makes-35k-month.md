@@ -5,7 +5,7 @@ channel: starter-story
 title: "How This App Makes $35K/Month"
 date: 2026-04-05
 url: https://www.youtube.com/watch?v=rGLXc1GmsaI
-transcript: starter-story-kb/videos/2026-04-05_how-this-app-makes-35k-month/transcript.md
+transcript: youtube/starter-story/2026-04-05_how-this-app-makes-35k-month/transcript.md
 kind: founder_case
 speakers:
   - {name: Flo, role: founder}

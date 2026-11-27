@@ -5,7 +5,7 @@ channel: starter-story
 title: She Built This $340K/Month App in 60 Days
 date: 2026-07-12
 url: https://www.youtube.com/watch?v=Eg93po_DAYo
-transcript: starter-story-kb/videos/2026-07-12_she-built-this-340k-month-app-in-60-days/transcript.md
+transcript: youtube/starter-story/2026-07-12_she-built-this-340k-month-app-in-60-days/transcript.md
 kind: founder_case
 speakers:
 - name: Sarah

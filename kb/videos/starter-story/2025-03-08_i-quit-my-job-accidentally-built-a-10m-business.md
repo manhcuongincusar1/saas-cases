@@ -5,7 +5,7 @@ channel: starter-story
 title: I Quit My Job & Accidentally Built A $10M Business
 date: 2025-03-08
 url: https://www.youtube.com/watch?v=gU9FtZIfb_M
-transcript: starter-story-kb/videos/2025-03-08_i-quit-my-job-accidentally-built-a-10m-business/transcript.md
+transcript: youtube/starter-story/2025-03-08_i-quit-my-job-accidentally-built-a-10m-business/transcript.md
 kind: founder_case
 speakers:
 - name: Ian Myers

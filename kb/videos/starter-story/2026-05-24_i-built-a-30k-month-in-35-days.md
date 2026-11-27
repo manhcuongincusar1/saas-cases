@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built A $30K/Month in 35 Days"
 date: 2026-05-24
 url: https://www.youtube.com/watch?v=vbEKEWtnndU
-transcript: starter-story-kb/videos/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
+transcript: youtube/starter-story/2026-05-24_i-built-a-30k-month-in-35-days/transcript.md
 kind: founder_case
 speakers:
   - {name: Cedric Roberge, role: founder}

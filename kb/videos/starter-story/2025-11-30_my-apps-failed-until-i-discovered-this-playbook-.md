@@ -5,7 +5,7 @@ channel: starter-story
 title: "My Apps Failed Until I Discovered This Playbook ($35K/month apps)"
 date: 2025-11-30
 url: https://www.youtube.com/watch?v=-OPKa8DIzKU
-transcript: starter-story-kb/videos/2025-11-30_my-apps-failed-until-i-discovered-this-playbook-35k/transcript.md
+transcript: youtube/starter-story/2025-11-30_my-apps-failed-until-i-discovered-this-playbook-35k/transcript.md
 kind: founder_case
 speakers:
   - {name: Loic, role: founder}

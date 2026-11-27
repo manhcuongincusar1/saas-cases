@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Made $500K From 8 Different Income Streams"
 date: 2026-02-01
 url: https://www.youtube.com/watch?v=47QXbPGyzBI
-transcript: starter-story-kb/videos/2026-02-01_i-made-500k-from-8-different-income-streams/transcript.md
+transcript: youtube/starter-story/2026-02-01_i-made-500k-from-8-different-income-streams/transcript.md
 kind: founder_case
 speakers:
   - {name: Florin Pop, role: founder}

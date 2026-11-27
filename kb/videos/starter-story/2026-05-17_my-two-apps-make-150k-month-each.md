@@ -5,7 +5,7 @@ channel: starter-story
 title: My Two Apps Make $150K/Month Each
 date: 2026-05-17
 url: https://www.youtube.com/watch?v=32vqaJa90kw
-transcript: starter-story-kb/videos/2026-05-17_my-two-apps-make-150k-month-each/transcript.md
+transcript: youtube/starter-story/2026-05-17_my-two-apps-make-150k-month-each/transcript.md
 kind: founder_case
 speakers:
 - name: Nicole

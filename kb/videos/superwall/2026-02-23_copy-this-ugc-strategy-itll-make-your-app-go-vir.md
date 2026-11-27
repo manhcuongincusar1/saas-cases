@@ -5,7 +5,7 @@ channel: superwall
 title: "Copy This UGC Strategy, It'll Make Your App Go Viral"
 date: 2026-02-23
 url: https://www.youtube.com/watch?v=RVnnqTrSKZY
-transcript: superwall/youtube-transcript/superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md
+transcript: youtube/superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md
 kind: founder_case
 speakers:
   - {name: Jay, role: founder}

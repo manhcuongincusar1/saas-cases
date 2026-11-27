@@ -5,7 +5,7 @@ channel: superwall
 title: "I speedran an ai app to $100k in 70 days."
 date: 2026-06-28
 url: https://www.youtube.com/watch?v=mOpYezjqU9c
-transcript: superwall/youtube-transcript/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
+transcript: youtube/superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md
 kind: founder_case
 speakers:
   - {name: Cedric, role: founder}

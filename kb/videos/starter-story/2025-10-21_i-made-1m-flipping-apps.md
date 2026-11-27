@@ -5,7 +5,7 @@ channel: starter-story
 title: "I made $1M flipping apps"
 date: 2025-10-21
 url: https://www.youtube.com/watch?v=plrni3IBEyI
-transcript: starter-story-kb/videos/2025-10-21_i-made-1m-flipping-apps/transcript.md
+transcript: youtube/starter-story/2025-10-21_i-made-1m-flipping-apps/transcript.md
 kind: founder_case
 speakers:
   - {name: Dom, role: founder}

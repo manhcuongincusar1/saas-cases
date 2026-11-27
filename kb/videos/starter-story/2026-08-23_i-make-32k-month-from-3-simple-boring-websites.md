@@ -5,7 +5,7 @@ channel: starter-story
 title: I make $32K/month from 3 simple, boring websites
 date: 2026-08-23
 url: https://www.youtube.com/watch?v=5-G9WHwQMwQ
-transcript: starter-story-kb/videos/2026-08-23_i-make-32k-month-from-3-simple-boring-websites/transcript.md
+transcript: youtube/starter-story/2026-08-23_i-make-32k-month-from-3-simple-boring-websites/transcript.md
 kind: founder_case
 speakers:
 - name: Rashid

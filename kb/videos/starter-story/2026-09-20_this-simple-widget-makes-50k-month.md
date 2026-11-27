@@ -5,7 +5,7 @@ channel: starter-story
 title: This Simple Widget Makes $50K/Month
 date: 2026-09-20
 url: https://www.youtube.com/watch?v=mr4YV-9MY0Q
-transcript: starter-story-kb/videos/2026-09-20_this-simple-widget-makes-50k-month/transcript.md
+transcript: youtube/starter-story/2026-09-20_this-simple-widget-makes-50k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Tom

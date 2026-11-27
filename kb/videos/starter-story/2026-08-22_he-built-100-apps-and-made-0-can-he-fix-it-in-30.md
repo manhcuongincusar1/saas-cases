@@ -5,7 +5,7 @@ channel: starter-story
 title: He built 100 apps and made $0. Can he fix it in 30 days?
 date: 2026-08-22
 url: https://www.youtube.com/watch?v=AoE1yX9ogCM
-transcript: starter-story-kb/videos/2026-08-22_he-built-100-apps-and-made-0-can-he-fix-it-in-30-day/transcript.md
+transcript: youtube/starter-story/2026-08-22_he-built-100-apps-and-made-0-can-he-fix-it-in-30-day/transcript.md
 kind: founder_case
 speakers:
 - name: Garb

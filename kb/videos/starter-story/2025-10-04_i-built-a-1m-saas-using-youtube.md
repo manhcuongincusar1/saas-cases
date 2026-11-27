@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $1M SaaS Using YouTube"
 date: 2025-10-04
 url: https://www.youtube.com/watch?v=VZ1XspToV1E
-transcript: starter-story-kb/videos/2025-10-04_i-built-a-1m-saas-using-youtube/transcript.md
+transcript: youtube/starter-story/2025-10-04_i-built-a-1m-saas-using-youtube/transcript.md
 kind: founder_case
 speakers:
 - name: Vasco

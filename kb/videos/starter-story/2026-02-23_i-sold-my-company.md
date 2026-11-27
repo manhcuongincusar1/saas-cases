@@ -5,7 +5,7 @@ channel: starter-story
 title: "I sold my company"
 date: 2026-02-23
 url: https://www.youtube.com/watch?v=v-uhjlMg9L0
-transcript: starter-story-kb/videos/2026-02-23_i-sold-my-company/transcript.md
+transcript: youtube/starter-story/2026-02-23_i-sold-my-company/transcript.md
 kind: host_essay
 speakers:
   - {name: Pat Walls, role: founder}

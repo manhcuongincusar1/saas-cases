@@ -5,7 +5,7 @@ channel: starter-story
 title: "I built a $100K/month AI app"
 date: 2025-10-11
 url: https://www.youtube.com/watch?v=DV7bBCAABg4
-transcript: starter-story-kb/videos/2025-10-11_i-built-a-100k-month-ai-app/transcript.md
+transcript: youtube/starter-story/2025-10-11_i-built-a-100k-month-ai-app/transcript.md
 kind: founder_case
 speakers:
 - name: Dustin

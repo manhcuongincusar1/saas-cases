@@ -5,7 +5,7 @@ channel: starter-story
 title: My two apps made $30M
 date: 2025-10-01
 url: https://www.youtube.com/watch?v=w8oUlfgvcTI
-transcript: starter-story-kb/videos/2025-10-01_my-two-apps-made-30m/transcript.md
+transcript: youtube/starter-story/2025-10-01_my-two-apps-made-30m/transcript.md
 kind: founder_case
 speakers:
 - name: Will Cannon

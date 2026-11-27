@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Built a $4M Business (Simple Strategy)
 date: 2025-08-27
 url: https://www.youtube.com/watch?v=MLAH5OZ5FO8
-transcript: starter-story-kb/videos/2025-08-27_how-i-built-a-4m-business-simple-strategy/transcript.md
+transcript: youtube/starter-story/2025-08-27_how-i-built-a-4m-business-simple-strategy/transcript.md
 kind: founder_case
 speakers:
 - name: Shaan Arora

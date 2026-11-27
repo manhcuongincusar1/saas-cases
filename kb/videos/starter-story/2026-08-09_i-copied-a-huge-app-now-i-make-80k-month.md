@@ -5,7 +5,7 @@ channel: starter-story
 title: I Copied A Huge App. Now I Make $80K/Month
 date: 2026-08-09
 url: https://www.youtube.com/watch?v=GQ27QVp3SzQ
-transcript: starter-story-kb/videos/2026-08-09_i-copied-a-huge-app-now-i-make-80k-month/transcript.md
+transcript: youtube/starter-story/2026-08-09_i-copied-a-huge-app-now-i-make-80k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Tomer

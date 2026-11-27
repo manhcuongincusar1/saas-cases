@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built It: $9K/Month Micro-SaaS"
 date: 2025-06-11
 url: https://www.youtube.com/watch?v=npcL7oRZQlI
-transcript: starter-story-kb/videos/2025-06-11_how-i-built-it-9k-month-micro-saas/transcript.md
+transcript: youtube/starter-story/2025-06-11_how-i-built-it-9k-month-micro-saas/transcript.md
 kind: founder_case
 speakers: [{name: Leandro, role: founder}, {name: Pat Walls, role: host}]
 bias: "Monday.com trả tiền cho đoạn quảng cáo marketplace giữa video; Starter Story Build quảng bá cuối video. Founder được lợi khi thành case nổi."

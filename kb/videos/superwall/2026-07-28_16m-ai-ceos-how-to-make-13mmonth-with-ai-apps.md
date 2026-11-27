@@ -5,7 +5,7 @@ channel: superwall
 title: '$16M AI CEOs: How to Make $1.3M/Month With AI Apps'
 date: 2026-07-28
 url: https://www.youtube.com/watch?v=oxr_Dz1vhdU
-transcript: superwall/youtube-transcript/superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md
+transcript: youtube/superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

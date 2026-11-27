@@ -5,7 +5,7 @@ channel: starter-story
 title: "I flipped 4 apps and made $500,000"
 date: 2025-11-09
 url: https://www.youtube.com/watch?v=PmyXmpkTIdc
-transcript: starter-story-kb/videos/2025-11-09_i-flipped-4-apps-and-made-500-000/transcript.md
+transcript: youtube/starter-story/2025-11-09_i-flipped-4-apps-and-made-500-000/transcript.md
 kind: founder_case
 speakers:
 - {name: Pat Walls, role: host}

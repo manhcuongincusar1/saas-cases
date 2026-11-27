@@ -5,7 +5,7 @@ channel: superwall
 title: "The App Marketing Strategy No One Talks About"
 date: 2026-01-11
 url: https://www.youtube.com/watch?v=SyVVLbMgAXc
-transcript: "superwall/youtube-transcript/superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md"
+transcript: "youtube/superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md"
 kind: expert_talk
 speakers: [{name: "Joseph Choi", role: host}, {name: "Nick", role: expert}, {name: "Ivan", role: expert}]
 bias: "Joseph Choi bán Consumer Club và khuyến nghị Superwall cùng Spytok. Nick và Ivan đang bán dịch vụ comment tự động và sắp ra platform, nên có lợi khi tin mô hình này; số liệu chiến dịch là họ tự kể, chưa kiểm chứng."

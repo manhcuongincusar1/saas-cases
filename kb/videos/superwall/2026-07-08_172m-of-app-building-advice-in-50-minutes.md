@@ -5,7 +5,7 @@ channel: superwall
 title: "$172M of App Building Advice in 50 Minutes"
 date: 2026-07-08
 url: https://www.youtube.com/watch?v=u4tpE9AvBpc
-transcript: superwall/youtube-transcript/superwall/172m-of-app-building-advice-in-50-minutes/transcript.md
+transcript: youtube/superwall/172m-of-app-building-advice-in-50-minutes/transcript.md
 kind: expert_talk
 speakers:
 - name: Josh

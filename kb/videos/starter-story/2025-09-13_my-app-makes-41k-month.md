@@ -5,7 +5,7 @@ channel: starter-story
 title: My app makes $41K/month
 date: 2025-09-13
 url: https://www.youtube.com/watch?v=a1EXyJlSx9g
-transcript: starter-story-kb/videos/2025-09-13_my-app-makes-41k-month/transcript.md
+transcript: youtube/starter-story/2025-09-13_my-app-makes-41k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Joe Rozek

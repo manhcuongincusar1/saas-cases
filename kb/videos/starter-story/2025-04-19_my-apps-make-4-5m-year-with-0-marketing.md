@@ -5,7 +5,7 @@ channel: starter-story
 title: My Apps Make $4.5M/Year With $0 Marketing
 date: 2025-04-19
 url: https://www.youtube.com/watch?v=vLLBzUZr6-s
-transcript: starter-story-kb/videos/2025-04-19_my-apps-make-4-5m-year-with-0-marketing/transcript.md
+transcript: youtube/starter-story/2025-04-19_my-apps-make-4-5m-year-with-0-marketing/transcript.md
 kind: founder_case
 speakers:
 - name: Erikas

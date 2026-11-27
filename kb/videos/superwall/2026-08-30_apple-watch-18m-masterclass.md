@@ -5,7 +5,7 @@ channel: superwall
 title: How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)
 date: 2026-08-30
 url: https://www.youtube.com/watch?v=tv5hEdmbUTM
-transcript: superwall/youtube-transcript/superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md
+transcript: youtube/superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I grew my mobile app to $17K per month"
 date: 2025-12-14
 url: https://www.youtube.com/watch?v=8kM-JcKpcDs
-transcript: starter-story-kb/videos/2025-12-14_how-i-grew-my-mobile-app-to-17k-per-month/transcript.md
+transcript: youtube/starter-story/2025-12-14_how-i-grew-my-mobile-app-to-17k-per-month/transcript.md
 kind: founder_case
 speakers:
   - {name: "George", role: founder}

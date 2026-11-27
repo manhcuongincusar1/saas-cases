@@ -5,7 +5,7 @@ channel: starter-story
 title: "How My App Hit $60K/Month in 2 Months"
 date: 2026-01-11
 url: https://www.youtube.com/watch?v=XifgHi9R5Rc
-transcript: "starter-story-kb/videos/2026-01-11_how-my-app-hit-60k-month-in-2-months/transcript.md"
+transcript: "youtube/starter-story/2026-01-11_how-my-app-hit-60k-month-in-2-months/transcript.md"
 kind: founder_case
 speakers: [{name: "Lara Acosta", role: founder}, {name: "Pat Walls", role: host}, {name: "Gus", role: host}]
 bias: "Starter Story bán Starter Story Build (bootcamp) và Kleo Launch Playbook (link trong mô tả). Lara bán ghostwriter LinkedIn Cleo nên có lợi ích khi làm đẹp câu chuyện; con số 62K MRR chỉ đọc trên dashboard, không kiểm chứng độc lập."

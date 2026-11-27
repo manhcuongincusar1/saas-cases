@@ -5,7 +5,7 @@ channel: superwall
 title: "Our app makes $750k/mo thanks to this UGC strategy"
 date: 2025-11-23
 url: https://www.youtube.com/watch?v=Ca_VnMTosRo
-transcript: superwall/youtube-transcript/superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md
+transcript: youtube/superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

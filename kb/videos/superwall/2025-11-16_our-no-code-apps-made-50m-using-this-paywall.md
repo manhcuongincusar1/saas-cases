@@ -5,7 +5,7 @@ channel: superwall
 title: "Our No-Code Apps Made $50M Using THIS Paywall"
 date: 2025-11-16
 url: https://www.youtube.com/watch?v=24QMRDXck70
-transcript: superwall/youtube-transcript/superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md
+transcript: youtube/superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md
 kind: expert_talk
 speakers:
 - {name: Joseph Choi, role: host}

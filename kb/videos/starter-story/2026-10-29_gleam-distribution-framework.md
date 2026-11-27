@@ -5,7 +5,7 @@ channel: starter-story-build
 title: 'We Built a $2M App: This is How We Grew It'
 date: 2026-10-29
 url: https://www.youtube.com/watch?v=N2oWiwbBnmQ
-transcript: starter-story-kb/videos/2026-10-29_we-built-a-2m-app-this-is-how-we-grew-it/transcript.md
+transcript: youtube/starter-story/2026-10-29_we-built-a-2m-app-this-is-how-we-grew-it/transcript.md
 kind: founder_case
 speakers:
 - name: Charles

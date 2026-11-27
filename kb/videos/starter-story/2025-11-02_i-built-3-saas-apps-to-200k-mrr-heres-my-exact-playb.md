@@ -5,7 +5,7 @@ channel: starter-story
 title: 'I Built 3 SaaS Apps to $200K MRR: Here''s My Exact Playbook'
 date: 2025-11-02
 url: https://www.youtube.com/watch?v=67zh8_yiPh4
-transcript: starter-story-kb/videos/2025-11-02_i-built-3-saas-apps-to-200k-mrr-heres-my-exact-playb/transcript.md
+transcript: youtube/starter-story/2025-11-02_i-built-3-saas-apps-to-200k-mrr-heres-my-exact-playb/transcript.md
 kind: founder_case
 speakers:
 - name: Pat Walls

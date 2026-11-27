@@ -5,7 +5,7 @@ channel: starter-story
 title: I Built a $30K/Month Business From a Remote Island (How I Work)
 date: 2026-09-30
 url: https://www.youtube.com/watch?v=ICTRNFIdZvc
-transcript: starter-story-kb/videos/2026-09-30_i-built-a-30k-month-business-from-a-remote-island-ho/transcript.md
+transcript: youtube/starter-story/2026-09-30_i-built-a-30k-month-business-from-a-remote-island-ho/transcript.md
 kind: founder_case
 speakers:
 - name: Milly

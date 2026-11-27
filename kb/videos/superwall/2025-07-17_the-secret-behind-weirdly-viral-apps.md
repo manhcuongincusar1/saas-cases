@@ -5,7 +5,7 @@ channel: superwall
 title: "The Secret Behind Weirdly Viral Apps"
 date: 2025-07-17
 url: https://www.youtube.com/watch?v=_a4ch3pk_U0
-transcript: superwall/youtube-transcript/superwall/the-secret-behind-weirdly-viral-apps/transcript.md
+transcript: youtube/superwall/the-secret-behind-weirdly-viral-apps/transcript.md
 kind: expert_talk
 speakers: [{name: Canyon, role: expert}, {name: Joseph Choi, role: host}]
 bias: "Canyon là đồng sáng lập Sideshift, nền tảng bán creator UGC; video plug Sideshift, Consumer Club, Spytok và Superwall (Superwall tài trợ pod). Số liệu là lời kể, không có dashboard."

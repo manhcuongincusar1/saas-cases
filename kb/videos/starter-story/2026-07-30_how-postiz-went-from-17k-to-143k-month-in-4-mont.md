@@ -5,7 +5,7 @@ channel: starter-story
 title: How Postiz Went From $17K to $143K/Month in 4 Months
 date: 2026-07-30
 url: https://www.youtube.com/watch?v=n7Obxh9-Rc8
-transcript: starter-story-kb/videos/2026-07-30_how-postiz-went-from-17k-to-143k-month-in-4-months/transcript.md
+transcript: youtube/starter-story/2026-07-30_how-postiz-went-from-17k-to-143k-month-in-4-months/transcript.md
 kind: founder_case
 speakers:
 - name: Nevo

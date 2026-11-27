@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Work: $77K/Month Solopreneur'
 date: 2026-04-26
 url: https://www.youtube.com/watch?v=D4fkiQfzw_I
-transcript: starter-story-kb/videos/2026-04-26_how-i-work-77k-month-solopreneur/transcript.md
+transcript: youtube/starter-story/2026-04-26_how-i-work-77k-month-solopreneur/transcript.md
 kind: founder_case
 speakers:
 - name: Marc Lou

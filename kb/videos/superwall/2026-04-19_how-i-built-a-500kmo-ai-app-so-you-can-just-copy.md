@@ -5,7 +5,7 @@ channel: superwall
 title: "How I built a $500k/mo ai app (so you can just copy me)"
 date: 2026-04-19
 url: https://www.youtube.com/watch?v=s9qQPM92JNs
-transcript: superwall/youtube-transcript/superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md
+transcript: youtube/superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md
 kind: founder_case
 speakers:
 - name: Morrie

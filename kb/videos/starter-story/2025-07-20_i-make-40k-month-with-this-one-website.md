@@ -5,7 +5,7 @@ channel: starter-story
 title: "I make $40K/month with this one website"
 date: 2025-07-20
 url: https://www.youtube.com/watch?v=EF3uyvHHBfM
-transcript: starter-story-kb/videos/2025-07-20_i-make-40k-month-with-this-one-website/transcript.md
+transcript: youtube/starter-story/2025-07-20_i-make-40k-month-with-this-one-website/transcript.md
 kind: founder_case
 speakers: [{name: Angus Cheng, role: founder}, {name: Pat Walls, role: host}]
 bias: "Video có đoạn tài trợ Brex (ngân hàng cho startup) và quảng bá Starter Story Build. Số liệu là Angus tự báo, không có dashboard."

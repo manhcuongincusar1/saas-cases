@@ -5,7 +5,7 @@ channel: starter-story
 title: I Built Two Apps That Make $120K/Month
 date: 2026-06-07
 url: https://www.youtube.com/watch?v=xWnqY2Mav4s
-transcript: starter-story-kb/videos/2026-06-07_i-built-two-apps-that-make-120k-month/transcript.md
+transcript: youtube/starter-story/2026-06-07_i-built-two-apps-that-make-120k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Kyle Fowler

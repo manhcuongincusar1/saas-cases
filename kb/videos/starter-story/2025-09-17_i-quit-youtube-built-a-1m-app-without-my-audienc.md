@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Quit YouTube & Built a $1M App (Without My Audience)"
 date: 2025-09-17
 url: https://www.youtube.com/watch?v=laRliIVNZgU
-transcript: starter-story-kb/videos/2025-09-17_i-quit-youtube-built-a-1m-app-without-my-audience/transcript.md
+transcript: youtube/starter-story/2025-09-17_i-quit-youtube-built-a-1m-app-without-my-audience/transcript.md
 kind: founder_case
 speakers:
   - {name: Pat Walls, role: host}

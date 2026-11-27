@@ -5,7 +5,7 @@ channel: superwall
 title: I made 4,000 app paywalls and learned this
 date: 2026-02-08
 url: https://www.youtube.com/watch?v=lkwX_kc0NS8
-transcript: superwall/youtube-transcript/superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md
+transcript: youtube/superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md
 kind: expert_talk
 speakers:
 - name: Jonathan Parra

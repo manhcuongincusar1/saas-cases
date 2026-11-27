@@ -5,7 +5,7 @@ channel: superwall
 title: "I Studied 1,000,000 UGC Ads, This Is What Will Grow Your App"
 date: 2026-06-01
 url: https://www.youtube.com/watch?v=qnDdabj8Fok
-transcript: superwall/youtube-transcript/superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md
+transcript: youtube/superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md
 kind: expert_talk
 speakers: [{name: Joseph Choi, role: host}, {name: Drew Levin, role: expert}]
 bias: "Drew Levin là đồng sáng lập SideShift (marketplace creator UGC), video quảng bá nền tảng của anh. Host Joseph Choi quảng bá Superwall, Consumer Club, SpyTalk, Rork (tài trợ). Các ví dụ app (Suno, GoWish, Snag, Brax) là lời kể, không có số liệu kiểm chứng."

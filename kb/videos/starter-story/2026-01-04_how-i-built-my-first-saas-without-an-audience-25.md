@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I built my first SaaS without an audience ($25K/month)"
 date: 2026-01-04
 url: https://www.youtube.com/watch?v=FCGpgPZqmkY
-transcript: starter-story-kb/videos/2026-01-04_how-i-built-my-first-saas-without-an-audience-25k-mo/transcript.md
+transcript: youtube/starter-story/2026-01-04_how-i-built-my-first-saas-without-an-audience-25k-mo/transcript.md
 kind: founder_case
 speakers: [{name: Hassam, role: founder}, {name: Pat Walls, role: host}, {name: Gus, role: host}]
 bias: "Starter Story bán chương trình Starter Story Build (video kết thúc bằng lời mời học build app). Hassam là ví dụ đổi equity lấy phân phối; người được lợi nếu tin là đối tác coaching và khoá học build app."

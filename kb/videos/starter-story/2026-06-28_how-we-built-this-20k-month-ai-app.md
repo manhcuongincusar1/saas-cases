@@ -5,7 +5,7 @@ channel: starter-story
 title: How We Built This $20K/Month AI App
 date: 2026-06-28
 url: https://www.youtube.com/watch?v=DiRxTfnHTaY
-transcript: starter-story-kb/videos/2026-06-28_how-we-built-this-20k-month-ai-app/transcript.md
+transcript: youtube/starter-story/2026-06-28_how-we-built-this-20k-month-ai-app/transcript.md
 kind: founder_case
 speakers:
 - name: Christian

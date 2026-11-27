@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built an App with Cursor, Made $30K, and Quit My Job."
 date: 2025-05-24
 url: https://www.youtube.com/watch?v=jpSY4MlWX50
-transcript: starter-story-kb/videos/2025-05-24_i-built-an-app-with-cursor-made-30k-and-quit-my-job/transcript.md
+transcript: youtube/starter-story/2025-05-24_i-built-an-app-with-cursor-made-30k-and-quit-my-job/transcript.md
 kind: founder_case
 speakers:
 - name: Paulius

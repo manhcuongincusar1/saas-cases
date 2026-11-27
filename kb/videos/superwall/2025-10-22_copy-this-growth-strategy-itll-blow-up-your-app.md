@@ -5,7 +5,7 @@ channel: superwall
 title: "Copy This Growth Strategy, It'll Blow Up Your App"
 date: 2025-10-22
 url: https://www.youtube.com/watch?v=D7eaHcznLZU
-transcript: superwall/youtube-transcript/superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md
+transcript: youtube/superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md
 kind: founder_case
 speakers:
   - {name: Phoenix Do, role: founder}

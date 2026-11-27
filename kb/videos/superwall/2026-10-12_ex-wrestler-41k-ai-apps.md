@@ -5,7 +5,7 @@ channel: superwall
 title: Meet the ex-wrestler making $41k/mo with AI apps
 date: 2026-10-12
 url: https://www.youtube.com/watch?v=7yLgHeYeQAE
-transcript: superwall/youtube-transcript/superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md
+transcript: youtube/superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md
 kind: founder_case
 speakers:
 - name: George

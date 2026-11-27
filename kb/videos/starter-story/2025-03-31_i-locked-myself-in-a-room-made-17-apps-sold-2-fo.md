@@ -5,7 +5,7 @@ channel: starter-story
 title: I Locked Myself In A Room, Made 17 Apps, & Sold 2 for $265,000
 date: 2025-03-31
 url: https://www.youtube.com/watch?v=zPijWd9uk-I
-transcript: starter-story-kb/videos/2025-03-31_i-locked-myself-in-a-room-made-17-apps-sold-2-for-26/transcript.md
+transcript: youtube/starter-story/2025-03-31_i-locked-myself-in-a-room-made-17-apps-sold-2-for-26/transcript.md
 kind: founder_case
 speakers:
 - name: Nico

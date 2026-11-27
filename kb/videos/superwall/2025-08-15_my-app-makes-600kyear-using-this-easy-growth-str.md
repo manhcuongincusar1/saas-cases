@@ -5,7 +5,7 @@ channel: superwall
 title: "My App Makes $600k/Year Using This Easy Growth Strategy (copy me)"
 date: 2025-08-15
 url: https://www.youtube.com/watch?v=si3HzkBTPl4
-transcript: superwall/youtube-transcript/superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md
+transcript: youtube/superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md
 kind: founder_case
 speakers:
 - {name: Peter, role: founder}

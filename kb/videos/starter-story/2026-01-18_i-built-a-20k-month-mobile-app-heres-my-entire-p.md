@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $20K/Month Mobile App: Here’s My Entire Playbook"
 date: 2026-01-18
 url: https://www.youtube.com/watch?v=yBjcmMhXSDk
-transcript: starter-story-kb/videos/2026-01-18_i-built-a-20k-month-mobile-app-heres-my-entire-playb/transcript.md
+transcript: youtube/starter-story/2026-01-18_i-built-a-20k-month-mobile-app-heres-my-entire-playb/transcript.md
 kind: founder_case
 speakers:
   - {name: "Mal Baron", role: founder}

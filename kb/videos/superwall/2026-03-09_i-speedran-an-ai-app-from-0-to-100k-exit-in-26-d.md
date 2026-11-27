@@ -5,7 +5,7 @@ channel: superwall
 title: I speedran an ai app from 0 to $100k exit in 26 days
 date: 2026-03-09
 url: https://www.youtube.com/watch?v=yw5iIgO4PbY
-transcript: superwall/youtube-transcript/superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md
+transcript: youtube/superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md
 kind: founder_case
 speakers:
 - name: Caleb Dean

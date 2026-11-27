@@ -15,7 +15,7 @@ channel: starter-story            # starter-story | starter-story-build | superw
 title: "…"
 date: 2026-10-28
 url: https://www.youtube.com/watch?v=abc123
-transcript: starter-story-kb/videos/<thư-mục>/transcript.md     # đường dẫn từ gốc repo
+transcript: youtube/starter-story/<thư-mục>/transcript.md     # đường dẫn từ gốc repo
 kind: founder_case                # founder_case | expert_talk | host_essay
 speakers: [{name: Jake, role: founder}, {name: Gus, role: host}]    # role: founder | host | expert
 bias: "Ai được lợi nếu ta tin video này (nhà tài trợ, phễu bán khoá/tư vấn, nhà tuyển dụng creator…)."

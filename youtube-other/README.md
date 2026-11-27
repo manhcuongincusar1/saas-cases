@@ -1,6 +1,6 @@
 # Video lẻ ngoài 2 kênh chính (dữ liệu gốc)
 
-Mỗi video là một thư mục `<handle kênh>/<ngày>_<slug>/`, cùng định dạng với `superwall/youtube-transcript/`:
+Mỗi video là một thư mục `<handle kênh>/<ngày>_<slug>/`, cùng định dạng với `youtube/superwall/`:
 - `meta.json`: metadata từ yt-dlp cộng chapters;
 - `transcript-raw.json`: các đoạn transcript;
 - `transcript.md`: bản để đọc;

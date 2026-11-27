@@ -5,7 +5,7 @@ channel: starter-story
 title: "How We Built a $10K/mo SaaS"
 date: 2025-09-27
 url: https://www.youtube.com/watch?v=3eY71OS4MFw
-transcript: starter-story-kb/videos/2025-09-27_how-we-built-a-10k-mo-saas/transcript.md
+transcript: youtube/starter-story/2025-09-27_how-we-built-a-10k-mo-saas/transcript.md
 kind: founder_case
 speakers:
   - {name: Joseph, role: founder}

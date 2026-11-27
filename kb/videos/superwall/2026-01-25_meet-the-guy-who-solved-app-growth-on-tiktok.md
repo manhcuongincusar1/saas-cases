@@ -5,7 +5,7 @@ channel: superwall
 title: Meet The Guy Who Solved App Growth on TikTok
 date: 2026-01-25
 url: https://www.youtube.com/watch?v=_aNVPMvd8WU
-transcript: superwall/youtube-transcript/superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md
+transcript: youtube/superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md
 kind: founder_case
 speakers:
 - name: Nick Weber

@@ -5,7 +5,7 @@ channel: superwall
 title: Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)
 date: 2025-10-18
 url: https://www.youtube.com/watch?v=PdudtXwEsOQ
-transcript: superwall/youtube-transcript/superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md
+transcript: youtube/superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md
 kind: founder_case
 speakers:
 - name: Joseph Choi

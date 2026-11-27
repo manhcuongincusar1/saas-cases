@@ -5,7 +5,7 @@ channel: starter-story
 title: This Insanely Simple App Makes $50K/Month
 date: 2026-07-05
 url: https://www.youtube.com/watch?v=uvIcGuN2iO8
-transcript: starter-story-kb/videos/2026-07-05_this-insanely-simple-app-makes-50k-month/transcript.md
+transcript: youtube/starter-story/2026-07-05_this-insanely-simple-app-makes-50k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Jake

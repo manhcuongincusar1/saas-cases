@@ -5,7 +5,7 @@ channel: starter-story
 title: I Quit My Job at Meta to Build a $30K/Month SaaS
 date: 2026-07-15
 url: https://www.youtube.com/watch?v=2_lpZ503ZGg
-transcript: starter-story-kb/videos/2026-07-15_i-quit-my-job-at-meta-to-build-a-30k-month-saas/transcript.md
+transcript: youtube/starter-story/2026-07-15_i-quit-my-job-at-meta-to-build-a-30k-month-saas/transcript.md
 kind: founder_case
 speakers:
 - name: Matt

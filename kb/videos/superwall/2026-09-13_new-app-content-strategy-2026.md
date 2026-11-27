@@ -5,7 +5,7 @@ channel: superwall
 title: The NEW App Content Strategy Dominating in 2026
 date: 2026-09-13
 url: https://www.youtube.com/watch?v=ka3gqzmUuvc
-transcript: superwall/youtube-transcript/superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md
+transcript: youtube/superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

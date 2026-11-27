@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $17K/Month With One Strategy"
 date: 2026-03-19
 url: https://www.youtube.com/watch?v=4KfFB-dh71Y
-transcript: starter-story-kb/videos/2026-03-19_i-make-17k-month-with-one-strategy/transcript.md
+transcript: youtube/starter-story/2026-03-19_i-make-17k-month-with-one-strategy/transcript.md
 kind: founder_case
 speakers:
   - {name: Ben, role: founder}

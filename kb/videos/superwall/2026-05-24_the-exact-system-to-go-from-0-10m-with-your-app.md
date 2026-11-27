@@ -5,7 +5,7 @@ channel: superwall
 title: "The EXACT System to Go From 0-$10M+ With Your App"
 date: 2026-05-24
 url: https://www.youtube.com/watch?v=CdBuMyrqWCs
-transcript: superwall/youtube-transcript/superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md
+transcript: youtube/superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md
 kind: expert_talk
 speakers:
   - {name: Joseph Choi, role: host}

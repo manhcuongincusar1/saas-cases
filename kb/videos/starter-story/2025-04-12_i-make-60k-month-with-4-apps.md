@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $60K/Month with 4 Apps
 date: 2025-04-12
 url: https://www.youtube.com/watch?v=KpVPST_P4W8
-transcript: starter-story-kb/videos/2025-04-12_i-make-60k-month-with-4-apps/transcript.md
+transcript: youtube/starter-story/2025-04-12_i-make-60k-month-with-4-apps/transcript.md
 kind: founder_case
 speakers:
 - name: Jure

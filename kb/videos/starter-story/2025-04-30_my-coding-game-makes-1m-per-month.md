@@ -5,7 +5,7 @@ channel: starter-story
 title: "My Coding Game Makes $1M Per Month"
 date: 2025-04-30
 url: https://www.youtube.com/watch?v=tMkpiFIW8Xg
-transcript: starter-story-kb/videos/2025-04-30_my-coding-game-makes-1m-per-month/transcript.md
+transcript: youtube/starter-story/2025-04-30_my-coding-game-makes-1m-per-month/transcript.md
 kind: founder_case
 speakers:
 - name: Lane Wagner

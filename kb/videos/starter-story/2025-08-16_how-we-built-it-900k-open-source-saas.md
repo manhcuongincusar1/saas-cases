@@ -5,7 +5,7 @@ channel: starter-story
 title: "How We Built It: $900K Open Source SaaS"
 date: 2025-08-16
 url: https://www.youtube.com/watch?v=F8i0kkrQ8_o
-transcript: starter-story-kb/videos/2025-08-16_how-we-built-it-900k-open-source-saas/transcript.md
+transcript: youtube/starter-story/2025-08-16_how-we-built-it-900k-open-source-saas/transcript.md
 kind: founder_case
 speakers:
   - {name: Iuliia, role: founder}

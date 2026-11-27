@@ -14,381 +14,381 @@ Thư mục này chỉ giữ dữ liệu gốc từ YouTube. Knowledge base `app-
 
 **Paywall & Monetization** (60)
 
-- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
-- [Meet the ex-wrestler making $41k/mo with AI apps](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
-- [What 500M App Downloads Taught Me About Human Psychology](./superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
-- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
-- [How To Grow Your App 23x Faster Than The Competition](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
-- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
-- [The NEW App Content Strategy Dominating in 2026](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [Meet The Marketing Genius Behind Cal AI](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
-- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching](./superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · 1:02:33
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [The 14-Year-Old Who Built a $14k/Month AI App](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
-- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
-- [The EXACT System to Go From 0-$10M+ With Your App](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
-- [The NEW Short Form Strategy Dominating For App Growth](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
-- [she makes $400k/mo from ai apps (while in college)](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [How I built a $500k/mo ai app (so you can just copy me)](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [0 to $300k/mo in 45 days with my ai app (just copy me)](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
-- [I speedran an ai app from 0 to $1m/yr in 10 months](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
-- [Copy This UGC Strategy, It'll Make Your App Go Viral](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
-- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
-- [I made 4,000 app paywalls and learned this](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Who Solved App Growth on TikTok](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [The App Marketing Strategy No One Talks About](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
-- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
-- [How I Built the #1 App on The App Store (Twice)](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
-- [How I make $42k/mo passively with simple no-code apps (copy me)](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [He went from 0 to $150k by building an ai fashion app (no-code)](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
-- [Our No-Code Apps Made $50M Using THIS Paywall](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
-- [this ai study app makes $100k/mo. here's how (no-code)](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
-- [He made $2.2M from building simple apps. Here's how (no-code)](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
-- [Copy This Growth Strategy, It'll Blow Up Your App](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
-- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
-- [How to Make Viral Content 100% Using AI in 2025](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
-- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
-- [This 20yr old girl is a marketing genius…](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
-- [I Built a $30k/mo App That Helps You Quit Smoking](./superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
-- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
-- [This app makes $2m/year using this ridiculously easy strategy](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
-- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
-- [The Secret Behind Weirdly Viral Apps](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
-- [This App Makes $2M/Year With This Viral TikTok Strategy](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
-- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
-- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
+- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
+- [Meet the ex-wrestler making $41k/mo with AI apps](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
+- [What 500M App Downloads Taught Me About Human Psychology](./what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
+- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
+- [How To Grow Your App 23x Faster Than The Competition](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
+- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
+- [The NEW App Content Strategy Dominating in 2026](./the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [Meet The Marketing Genius Behind Cal AI](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
+- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching](./growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · 1:02:33
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [The 14-Year-Old Who Built a $14k/Month AI App](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
+- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
+- [The EXACT System to Go From 0-$10M+ With Your App](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
+- [The NEW Short Form Strategy Dominating For App Growth](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
+- [she makes $400k/mo from ai apps (while in college)](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [How I built a $500k/mo ai app (so you can just copy me)](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [0 to $300k/mo in 45 days with my ai app (just copy me)](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
+- [I speedran an ai app from 0 to $1m/yr in 10 months](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
+- [Copy This UGC Strategy, It'll Make Your App Go Viral](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
+- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
+- [I made 4,000 app paywalls and learned this](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Who Solved App Growth on TikTok](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [The App Marketing Strategy No One Talks About](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
+- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
+- [How I Built the #1 App on The App Store (Twice)](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
+- [How I make $42k/mo passively with simple no-code apps (copy me)](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [He went from 0 to $150k by building an ai fashion app (no-code)](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
+- [Our No-Code Apps Made $50M Using THIS Paywall](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
+- [this ai study app makes $100k/mo. here's how (no-code)](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
+- [He made $2.2M from building simple apps. Here's how (no-code)](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
+- [Copy This Growth Strategy, It'll Blow Up Your App](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
+- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
+- [How to Make Viral Content 100% Using AI in 2025](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
+- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
+- [This 20yr old girl is a marketing genius…](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
+- [I Built a $30k/mo App That Helps You Quit Smoking](./i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
+- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
+- [This app makes $2m/year using this ridiculously easy strategy](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
+- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
+- [The Secret Behind Weirdly Viral Apps](./the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
+- [This App Makes $2M/Year With This Viral TikTok Strategy](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
+- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
+- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
 
 **UGC & Content** (60)
 
-- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
-- [Meet the ex-wrestler making $41k/mo with AI apps](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
-- [If I Had to Start a $1M App From Scratch, I'd Do This](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
-- [What 500M App Downloads Taught Me About Human Psychology](./superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
-- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
-- [How To Grow Your App 23x Faster Than The Competition](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
-- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
-- [The NEW App Content Strategy Dominating in 2026](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [Meet The Marketing Genius Behind Cal AI](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
-- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching](./superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · 1:02:33
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [The 14-Year-Old Who Built a $14k/Month AI App](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
-- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
-- [The EXACT System to Go From 0-$10M+ With Your App](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
-- [The NEW Short Form Strategy Dominating For App Growth](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
-- [she makes $400k/mo from ai apps (while in college)](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [How I built a $500k/mo ai app (so you can just copy me)](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [0 to $300k/mo in 45 days with my ai app (just copy me)](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
-- [I speedran an ai app from 0 to $1m/yr in 10 months](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
-- [Copy This UGC Strategy, It'll Make Your App Go Viral](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
-- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
-- [I made 4,000 app paywalls and learned this](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Who Solved App Growth on TikTok](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [The App Marketing Strategy No One Talks About](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
-- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
-- [How I Built the #1 App on The App Store (Twice)](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
-- [How I make $42k/mo passively with simple no-code apps (copy me)](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [He went from 0 to $150k by building an ai fashion app (no-code)](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
-- [Our No-Code Apps Made $50M Using THIS Paywall](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
-- [this ai study app makes $100k/mo. here's how (no-code)](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
-- [He made $2.2M from building simple apps. Here's how (no-code)](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
-- [Copy This Growth Strategy, It'll Blow Up Your App](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
-- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
-- [How to Make Viral Content 100% Using AI in 2025](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
-- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
-- [This 20yr old girl is a marketing genius…](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
-- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
-- [This app makes $2m/year using this ridiculously easy strategy](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
-- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
-- [The Secret Behind Weirdly Viral Apps](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
-- [This App Makes $2M/Year With This Viral TikTok Strategy](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
-- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
-- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
+- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
+- [Meet the ex-wrestler making $41k/mo with AI apps](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
+- [If I Had to Start a $1M App From Scratch, I'd Do This](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
+- [What 500M App Downloads Taught Me About Human Psychology](./what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
+- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
+- [How To Grow Your App 23x Faster Than The Competition](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
+- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
+- [The NEW App Content Strategy Dominating in 2026](./the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [Meet The Marketing Genius Behind Cal AI](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
+- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching](./growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · 1:02:33
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [The 14-Year-Old Who Built a $14k/Month AI App](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
+- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
+- [The EXACT System to Go From 0-$10M+ With Your App](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
+- [The NEW Short Form Strategy Dominating For App Growth](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
+- [she makes $400k/mo from ai apps (while in college)](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [How I built a $500k/mo ai app (so you can just copy me)](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [0 to $300k/mo in 45 days with my ai app (just copy me)](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
+- [I speedran an ai app from 0 to $1m/yr in 10 months](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
+- [Copy This UGC Strategy, It'll Make Your App Go Viral](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
+- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
+- [I made 4,000 app paywalls and learned this](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Who Solved App Growth on TikTok](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [The App Marketing Strategy No One Talks About](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
+- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
+- [How I Built the #1 App on The App Store (Twice)](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
+- [How I make $42k/mo passively with simple no-code apps (copy me)](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [He went from 0 to $150k by building an ai fashion app (no-code)](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
+- [Our No-Code Apps Made $50M Using THIS Paywall](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
+- [this ai study app makes $100k/mo. here's how (no-code)](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
+- [He made $2.2M from building simple apps. Here's how (no-code)](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
+- [Copy This Growth Strategy, It'll Blow Up Your App](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
+- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
+- [How to Make Viral Content 100% Using AI in 2025](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
+- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
+- [This 20yr old girl is a marketing genius…](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
+- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
+- [This app makes $2m/year using this ridiculously easy strategy](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
+- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
+- [The Secret Behind Weirdly Viral Apps](./the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
+- [This App Makes $2M/Year With This Viral TikTok Strategy](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
+- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
+- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
 
 **Paid Ads** (37)
 
-- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
-- [Meet the ex-wrestler making $41k/mo with AI apps](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
-- [If I Had to Start a $1M App From Scratch, I'd Do This](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
-- [How To Grow Your App 23x Faster Than The Competition](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
-- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [Meet The Marketing Genius Behind Cal AI](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
-- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [The 14-Year-Old Who Built a $14k/Month AI App](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
-- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
-- [The EXACT System to Go From 0-$10M+ With Your App](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
-- [The NEW Short Form Strategy Dominating For App Growth](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [How I built a $500k/mo ai app (so you can just copy me)](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
-- [Copy This UGC Strategy, It'll Make Your App Go Viral](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Who Solved App Growth on TikTok](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [The App Marketing Strategy No One Talks About](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
-- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [How I Built the #1 App on The App Store (Twice)](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [Our No-Code Apps Made $50M Using THIS Paywall](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
-- [This 20yr old girl is a marketing genius…](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
-- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
-- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
+- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
+- [Meet the ex-wrestler making $41k/mo with AI apps](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
+- [If I Had to Start a $1M App From Scratch, I'd Do This](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
+- [How To Grow Your App 23x Faster Than The Competition](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
+- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [Meet The Marketing Genius Behind Cal AI](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
+- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [The 14-Year-Old Who Built a $14k/Month AI App](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
+- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
+- [The EXACT System to Go From 0-$10M+ With Your App](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
+- [The NEW Short Form Strategy Dominating For App Growth](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [How I built a $500k/mo ai app (so you can just copy me)](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
+- [Copy This UGC Strategy, It'll Make Your App Go Viral](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Who Solved App Growth on TikTok](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [The App Marketing Strategy No One Talks About](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
+- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [How I Built the #1 App on The App Store (Twice)](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [Our No-Code Apps Made $50M Using THIS Paywall](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
+- [This 20yr old girl is a marketing genius…](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
+- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
+- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
 
 **Growth & ASO** (60)
 
-- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
-- [Meet the ex-wrestler making $41k/mo with AI apps](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
-- [If I Had to Start a $1M App From Scratch, I'd Do This](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
-- [What 500M App Downloads Taught Me About Human Psychology](./superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
-- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
-- [How To Grow Your App 23x Faster Than The Competition](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
-- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
-- [The NEW App Content Strategy Dominating in 2026](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [Meet The Marketing Genius Behind Cal AI](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
-- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [The 14-Year-Old Who Built a $14k/Month AI App](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
-- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
-- [The EXACT System to Go From 0-$10M+ With Your App](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
-- [The NEW Short Form Strategy Dominating For App Growth](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
-- [she makes $400k/mo from ai apps (while in college)](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [How I built a $500k/mo ai app (so you can just copy me)](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [0 to $300k/mo in 45 days with my ai app (just copy me)](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
-- [I speedran an ai app from 0 to $1m/yr in 10 months](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
-- [Copy This UGC Strategy, It'll Make Your App Go Viral](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
-- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
-- [I made 4,000 app paywalls and learned this](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Who Solved App Growth on TikTok](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [The App Marketing Strategy No One Talks About](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
-- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
-- [How I Built the #1 App on The App Store (Twice)](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
-- [How I make $42k/mo passively with simple no-code apps (copy me)](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [He went from 0 to $150k by building an ai fashion app (no-code)](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
-- [Our No-Code Apps Made $50M Using THIS Paywall](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
-- [this ai study app makes $100k/mo. here's how (no-code)](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
-- [He made $2.2M from building simple apps. Here's how (no-code)](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
-- [Copy This Growth Strategy, It'll Blow Up Your App](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
-- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
-- [How to Make Viral Content 100% Using AI in 2025](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
-- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
-- [This 20yr old girl is a marketing genius…](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
-- [I Built a $30k/mo App That Helps You Quit Smoking](./superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
-- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
-- [This app makes $2m/year using this ridiculously easy strategy](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
-- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
-- [The Secret Behind Weirdly Viral Apps](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
-- [This App Makes $2M/Year With This Viral TikTok Strategy](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
-- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
-- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
+- [I Studied 100+ Profitable Apps, Here’s What Actually Works](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · 13:33
+- [Meet the ex-wrestler making $41k/mo with AI apps](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
+- [If I Had to Start a $1M App From Scratch, I'd Do This](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
+- [What 500M App Downloads Taught Me About Human Psychology](./what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · 10:35
+- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
+- [How To Grow Your App 23x Faster Than The Competition](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
+- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
+- [The NEW App Content Strategy Dominating in 2026](./the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [Meet The Marketing Genius Behind Cal AI](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
+- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [The 14-Year-Old Who Built a $14k/Month AI App](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
+- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
+- [The EXACT System to Go From 0-$10M+ With Your App](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
+- [The NEW Short Form Strategy Dominating For App Growth](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
+- [she makes $400k/mo from ai apps (while in college)](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [How I built a $500k/mo ai app (so you can just copy me)](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [0 to $300k/mo in 45 days with my ai app (just copy me)](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
+- [I speedran an ai app from 0 to $1m/yr in 10 months](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
+- [Copy This UGC Strategy, It'll Make Your App Go Viral](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
+- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
+- [I made 4,000 app paywalls and learned this](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Who Solved App Growth on TikTok](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [The App Marketing Strategy No One Talks About](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
+- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
+- [How I Built the #1 App on The App Store (Twice)](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
+- [How I make $42k/mo passively with simple no-code apps (copy me)](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [He went from 0 to $150k by building an ai fashion app (no-code)](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
+- [Our No-Code Apps Made $50M Using THIS Paywall](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
+- [this ai study app makes $100k/mo. here's how (no-code)](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
+- [He made $2.2M from building simple apps. Here's how (no-code)](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
+- [Copy This Growth Strategy, It'll Blow Up Your App](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
+- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
+- [How to Make Viral Content 100% Using AI in 2025](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
+- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
+- [This 20yr old girl is a marketing genius…](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
+- [I Built a $30k/mo App That Helps You Quit Smoking](./i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
+- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
+- [This app makes $2m/year using this ridiculously easy strategy](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
+- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
+- [The Secret Behind Weirdly Viral Apps](./the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
+- [This App Makes $2M/Year With This Viral TikTok Strategy](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
+- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
+- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
 
 **Build & No-Code** (58)
 
-- [Meet the ex-wrestler making $41k/mo with AI apps](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
-- [If I Had to Start a $1M App From Scratch, I'd Do This](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
-- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
-- [How To Grow Your App 23x Faster Than The Competition](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
-- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
-- [The NEW App Content Strategy Dominating in 2026](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [Meet The Marketing Genius Behind Cal AI](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
-- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [The 14-Year-Old Who Built a $14k/Month AI App](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
-- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
-- [The EXACT System to Go From 0-$10M+ With Your App](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
-- [The NEW Short Form Strategy Dominating For App Growth](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
-- [she makes $400k/mo from ai apps (while in college)](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [How I built a $500k/mo ai app (so you can just copy me)](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [0 to $300k/mo in 45 days with my ai app (just copy me)](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
-- [I speedran an ai app from 0 to $1m/yr in 10 months](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
-- [Copy This UGC Strategy, It'll Make Your App Go Viral](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
-- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
-- [I made 4,000 app paywalls and learned this](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Who Solved App Growth on TikTok](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [The App Marketing Strategy No One Talks About](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
-- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
-- [How I Built the #1 App on The App Store (Twice)](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
-- [How I make $42k/mo passively with simple no-code apps (copy me)](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [He went from 0 to $150k by building an ai fashion app (no-code)](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
-- [Our No-Code Apps Made $50M Using THIS Paywall](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
-- [this ai study app makes $100k/mo. here's how (no-code)](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
-- [He made $2.2M from building simple apps. Here's how (no-code)](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
-- [Copy This Growth Strategy, It'll Blow Up Your App](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
-- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
-- [How to Make Viral Content 100% Using AI in 2025](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
-- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
-- [This 20yr old girl is a marketing genius…](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
-- [I Built a $30k/mo App That Helps You Quit Smoking](./superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
-- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
-- [This app makes $2m/year using this ridiculously easy strategy](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
-- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
-- [The Secret Behind Weirdly Viral Apps](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
-- [This App Makes $2M/Year With This Viral TikTok Strategy](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
-- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
-- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
+- [Meet the ex-wrestler making $41k/mo with AI apps](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · 46:58
+- [If I Had to Start a $1M App From Scratch, I'd Do This](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · 9:49
+- [The 1 Billion Views Content Strategy Every App Should Steal in 2026](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · 53:24
+- [How To Grow Your App 23x Faster Than The Competition](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · 53:54
+- [1,000 Hours of Studying The Most Profitable Apps in 17 Minutes](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · 17:00
+- [The NEW App Content Strategy Dominating in 2026](./the-new-app-content-strategy-dominating-in-2026/transcript.md) · 42:14
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [Meet The Marketing Genius Behind Cal AI](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · 51:43
+- [#1 UGC EXPERT Reveals How To Market Consumer Apps](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · 44:02
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [The 14-Year-Old Who Built a $14k/Month AI App](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · 28:07
+- [I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · 50:46
+- [The EXACT System to Go From 0-$10M+ With Your App](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · 51:17
+- [The NEW Short Form Strategy Dominating For App Growth](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · 58:21
+- [she makes $400k/mo from ai apps (while in college)](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · 56:25
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [How I built a $500k/mo ai app (so you can just copy me)](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · 58:20
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [0 to $300k/mo in 45 days with my ai app (just copy me)](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · 57:23
+- [I speedran an ai app from 0 to $1m/yr in 10 months](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · 56:51
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · 54:02
+- [Copy This UGC Strategy, It'll Make Your App Go Viral](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · 55:08
+- [Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · 1:00:10
+- [I made 4,000 app paywalls and learned this](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Who Solved App Growth on TikTok](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · 39:09
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [The App Marketing Strategy No One Talks About](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · 57:26
+- [he had nothing.. until he built a stupid simple $30k/mo app with AI](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · 55:41
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
+- [How I Built the #1 App on The App Store (Twice)](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · 42:12
+- [How I make $42k/mo passively with simple no-code apps (copy me)](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · 1:02:39
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [He went from 0 to $150k by building an ai fashion app (no-code)](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · 32:12
+- [Our No-Code Apps Made $50M Using THIS Paywall](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · 43:03
+- [this ai study app makes $100k/mo. here's how (no-code)](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · 25:44
+- [He made $2.2M from building simple apps. Here's how (no-code)](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · 33:02
+- [Copy This Growth Strategy, It'll Blow Up Your App](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · 26:26
+- [Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · 1:05:52
+- [How to Make Viral Content 100% Using AI in 2025](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · 27:59
+- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
+- [This 20yr old girl is a marketing genius…](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · 23:27
+- [I Built a $30k/mo App That Helps You Quit Smoking](./i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · 32:14
+- [My App Makes $600k/Year Using This Easy Growth Strategy (copy me)](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · 55:05
+- [This app makes $2m/year using this ridiculously easy strategy](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · 32:31
+- [Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · 29:49
+- [The Secret Behind Weirdly Viral Apps](./the-secret-behind-weirdly-viral-apps/transcript.md) · 44:30
+- [This App Makes $2M/Year With This Viral TikTok Strategy](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · 45:03
+- [How I Grow Viral Apps to 1M+ Downloads (just copy me)](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · 38:33
+- [The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · 1:31:54
 
 **Buy / Sell / Exit** (18)
 
-- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
-- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
-- [Beginners Guide to Buying & Selling Apps 2026](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
-- [$172M of App Building Advice in 50 Minutes](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
-- [I speedran an ai app to $100k in 70 days.](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
-- [How to Build a $2M/Month App (Copy Me)](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
-- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
-- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
-- [COPY this ai app's $6.7m/yr marketing strategy](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
-- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
-- [I speedran an ai app from 0 to $100k exit in 26 days](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
-- [I made 4,000 app paywalls and learned this](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
-- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
-- [Meet The Guy Dominating The App Store](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
-- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
-- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
-- [Our app makes $750k/mo thanks to this UGC strategy](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
-- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
+- [How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · 51:42
+- [$16M AI CEOs: How to Make $1.3M/Month With AI Apps](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · 54:57
+- [Beginners Guide to Buying & Selling Apps 2026](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · 49:22
+- [$172M of App Building Advice in 50 Minutes](./172m-of-app-building-advice-in-50-minutes/transcript.md) · 50:48
+- [I speedran an ai app to $100k in 70 days.](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · 52:32
+- [How to Build a $2M/Month App (Copy Me)](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · 1:01:12
+- [I speedran a new app from 0 to $2m/year in 6 months (here's how)](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · 51:48
+- [Copy This Facebook Ads Strategy, It'll Blow Up Your App](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · 46:03
+- [COPY this ai app's $6.7m/yr marketing strategy](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · 52:20
+- [The Stupid Simple Content Strategy That's Making Apps Go Viral](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · 52:48
+- [I speedran an ai app from 0 to $100k exit in 26 days](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · 57:42
+- [I made 4,000 app paywalls and learned this](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · 56:50
+- [this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · 44:20
+- [Meet The Guy Dominating The App Store](./meet-the-guy-dominating-the-app-store/transcript.md) · 54:09
+- [He Went From Struggling to Make $1 From His App to Turning Down $1M](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · 48:25
+- [This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · 48:06
+- [Our app makes $750k/mo thanks to this UGC strategy](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · 57:05
+- [He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · 23:45
 
 
 ## Toàn bộ video (mới nhất trước)
 
 | # | Video | Dài | Ngày | Transcript | YouTube |
 |---|---|---|---|---|---|
-| 1 | I Studied 100+ Profitable Apps, Here’s What Actually Works | 13:33 | 2026-11-14 | [md](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) | [▶](https://www.youtube.com/watch?v=2sLUhYP6a6k) |
-| 2 | Meet the ex-wrestler making $41k/mo with AI apps | 46:58 | 2026-10-12 | [md](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=7yLgHeYeQAE) |
-| 3 | If I Had to Start a $1M App From Scratch, I'd Do This | 9:49 | 2026-10-11 | [md](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) | [▶](https://www.youtube.com/watch?v=TCRUvJ-Fq9U) |
-| 4 | What 500M App Downloads Taught Me About Human Psychology | 10:35 | 2026-10-08 | [md](./superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) | [▶](https://www.youtube.com/watch?v=Qh314MypshM) |
-| 5 | The 1 Billion Views Content Strategy Every App Should Steal in 2026 | 53:24 | 2026-10-05 | [md](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=VGJWRjz6nq8) |
-| 6 | How To Grow Your App 23x Faster Than The Competition | 53:54 | 2026-09-27 | [md](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) | [▶](https://www.youtube.com/watch?v=SuUJgmbQrVc) |
-| 7 | 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes | 17:00 | 2026-09-23 | [md](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) | [▶](https://www.youtube.com/watch?v=0mOLs315i04) |
-| 8 | The NEW App Content Strategy Dominating in 2026 | 42:14 | 2026-09-13 | [md](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=ka3gqzmUuvc) |
-| 9 | How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS) | 51:42 | 2026-08-30 | [md](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) | [▶](https://www.youtube.com/watch?v=tv5hEdmbUTM) |
-| 10 | Meet The Marketing Genius Behind Cal AI | 51:43 | 2026-08-25 | [md](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) | [▶](https://www.youtube.com/watch?v=l0vswWcGmMs) |
-| 11 | #1 UGC EXPERT Reveals How To Market Consumer Apps | 44:02 | 2026-08-03 | [md](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=F2dVvzvwtBY) |
-| 12 | $16M AI CEOs: How to Make $1.3M/Month With AI Apps | 54:57 | 2026-07-28 | [md](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=oxr_Dz1vhdU) |
-| 13 | Beginners Guide to Buying & Selling Apps 2026 | 49:22 | 2026-07-19 | [md](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=Y6RstwPUWdU) |
-| 14 | Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching | 1:02:33 | 2026-07-16 | [md](./superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) | [▶](https://www.youtube.com/watch?v=sYosUxgngEE) |
-| 15 | $172M of App Building Advice in 50 Minutes | 50:48 | 2026-07-08 | [md](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) | [▶](https://www.youtube.com/watch?v=u4tpE9AvBpc) |
-| 16 | I speedran an ai app to $100k in 70 days. | 52:32 | 2026-06-28 | [md](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) | [▶](https://www.youtube.com/watch?v=mOpYezjqU9c) |
-| 17 | How to Build a $2M/Month App (Copy Me) | 1:01:12 | 2026-06-21 | [md](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=GUkXzJ2S6Z8) |
-| 18 | The 14-Year-Old Who Built a $14k/Month AI App | 28:07 | 2026-06-07 | [md](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) | [▶](https://www.youtube.com/watch?v=qYYeu0E-1SI) |
-| 19 | I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App | 50:46 | 2026-06-01 | [md](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=qnDdabj8Fok) |
-| 20 | The EXACT System to Go From 0-$10M+ With Your App | 51:17 | 2026-05-24 | [md](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=CdBuMyrqWCs) |
-| 21 | The NEW Short Form Strategy Dominating For App Growth | 58:21 | 2026-05-21 | [md](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) | [▶](https://www.youtube.com/watch?v=eh1SDHX84vQ) |
-| 22 | she makes $400k/mo from ai apps (while in college) | 56:25 | 2026-05-11 | [md](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) | [▶](https://www.youtube.com/watch?v=Bf12MNPO-Js) |
-| 23 | I speedran a new app from 0 to $2m/year in 6 months (here's how) | 51:48 | 2026-05-05 | [md](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=ukGtpnfBpvU) |
-| 24 | Copy This Facebook Ads Strategy, It'll Blow Up Your App | 46:03 | 2026-04-26 | [md](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=7JtttjbTRAQ) |
-| 25 | How I built a $500k/mo ai app (so you can just copy me) | 58:20 | 2026-04-19 | [md](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=s9qQPM92JNs) |
-| 26 | COPY this ai app's $6.7m/yr marketing strategy | 52:20 | 2026-04-12 | [md](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=E_4gRy4O03w) |
-| 27 | 0 to $300k/mo in 45 days with my ai app (just copy me) | 57:23 | 2026-03-29 | [md](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=PFfo4JySptw) |
-| 28 | I speedran an ai app from 0 to $1m/yr in 10 months | 56:51 | 2026-03-23 | [md](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) | [▶](https://www.youtube.com/watch?v=zFfBuyKoaDM) |
-| 29 | The Stupid Simple Content Strategy That's Making Apps Go Viral | 52:48 | 2026-03-15 | [md](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) | [▶](https://www.youtube.com/watch?v=I10xtUiXfeY) |
-| 30 | I speedran an ai app from 0 to $100k exit in 26 days | 57:42 | 2026-03-09 | [md](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) | [▶](https://www.youtube.com/watch?v=yw5iIgO4PbY) |
-| 31 | Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks) | 54:02 | 2026-03-01 | [md](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) | [▶](https://www.youtube.com/watch?v=szgT-8gXd3s) |
-| 32 | Copy This UGC Strategy, It'll Make Your App Go Viral | 55:08 | 2026-02-23 | [md](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) | [▶](https://www.youtube.com/watch?v=RVnnqTrSKZY) |
-| 33 | Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive | 1:00:10 | 2026-02-16 | [md](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) | [▶](https://www.youtube.com/watch?v=pb4JIH8FubE) |
-| 34 | I made 4,000 app paywalls and learned this | 56:50 | 2026-02-08 | [md](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) | [▶](https://www.youtube.com/watch?v=lkwX_kc0NS8) |
-| 35 | this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how) | 44:20 | 2026-02-01 | [md](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=FIgn-1kbzZw) |
-| 36 | Meet The Guy Who Solved App Growth on TikTok | 39:09 | 2026-01-25 | [md](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) | [▶](https://www.youtube.com/watch?v=_aNVPMvd8WU) |
-| 37 | Meet The Guy Dominating The App Store | 54:09 | 2026-01-17 | [md](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) | [▶](https://www.youtube.com/watch?v=DcDOgWGh4bc) |
-| 38 | The App Marketing Strategy No One Talks About | 57:26 | 2026-01-11 | [md](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) | [▶](https://www.youtube.com/watch?v=SyVVLbMgAXc) |
-| 39 | he had nothing.. until he built a stupid simple $30k/mo app with AI | 55:41 | 2026-01-04 | [md](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) | [▶](https://www.youtube.com/watch?v=CyaWU1qxQg4) |
-| 40 | He Went From Struggling to Make $1 From His App to Turning Down $1M | 48:25 | 2025-12-21 | [md](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) | [▶](https://www.youtube.com/watch?v=CtqEbgutSb4) |
-| 41 | This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How | 48:06 | 2025-12-17 | [md](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=zpTXi8WxeM0) |
-| 42 | How I Built the #1 App on The App Store (Twice) | 42:12 | 2025-12-06 | [md](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) | [▶](https://www.youtube.com/watch?v=jZ1W85VdIBk) |
-| 43 | How I make $42k/mo passively with simple no-code apps (copy me) | 1:02:39 | 2025-11-28 | [md](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=CAi50V_eIRA) |
-| 44 | Our app makes $750k/mo thanks to this UGC strategy | 57:05 | 2025-11-23 | [md](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=Ca_VnMTosRo) |
-| 45 | He went from 0 to $150k by building an ai fashion app (no-code) | 32:12 | 2025-11-21 | [md](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=9655E10fxsk) |
-| 46 | Our No-Code Apps Made $50M Using THIS Paywall | 43:03 | 2025-11-16 | [md](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) | [▶](https://www.youtube.com/watch?v=24QMRDXck70) |
-| 47 | this ai study app makes $100k/mo. here's how (no-code) | 25:44 | 2025-11-02 | [md](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=zdbimhZjm7k) |
-| 48 | He made $2.2M from building simple apps. Here's how (no-code) | 33:02 | 2025-10-26 | [md](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=2cDIFx4WWD0) |
-| 49 | Copy This Growth Strategy, It'll Blow Up Your App | 26:26 | 2025-10-22 | [md](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=D7eaHcznLZU) |
-| 50 | Our App Makes $30K/Month Profit Using This Simple Strategy (copy us) | 1:05:52 | 2025-10-18 | [md](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) | [▶](https://www.youtube.com/watch?v=PdudtXwEsOQ) |
-| 51 | How to Make Viral Content 100% Using AI in 2025 | 27:59 | 2025-10-09 | [md](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) | [▶](https://www.youtube.com/watch?v=kMO0VYTBC7U) |
-| 52 | He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures! | 23:45 | 2025-09-28 | [md](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) | [▶](https://www.youtube.com/watch?v=NmIHgCRd04E) |
-| 53 | This 20yr old girl is a marketing genius… | 23:27 | 2025-09-14 | [md](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) | [▶](https://www.youtube.com/watch?v=MsJNJfFeOCg) |
-| 54 | I Built a $30k/mo App That Helps You Quit Smoking | 32:14 | 2025-08-28 | [md](./superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) | [▶](https://www.youtube.com/watch?v=cYcU4_HQdIk) |
-| 55 | My App Makes $600k/Year Using This Easy Growth Strategy (copy me) | 55:05 | 2025-08-15 | [md](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=si3HzkBTPl4) |
-| 56 | This app makes $2m/year using this ridiculously easy strategy | 32:31 | 2025-08-03 | [md](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=r_JUxa3RZgM) |
-| 57 | Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview) | 29:49 | 2025-07-25 | [md](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) | [▶](https://www.youtube.com/watch?v=DTree0unT_0) |
-| 58 | The Secret Behind Weirdly Viral Apps | 44:30 | 2025-07-17 | [md](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=_a4ch3pk_U0) |
-| 59 | This App Makes $2M/Year With This Viral TikTok Strategy | 45:03 | 2025-07-07 | [md](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=AtYlYzw40vo) |
-| 60 | How I Grow Viral Apps to 1M+ Downloads (just copy me) | 38:33 | 2025-06-23 | [md](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=lXGmWdFLsuM) |
-| 61 | The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast | 1:31:54 | 2025-04-04 | [md](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) | [▶](https://www.youtube.com/watch?v=_9agAuKOOPg) |
+| 1 | I Studied 100+ Profitable Apps, Here’s What Actually Works | 13:33 | 2026-11-14 | [md](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) | [▶](https://www.youtube.com/watch?v=2sLUhYP6a6k) |
+| 2 | Meet the ex-wrestler making $41k/mo with AI apps | 46:58 | 2026-10-12 | [md](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=7yLgHeYeQAE) |
+| 3 | If I Had to Start a $1M App From Scratch, I'd Do This | 9:49 | 2026-10-11 | [md](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) | [▶](https://www.youtube.com/watch?v=TCRUvJ-Fq9U) |
+| 4 | What 500M App Downloads Taught Me About Human Psychology | 10:35 | 2026-10-08 | [md](./what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) | [▶](https://www.youtube.com/watch?v=Qh314MypshM) |
+| 5 | The 1 Billion Views Content Strategy Every App Should Steal in 2026 | 53:24 | 2026-10-05 | [md](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=VGJWRjz6nq8) |
+| 6 | How To Grow Your App 23x Faster Than The Competition | 53:54 | 2026-09-27 | [md](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) | [▶](https://www.youtube.com/watch?v=SuUJgmbQrVc) |
+| 7 | 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes | 17:00 | 2026-09-23 | [md](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) | [▶](https://www.youtube.com/watch?v=0mOLs315i04) |
+| 8 | The NEW App Content Strategy Dominating in 2026 | 42:14 | 2026-09-13 | [md](./the-new-app-content-strategy-dominating-in-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=ka3gqzmUuvc) |
+| 9 | How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS) | 51:42 | 2026-08-30 | [md](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) | [▶](https://www.youtube.com/watch?v=tv5hEdmbUTM) |
+| 10 | Meet The Marketing Genius Behind Cal AI | 51:43 | 2026-08-25 | [md](./meet-the-marketing-genius-behind-cal-ai/transcript.md) | [▶](https://www.youtube.com/watch?v=l0vswWcGmMs) |
+| 11 | #1 UGC EXPERT Reveals How To Market Consumer Apps | 44:02 | 2026-08-03 | [md](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=F2dVvzvwtBY) |
+| 12 | $16M AI CEOs: How to Make $1.3M/Month With AI Apps | 54:57 | 2026-07-28 | [md](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=oxr_Dz1vhdU) |
+| 13 | Beginners Guide to Buying & Selling Apps 2026 | 49:22 | 2026-07-19 | [md](./beginners-guide-to-buying-selling-apps-2026/transcript.md) | [▶](https://www.youtube.com/watch?v=Y6RstwPUWdU) |
+| 14 | Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching | 1:02:33 | 2026-07-16 | [md](./growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) | [▶](https://www.youtube.com/watch?v=sYosUxgngEE) |
+| 15 | $172M of App Building Advice in 50 Minutes | 50:48 | 2026-07-08 | [md](./172m-of-app-building-advice-in-50-minutes/transcript.md) | [▶](https://www.youtube.com/watch?v=u4tpE9AvBpc) |
+| 16 | I speedran an ai app to $100k in 70 days. | 52:32 | 2026-06-28 | [md](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) | [▶](https://www.youtube.com/watch?v=mOpYezjqU9c) |
+| 17 | How to Build a $2M/Month App (Copy Me) | 1:01:12 | 2026-06-21 | [md](./how-to-build-a-2mmonth-app-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=GUkXzJ2S6Z8) |
+| 18 | The 14-Year-Old Who Built a $14k/Month AI App | 28:07 | 2026-06-07 | [md](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) | [▶](https://www.youtube.com/watch?v=qYYeu0E-1SI) |
+| 19 | I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App | 50:46 | 2026-06-01 | [md](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=qnDdabj8Fok) |
+| 20 | The EXACT System to Go From 0-$10M+ With Your App | 51:17 | 2026-05-24 | [md](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=CdBuMyrqWCs) |
+| 21 | The NEW Short Form Strategy Dominating For App Growth | 58:21 | 2026-05-21 | [md](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) | [▶](https://www.youtube.com/watch?v=eh1SDHX84vQ) |
+| 22 | she makes $400k/mo from ai apps (while in college) | 56:25 | 2026-05-11 | [md](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) | [▶](https://www.youtube.com/watch?v=Bf12MNPO-Js) |
+| 23 | I speedran a new app from 0 to $2m/year in 6 months (here's how) | 51:48 | 2026-05-05 | [md](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=ukGtpnfBpvU) |
+| 24 | Copy This Facebook Ads Strategy, It'll Blow Up Your App | 46:03 | 2026-04-26 | [md](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=7JtttjbTRAQ) |
+| 25 | How I built a $500k/mo ai app (so you can just copy me) | 58:20 | 2026-04-19 | [md](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=s9qQPM92JNs) |
+| 26 | COPY this ai app's $6.7m/yr marketing strategy | 52:20 | 2026-04-12 | [md](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=E_4gRy4O03w) |
+| 27 | 0 to $300k/mo in 45 days with my ai app (just copy me) | 57:23 | 2026-03-29 | [md](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=PFfo4JySptw) |
+| 28 | I speedran an ai app from 0 to $1m/yr in 10 months | 56:51 | 2026-03-23 | [md](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) | [▶](https://www.youtube.com/watch?v=zFfBuyKoaDM) |
+| 29 | The Stupid Simple Content Strategy That's Making Apps Go Viral | 52:48 | 2026-03-15 | [md](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) | [▶](https://www.youtube.com/watch?v=I10xtUiXfeY) |
+| 30 | I speedran an ai app from 0 to $100k exit in 26 days | 57:42 | 2026-03-09 | [md](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) | [▶](https://www.youtube.com/watch?v=yw5iIgO4PbY) |
+| 31 | Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks) | 54:02 | 2026-03-01 | [md](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) | [▶](https://www.youtube.com/watch?v=szgT-8gXd3s) |
+| 32 | Copy This UGC Strategy, It'll Make Your App Go Viral | 55:08 | 2026-02-23 | [md](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) | [▶](https://www.youtube.com/watch?v=RVnnqTrSKZY) |
+| 33 | Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive | 1:00:10 | 2026-02-16 | [md](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) | [▶](https://www.youtube.com/watch?v=pb4JIH8FubE) |
+| 34 | I made 4,000 app paywalls and learned this | 56:50 | 2026-02-08 | [md](./i-made-4000-app-paywalls-and-learned-this/transcript.md) | [▶](https://www.youtube.com/watch?v=lkwX_kc0NS8) |
+| 35 | this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how) | 44:20 | 2026-02-01 | [md](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=FIgn-1kbzZw) |
+| 36 | Meet The Guy Who Solved App Growth on TikTok | 39:09 | 2026-01-25 | [md](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) | [▶](https://www.youtube.com/watch?v=_aNVPMvd8WU) |
+| 37 | Meet The Guy Dominating The App Store | 54:09 | 2026-01-17 | [md](./meet-the-guy-dominating-the-app-store/transcript.md) | [▶](https://www.youtube.com/watch?v=DcDOgWGh4bc) |
+| 38 | The App Marketing Strategy No One Talks About | 57:26 | 2026-01-11 | [md](./the-app-marketing-strategy-no-one-talks-about/transcript.md) | [▶](https://www.youtube.com/watch?v=SyVVLbMgAXc) |
+| 39 | he had nothing.. until he built a stupid simple $30k/mo app with AI | 55:41 | 2026-01-04 | [md](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) | [▶](https://www.youtube.com/watch?v=CyaWU1qxQg4) |
+| 40 | He Went From Struggling to Make $1 From His App to Turning Down $1M | 48:25 | 2025-12-21 | [md](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) | [▶](https://www.youtube.com/watch?v=CtqEbgutSb4) |
+| 41 | This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How | 48:06 | 2025-12-17 | [md](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) | [▶](https://www.youtube.com/watch?v=zpTXi8WxeM0) |
+| 42 | How I Built the #1 App on The App Store (Twice) | 42:12 | 2025-12-06 | [md](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) | [▶](https://www.youtube.com/watch?v=jZ1W85VdIBk) |
+| 43 | How I make $42k/mo passively with simple no-code apps (copy me) | 1:02:39 | 2025-11-28 | [md](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=CAi50V_eIRA) |
+| 44 | Our app makes $750k/mo thanks to this UGC strategy | 57:05 | 2025-11-23 | [md](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=Ca_VnMTosRo) |
+| 45 | He went from 0 to $150k by building an ai fashion app (no-code) | 32:12 | 2025-11-21 | [md](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=9655E10fxsk) |
+| 46 | Our No-Code Apps Made $50M Using THIS Paywall | 43:03 | 2025-11-16 | [md](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) | [▶](https://www.youtube.com/watch?v=24QMRDXck70) |
+| 47 | this ai study app makes $100k/mo. here's how (no-code) | 25:44 | 2025-11-02 | [md](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=zdbimhZjm7k) |
+| 48 | He made $2.2M from building simple apps. Here's how (no-code) | 33:02 | 2025-10-26 | [md](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) | [▶](https://www.youtube.com/watch?v=2cDIFx4WWD0) |
+| 49 | Copy This Growth Strategy, It'll Blow Up Your App | 26:26 | 2025-10-22 | [md](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) | [▶](https://www.youtube.com/watch?v=D7eaHcznLZU) |
+| 50 | Our App Makes $30K/Month Profit Using This Simple Strategy (copy us) | 1:05:52 | 2025-10-18 | [md](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) | [▶](https://www.youtube.com/watch?v=PdudtXwEsOQ) |
+| 51 | How to Make Viral Content 100% Using AI in 2025 | 27:59 | 2025-10-09 | [md](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) | [▶](https://www.youtube.com/watch?v=kMO0VYTBC7U) |
+| 52 | He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures! | 23:45 | 2025-09-28 | [md](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) | [▶](https://www.youtube.com/watch?v=NmIHgCRd04E) |
+| 53 | This 20yr old girl is a marketing genius… | 23:27 | 2025-09-14 | [md](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) | [▶](https://www.youtube.com/watch?v=MsJNJfFeOCg) |
+| 54 | I Built a $30k/mo App That Helps You Quit Smoking | 32:14 | 2025-08-28 | [md](./i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) | [▶](https://www.youtube.com/watch?v=cYcU4_HQdIk) |
+| 55 | My App Makes $600k/Year Using This Easy Growth Strategy (copy me) | 55:05 | 2025-08-15 | [md](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=si3HzkBTPl4) |
+| 56 | This app makes $2m/year using this ridiculously easy strategy | 32:31 | 2025-08-03 | [md](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=r_JUxa3RZgM) |
+| 57 | Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview) | 29:49 | 2025-07-25 | [md](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) | [▶](https://www.youtube.com/watch?v=DTree0unT_0) |
+| 58 | The Secret Behind Weirdly Viral Apps | 44:30 | 2025-07-17 | [md](./the-secret-behind-weirdly-viral-apps/transcript.md) | [▶](https://www.youtube.com/watch?v=_a4ch3pk_U0) |
+| 59 | This App Makes $2M/Year With This Viral TikTok Strategy | 45:03 | 2025-07-07 | [md](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) | [▶](https://www.youtube.com/watch?v=AtYlYzw40vo) |
+| 60 | How I Grow Viral Apps to 1M+ Downloads (just copy me) | 38:33 | 2025-06-23 | [md](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) | [▶](https://www.youtube.com/watch?v=lXGmWdFLsuM) |
+| 61 | The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast | 1:31:54 | 2025-04-04 | [md](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) | [▶](https://www.youtube.com/watch?v=_9agAuKOOPg) |
 
 
 ## Mục lục chi tiết theo chương
@@ -400,14 +400,14 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 1. I Studied 100+ Profitable Apps, Here’s What Actually Works
 
 `13:33 | 2026-11-14 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO`  
-[transcript](./superwall/i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · [YouTube](https://www.youtube.com/watch?v=2sLUhYP6a6k)
+[transcript](./i-studied-100-profitable-apps-heres-what-actually-works/transcript.md) · [YouTube](https://www.youtube.com/watch?v=2sLUhYP6a6k)
 
 - _(video này không có chapters)_
 
 ### 2. Meet the ex-wrestler making $41k/mo with AI apps
 
 `46:58 | 2026-10-12 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=7yLgHeYeQAE)
+[transcript](./meet-the-ex-wrestler-making-41kmo-with-ai-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=7yLgHeYeQAE)
 
 - [`0:00`](https://www.youtube.com/watch?v=7yLgHeYeQAE&t=0s) Growing Three AI-Powered Fitness Apps
 - [`3:33`](https://www.youtube.com/watch?v=7yLgHeYeQAE&t=213s) Building Fight AI and Finding a Wrestling Niche
@@ -428,21 +428,21 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 3. If I Had to Start a $1M App From Scratch, I'd Do This
 
 `9:49 | 2026-10-11 | UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · [YouTube](https://www.youtube.com/watch?v=TCRUvJ-Fq9U)
+[transcript](./if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md) · [YouTube](https://www.youtube.com/watch?v=TCRUvJ-Fq9U)
 
 - _(video này không có chapters)_
 
 ### 4. What 500M App Downloads Taught Me About Human Psychology
 
 `10:35 | 2026-10-08 | Paywall & Monetization · UGC & Content · Growth & ASO`  
-[transcript](./superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Qh314MypshM)
+[transcript](./what-500m-app-downloads-taught-me-about-human-psychology/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Qh314MypshM)
 
 - _(video này không có chapters)_
 
 ### 5. The 1 Billion Views Content Strategy Every App Should Steal in 2026
 
 `53:24 | 2026-10-05 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=VGJWRjz6nq8)
+[transcript](./the-1-billion-views-content-strategy-every-app-should-steal-in-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=VGJWRjz6nq8)
 
 - [`0:00`](https://www.youtube.com/watch?v=VGJWRjz6nq8&t=0s) Dawson's UGC Background and Content Experience
 - [`5:13`](https://www.youtube.com/watch?v=VGJWRjz6nq8&t=313s) Matching Creator ICPs to the Product
@@ -463,7 +463,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 6. How To Grow Your App 23x Faster Than The Competition
 
 `53:54 | 2026-09-27 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · [YouTube](https://www.youtube.com/watch?v=SuUJgmbQrVc)
+[transcript](./how-to-grow-your-app-23x-faster-than-the-competition/transcript.md) · [YouTube](https://www.youtube.com/watch?v=SuUJgmbQrVc)
 
 - [`0:00`](https://www.youtube.com/watch?v=SuUJgmbQrVc&t=0s) Intro and UGC Creator Programs
 - [`2:47`](https://www.youtube.com/watch?v=SuUJgmbQrVc&t=167s) Building a UGC Team
@@ -481,14 +481,14 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 7. 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes
 
 `17:00 | 2026-09-23 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · [YouTube](https://www.youtube.com/watch?v=0mOLs315i04)
+[transcript](./1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md) · [YouTube](https://www.youtube.com/watch?v=0mOLs315i04)
 
 - _(video này không có chapters)_
 
 ### 8. The NEW App Content Strategy Dominating in 2026
 
 `42:14 | 2026-09-13 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-new-app-content-strategy-dominating-in-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=ka3gqzmUuvc)
+[transcript](./the-new-app-content-strategy-dominating-in-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=ka3gqzmUuvc)
 
 - [`0:00`](https://www.youtube.com/watch?v=ka3gqzmUuvc&t=0s) Intro
 - [`3:31`](https://www.youtube.com/watch?v=ka3gqzmUuvc&t=211s) Why Cloning Is 90% of Campaigns
@@ -506,7 +506,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 9. How to Build an $18M/Year Apple Watch App (FREE MASTERCLASS)
 
 `51:42 | 2026-08-30 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · [YouTube](https://www.youtube.com/watch?v=tv5hEdmbUTM)
+[transcript](./how-to-build-an-18myear-apple-watch-app-free-masterclass/transcript.md) · [YouTube](https://www.youtube.com/watch?v=tv5hEdmbUTM)
 
 - [`0:00`](https://www.youtube.com/watch?v=tv5hEdmbUTM&t=0s) Inside an 18 Million ARR App: What Drains Your Energy
 - [`5:33`](https://www.youtube.com/watch?v=tv5hEdmbUTM&t=333s) Selling the Invisible: How the Meta Ads Hook Cold Traffic
@@ -517,7 +517,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 10. Meet The Marketing Genius Behind Cal AI
 
 `51:43 | 2026-08-25 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/meet-the-marketing-genius-behind-cal-ai/transcript.md) · [YouTube](https://www.youtube.com/watch?v=l0vswWcGmMs)
+[transcript](./meet-the-marketing-genius-behind-cal-ai/transcript.md) · [YouTube](https://www.youtube.com/watch?v=l0vswWcGmMs)
 
 - [`0:00`](https://www.youtube.com/watch?v=l0vswWcGmMs&t=0s) Fixing Chairs to 60 Million: The Cal AI Story
 - [`9:35`](https://www.youtube.com/watch?v=l0vswWcGmMs&t=575s) The Minimum View Clause: Negotiating Against Creator Egos
@@ -529,7 +529,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 11. #1 UGC EXPERT Reveals How To Market Consumer Apps
 
 `44:02 | 2026-08-03 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=F2dVvzvwtBY)
+[transcript](./1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=F2dVvzvwtBY)
 
 - [`0:00`](https://www.youtube.com/watch?v=F2dVvzvwtBY&t=0s) Intro
 - [`2:54`](https://www.youtube.com/watch?v=F2dVvzvwtBY&t=174s) Who Is Winning With UGC Right Now
@@ -548,7 +548,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 12. $16M AI CEOs: How to Make $1.3M/Month With AI Apps
 
 `54:57 | 2026-07-28 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=oxr_Dz1vhdU)
+[transcript](./16m-ai-ceos-how-to-make-13mmonth-with-ai-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=oxr_Dz1vhdU)
 
 - [`0:00`](https://www.youtube.com/watch?v=oxr_Dz1vhdU&t=0s) Intro
 - [`3:41`](https://www.youtube.com/watch?v=oxr_Dz1vhdU&t=221s) The $16 Million App Studio
@@ -566,7 +566,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 13. Beginners Guide to Buying & Selling Apps 2026
 
 `49:22 | 2026-07-19 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/beginners-guide-to-buying-selling-apps-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Y6RstwPUWdU)
+[transcript](./beginners-guide-to-buying-selling-apps-2026/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Y6RstwPUWdU)
 
 - [`0:00`](https://www.youtube.com/watch?v=Y6RstwPUWdU&t=0s) Buying Apps With Loans
 - [`3:49`](https://www.youtube.com/watch?v=Y6RstwPUWdU&t=229s) Distribution Is The Moat
@@ -584,14 +584,14 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 14. Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching
 
 `1:02:33 | 2026-07-16 | Paywall & Monetization · UGC & Content`  
-[transcript](./superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · [YouTube](https://www.youtube.com/watch?v=sYosUxgngEE)
+[transcript](./growing-1000000year-apps-in-60-mins-live-coaching/transcript.md) · [YouTube](https://www.youtube.com/watch?v=sYosUxgngEE)
 
 - _(video này không có chapters)_
 
 ### 15. $172M of App Building Advice in 50 Minutes
 
 `50:48 | 2026-07-08 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/172m-of-app-building-advice-in-50-minutes/transcript.md) · [YouTube](https://www.youtube.com/watch?v=u4tpE9AvBpc)
+[transcript](./172m-of-app-building-advice-in-50-minutes/transcript.md) · [YouTube](https://www.youtube.com/watch?v=u4tpE9AvBpc)
 
 - [`0:00`](https://www.youtube.com/watch?v=u4tpE9AvBpc&t=0s) The Premium Pricing Reset: 25K Downloads, $1M+ Monthly
 - [`1:20`](https://www.youtube.com/watch?v=u4tpE9AvBpc&t=80s) Meet Josh: Nine-Figure M&A Inside Blue Throne
@@ -608,7 +608,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 16. I speedran an ai app to $100k in 70 days.
 
 `52:32 | 2026-06-28 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · [YouTube](https://www.youtube.com/watch?v=mOpYezjqU9c)
+[transcript](./i-speedran-an-ai-app-to-100k-in-70-days/transcript.md) · [YouTube](https://www.youtube.com/watch?v=mOpYezjqU9c)
 
 - [`0:00`](https://www.youtube.com/watch?v=mOpYezjqU9c&t=0s) The $100K Strategy: Achieving Six-Figure App Revenue in 70 Days
 - [`1:12`](https://www.youtube.com/watch?v=mOpYezjqU9c&t=72s) Growth Engine Alpha: Inside the Consumer Club and Developer Tech Stack
@@ -644,7 +644,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 17. How to Build a $2M/Month App (Copy Me)
 
 `1:01:12 | 2026-06-21 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=GUkXzJ2S6Z8)
+[transcript](./how-to-build-a-2mmonth-app-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=GUkXzJ2S6Z8)
 
 - [`0:00`](https://www.youtube.com/watch?v=GUkXzJ2S6Z8&t=0s) Intro: The High-Leverage Skill of App Scaling
 - [`2:20`](https://www.youtube.com/watch?v=GUkXzJ2S6Z8&t=140s) Marcus Burke’s Background: Transitioning from Air Traffic Control to Mobile Gaming UA (2012–2019)
@@ -669,7 +669,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 18. The 14-Year-Old Who Built a $14k/Month AI App
 
 `28:07 | 2026-06-07 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=qYYeu0E-1SI)
+[transcript](./the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=qYYeu0E-1SI)
 
 - [`0:00`](https://www.youtube.com/watch?v=qYYeu0E-1SI&t=0s) Introduction: The 14-Year-Old Founder Making $14K/Month
 - [`2:20`](https://www.youtube.com/watch?v=qYYeu0E-1SI&t=140s) The Yadegari Backstory: From Roblox Games to Gaming Sites (Totally Science)
@@ -696,7 +696,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 19. I Studied 1,000,000 UGC Ads, This Is What Will Grow  Your App
 
 `50:46 | 2026-06-01 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=qnDdabj8Fok)
+[transcript](./i-studied-1000000-ugc-ads-this-is-what-will-grow-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=qnDdabj8Fok)
 
 - [`0:00`](https://www.youtube.com/watch?v=qnDdabj8Fok&t=0s) Sourcing UGC from apps driving 500M+ views
 - [`0:15`](https://www.youtube.com/watch?v=qnDdabj8Fok&t=15s) Engineering virality and leveraging AI controversy
@@ -722,7 +722,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 20. The EXACT System to Go From 0-$10M+ With Your App
 
 `51:17 | 2026-05-24 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CdBuMyrqWCs)
+[transcript](./the-exact-system-to-go-from-0-10m-with-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CdBuMyrqWCs)
 
 - [`0:00`](https://www.youtube.com/watch?v=CdBuMyrqWCs&t=0s) Study Fetch: 7 Million Users and 2 Billion Views
 - [`1:03`](https://www.youtube.com/watch?v=CdBuMyrqWCs&t=63s) Why UGC Is Becoming Less Effective and What Comes Next
@@ -760,7 +760,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 21. The NEW Short Form Strategy Dominating For App Growth
 
 `58:21 | 2026-05-21 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · [YouTube](https://www.youtube.com/watch?v=eh1SDHX84vQ)
+[transcript](./the-new-short-form-strategy-dominating-for-app-growth/transcript.md) · [YouTube](https://www.youtube.com/watch?v=eh1SDHX84vQ)
 
 - [`0:00`](https://www.youtube.com/watch?v=eh1SDHX84vQ&t=0s) 300 Million Views and 3 to 5 Million Downloads Without Creators
 - [`1:02`](https://www.youtube.com/watch?v=eh1SDHX84vQ&t=62s) Who Is Yannis and How He Got Into App Marketing
@@ -780,7 +780,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 22. she makes $400k/mo from ai apps (while in college)
 
 `56:25 | 2026-05-11 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Bf12MNPO-Js)
+[transcript](./she-makes-400kmo-from-ai-apps-while-in-college/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Bf12MNPO-Js)
 
 - [`0:00`](https://www.youtube.com/watch?v=Bf12MNPO-Js&t=0s) Nicole's App Portfolio and Numbers
 - [`2:14`](https://www.youtube.com/watch?v=Bf12MNPO-Js&t=134s) How GlamUp Was Born in a 10-Minute Phone Call
@@ -797,7 +797,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 23. I speedran a new app from 0 to $2m/year in 6 months (here's how)
 
 `51:48 | 2026-05-05 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=ukGtpnfBpvU)
+[transcript](./i-speedran-a-new-app-from-0-to-2myear-in-6-months-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=ukGtpnfBpvU)
 
 - [`0:00`](https://www.youtube.com/watch?v=ukGtpnfBpvU&t=0s) Intro
 - [`1:48`](https://www.youtube.com/watch?v=ukGtpnfBpvU&t=108s) Why Daniel picked the dating niche
@@ -826,7 +826,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 24. Copy This Facebook Ads Strategy, It'll Blow Up Your App
 
 `46:03 | 2026-04-26 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=7JtttjbTRAQ)
+[transcript](./copy-this-facebook-ads-strategy-itll-blow-up-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=7JtttjbTRAQ)
 
 - [`0:00`](https://www.youtube.com/watch?v=7JtttjbTRAQ&t=0s) Intro
 - [`1:02`](https://www.youtube.com/watch?v=7JtttjbTRAQ&t=62s) Massive creator outreach: Running 1,000 Gmail accounts for scale.
@@ -844,7 +844,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 25. How I built a $500k/mo ai app (so you can just copy me)
 
 `58:20 | 2026-04-19 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=s9qQPM92JNs)
+[transcript](./how-i-built-a-500kmo-ai-app-so-you-can-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=s9qQPM92JNs)
 
 - [`0:00`](https://www.youtube.com/watch?v=s9qQPM92JNs&t=0s) Intro
 - [`2:15`](https://www.youtube.com/watch?v=s9qQPM92JNs&t=135s) Scaling Pingo Globally
@@ -860,7 +860,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 26. COPY this ai app's $6.7m/yr marketing strategy
 
 `52:20 | 2026-04-12 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=E_4gRy4O03w)
+[transcript](./copy-this-ai-apps-67myr-marketing-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=E_4gRy4O03w)
 
 - [`0:00`](https://www.youtube.com/watch?v=E_4gRy4O03w&t=0s) Intro
 - [`1:23`](https://www.youtube.com/watch?v=E_4gRy4O03w&t=83s) Superwall Podcast Overview
@@ -880,7 +880,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 27. 0 to $300k/mo in 45 days with my ai app (just copy me)
 
 `57:23 | 2026-03-29 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=PFfo4JySptw)
+[transcript](./0-to-300kmo-in-45-days-with-my-ai-app-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=PFfo4JySptw)
 
 - [`0:00`](https://www.youtube.com/watch?v=PFfo4JySptw&t=0s) Intro
 - [`1:06`](https://www.youtube.com/watch?v=PFfo4JySptw&t=66s) Dillion's Bold Move
@@ -897,7 +897,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 28. I speedran an ai app from 0 to $1m/yr in 10 months
 
 `56:51 | 2026-03-23 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zFfBuyKoaDM)
+[transcript](./i-speedran-an-ai-app-from-0-to-1myr-in-10-months/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zFfBuyKoaDM)
 
 - [`0:00`](https://www.youtube.com/watch?v=zFfBuyKoaDM&t=0s) Intro
 - [`1:23`](https://www.youtube.com/watch?v=zFfBuyKoaDM&t=83s) Kobe's App Success
@@ -916,7 +916,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 29. The Stupid Simple Content Strategy That's Making Apps Go Viral
 
 `52:48 | 2026-03-15 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · [YouTube](https://www.youtube.com/watch?v=I10xtUiXfeY)
+[transcript](./the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md) · [YouTube](https://www.youtube.com/watch?v=I10xtUiXfeY)
 
 - [`0:00`](https://www.youtube.com/watch?v=I10xtUiXfeY&t=0s) Intro
 - [`1:16`](https://www.youtube.com/watch?v=I10xtUiXfeY&t=76s) The Perfect Pitch: How to get an A-player creator to partner with you
@@ -936,7 +936,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 30. I speedran an ai app from 0 to $100k exit in 26 days
 
 `57:42 | 2026-03-09 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · [YouTube](https://www.youtube.com/watch?v=yw5iIgO4PbY)
+[transcript](./i-speedran-an-ai-app-from-0-to-100k-exit-in-26-days/transcript.md) · [YouTube](https://www.youtube.com/watch?v=yw5iIgO4PbY)
 
 - [`0:00`](https://www.youtube.com/watch?v=yw5iIgO4PbY&t=0s) Intro
 - [`0:16`](https://www.youtube.com/watch?v=yw5iIgO4PbY&t=16s) Estimating valuation with only 26 days of revenue
@@ -961,7 +961,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 31. Meet The 18y/o Who Solved UGC Marketing (100M Views in 2 Weeks)
 
 `54:02 | 2026-03-01 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · [YouTube](https://www.youtube.com/watch?v=szgT-8gXd3s)
+[transcript](./meet-the-18yo-who-solved-ugc-marketing-100m-views-in-2-weeks/transcript.md) · [YouTube](https://www.youtube.com/watch?v=szgT-8gXd3s)
 
 - [`0:00`](https://www.youtube.com/watch?v=szgT-8gXd3s&t=0s) Intro
 - [`0:19`](https://www.youtube.com/watch?v=szgT-8gXd3s&t=19s) Building a 100M view UGC machine
@@ -987,7 +987,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 32. Copy This UGC Strategy, It'll Make Your App Go Viral
 
 `55:08 | 2026-02-23 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · [YouTube](https://www.youtube.com/watch?v=RVnnqTrSKZY)
+[transcript](./copy-this-ugc-strategy-itll-make-your-app-go-viral/transcript.md) · [YouTube](https://www.youtube.com/watch?v=RVnnqTrSKZY)
 
 - [`0:00`](https://www.youtube.com/watch?v=RVnnqTrSKZY&t=0s) Intro
 - [`1:09`](https://www.youtube.com/watch?v=RVnnqTrSKZY&t=69s) The "Golden Metric": Why 75-80% retention predicts virality
@@ -1016,7 +1016,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 33. Full App Growth Guide 2026 - How to Make Viral Content to Get Users & Make Your App Retentive
 
 `1:00:10 | 2026-02-16 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · [YouTube](https://www.youtube.com/watch?v=pb4JIH8FubE)
+[transcript](./full-app-growth-guide-2026-how-to-make-viral-content-to-get-users-make-your-app-retentive/transcript.md) · [YouTube](https://www.youtube.com/watch?v=pb4JIH8FubE)
 
 - [`0:00`](https://www.youtube.com/watch?v=pb4JIH8FubE&t=0s) Intro
 - [`0:13`](https://www.youtube.com/watch?v=pb4JIH8FubE&t=13s) Flame’s 50% day-30 retention vs. TikTok
@@ -1040,7 +1040,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 34. I made 4,000 app paywalls and learned this
 
 `56:50 | 2026-02-08 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/i-made-4000-app-paywalls-and-learned-this/transcript.md) · [YouTube](https://www.youtube.com/watch?v=lkwX_kc0NS8)
+[transcript](./i-made-4000-app-paywalls-and-learned-this/transcript.md) · [YouTube](https://www.youtube.com/watch?v=lkwX_kc0NS8)
 
 - [`0:00`](https://www.youtube.com/watch?v=lkwX_kc0NS8&t=0s) Intro
 - [`0:15`](https://www.youtube.com/watch?v=lkwX_kc0NS8&t=15s) Why there is no "perfect" paywall template
@@ -1061,7 +1061,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 35. this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)
 
 `44:20 | 2026-02-01 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=FIgn-1kbzZw)
+[transcript](./this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=FIgn-1kbzZw)
 
 - [`0:00`](https://www.youtube.com/watch?v=FIgn-1kbzZw&t=0s) Intro
 - [`1:36`](https://www.youtube.com/watch?v=FIgn-1kbzZw&t=96s) Turning viral memes into profitable mobile games
@@ -1081,7 +1081,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 36. Meet The Guy Who Solved App Growth on TikTok
 
 `39:09 | 2026-01-25 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_aNVPMvd8WU)
+[transcript](./meet-the-guy-who-solved-app-growth-on-tiktok/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_aNVPMvd8WU)
 
 - [`0:00`](https://www.youtube.com/watch?v=_aNVPMvd8WU&t=0s) Intro
 - [`2:16`](https://www.youtube.com/watch?v=_aNVPMvd8WU&t=136s) Science of virality explained
@@ -1103,7 +1103,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 37. Meet The Guy Dominating The App Store
 
 `54:09 | 2026-01-17 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/meet-the-guy-dominating-the-app-store/transcript.md) · [YouTube](https://www.youtube.com/watch?v=DcDOgWGh4bc)
+[transcript](./meet-the-guy-dominating-the-app-store/transcript.md) · [YouTube](https://www.youtube.com/watch?v=DcDOgWGh4bc)
 
 - [`0:00`](https://www.youtube.com/watch?v=DcDOgWGh4bc&t=0s) Intro
 - [`0:28`](https://www.youtube.com/watch?v=DcDOgWGh4bc&t=28s) Unpredictable virality
@@ -1125,7 +1125,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 38. The App Marketing Strategy No One Talks About
 
 `57:26 | 2026-01-11 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-app-marketing-strategy-no-one-talks-about/transcript.md) · [YouTube](https://www.youtube.com/watch?v=SyVVLbMgAXc)
+[transcript](./the-app-marketing-strategy-no-one-talks-about/transcript.md) · [YouTube](https://www.youtube.com/watch?v=SyVVLbMgAXc)
 
 - [`0:00`](https://www.youtube.com/watch?v=SyVVLbMgAXc&t=0s) Intro
 - [`0:25`](https://www.youtube.com/watch?v=SyVVLbMgAXc&t=25s) 300,000 Instagram comments case study
@@ -1150,7 +1150,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 39. he had nothing.. until he built a stupid simple $30k/mo app with AI
 
 `55:41 | 2026-01-04 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CyaWU1qxQg4)
+[transcript](./he-had-nothing-until-he-built-a-stupid-simple-30kmo-app-with-ai/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CyaWU1qxQg4)
 
 - [`0:00`](https://www.youtube.com/watch?v=CyaWU1qxQg4&t=0s) Intro
 - [`1:58`](https://www.youtube.com/watch?v=CyaWU1qxQg4&t=118s) The side-business playbook (from zero to $30k/month)
@@ -1172,7 +1172,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 40. He Went From Struggling to Make $1 From His App to Turning Down $1M
 
 `48:25 | 2025-12-21 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CtqEbgutSb4)
+[transcript](./he-went-from-struggling-to-make-1-from-his-app-to-turning-down-1m/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CtqEbgutSb4)
 
 - [`0:00`](https://www.youtube.com/watch?v=CtqEbgutSb4&t=0s) Intro
 - [`3:16`](https://www.youtube.com/watch?v=CtqEbgutSb4&t=196s) Curiosity Quench and first real revenue
@@ -1190,7 +1190,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 41. This 23 Yr Old Genius Makes $1M/Year with No-Code Apps. Here's How
 
 `48:06 | 2025-12-17 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zpTXi8WxeM0)
+[transcript](./this-23-yr-old-genius-makes-1myear-with-no-code-apps-heres-how/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zpTXi8WxeM0)
 
 - [`0:00`](https://www.youtube.com/watch?v=zpTXi8WxeM0&t=0s) Intro
 - [`2:04`](https://www.youtube.com/watch?v=zpTXi8WxeM0&t=124s) Why Influencers + Equity Beat Paid Promotions
@@ -1211,7 +1211,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 42. How I Built the #1 App on The App Store (Twice)
 
 `42:12 | 2025-12-06 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · [YouTube](https://www.youtube.com/watch?v=jZ1W85VdIBk)
+[transcript](./how-i-built-the-1-app-on-the-app-store-twice/transcript.md) · [YouTube](https://www.youtube.com/watch?v=jZ1W85VdIBk)
 
 - [`0:00`](https://www.youtube.com/watch?v=jZ1W85VdIBk&t=0s) Intro
 - [`0:42`](https://www.youtube.com/watch?v=jZ1W85VdIBk&t=42s) The Vision Behind Lobby & Bro
@@ -1231,7 +1231,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 43. How I make $42k/mo passively with simple no-code apps (copy me)
 
 `1:02:39 | 2025-11-28 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CAi50V_eIRA)
+[transcript](./how-i-make-42kmo-passively-with-simple-no-code-apps-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=CAi50V_eIRA)
 
 - [`0:00`](https://www.youtube.com/watch?v=CAi50V_eIRA&t=0s) Intro
 - [`2:58`](https://www.youtube.com/watch?v=CAi50V_eIRA&t=178s) Cardstock origin story & Reddit validation
@@ -1246,7 +1246,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 44. Our app makes $750k/mo thanks to this UGC strategy
 
 `57:05 | 2025-11-23 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Ca_VnMTosRo)
+[transcript](./our-app-makes-750kmo-thanks-to-this-ugc-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=Ca_VnMTosRo)
 
 - [`0:00`](https://www.youtube.com/watch?v=Ca_VnMTosRo&t=0s) Intro
 - [`0:26`](https://www.youtube.com/watch?v=Ca_VnMTosRo&t=26s) Who Matt is & how Jenni AI found him
@@ -1267,7 +1267,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 45. He went from 0 to $150k by building an ai fashion app (no-code)
 
 `32:12 | 2025-11-21 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=9655E10fxsk)
+[transcript](./he-went-from-0-to-150k-by-building-an-ai-fashion-app-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=9655E10fxsk)
 
 - [`0:00`](https://www.youtube.com/watch?v=9655E10fxsk&t=0s) Intro
 - [`2:33`](https://www.youtube.com/watch?v=9655E10fxsk&t=153s) Getting downloads for pennies & TikTok growth playbook
@@ -1284,7 +1284,7 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 46. Our No-Code Apps Made $50M Using THIS Paywall
 
 `43:03 | 2025-11-16 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/our-no-code-apps-made-50m-using-this-paywall/transcript.md) · [YouTube](https://www.youtube.com/watch?v=24QMRDXck70)
+[transcript](./our-no-code-apps-made-50m-using-this-paywall/transcript.md) · [YouTube](https://www.youtube.com/watch?v=24QMRDXck70)
 
 - [`0:00`](https://www.youtube.com/watch?v=24QMRDXck70&t=0s) Intro
 - [`0:46`](https://www.youtube.com/watch?v=24QMRDXck70&t=46s) The big "money left on the table" paywall mistake
@@ -1310,105 +1310,105 @@ _42/61 video có chapters. Bấm timestamp để nhảy thẳng tới đoạn đ
 ### 47. this ai study app makes $100k/mo. here's how (no-code)
 
 `25:44 | 2025-11-02 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zdbimhZjm7k)
+[transcript](./this-ai-study-app-makes-100kmo-heres-how-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=zdbimhZjm7k)
 
 - _(video này không có chapters)_
 
 ### 48. He made $2.2M from building simple apps. Here's how (no-code)
 
 `33:02 | 2025-10-26 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=2cDIFx4WWD0)
+[transcript](./he-made-22m-from-building-simple-apps-heres-how-no-code/transcript.md) · [YouTube](https://www.youtube.com/watch?v=2cDIFx4WWD0)
 
 - _(video này không có chapters)_
 
 ### 49. Copy This Growth Strategy, It'll Blow Up Your App
 
 `26:26 | 2025-10-22 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=D7eaHcznLZU)
+[transcript](./copy-this-growth-strategy-itll-blow-up-your-app/transcript.md) · [YouTube](https://www.youtube.com/watch?v=D7eaHcznLZU)
 
 - _(video này không có chapters)_
 
 ### 50. Our App Makes $30K/Month Profit Using This Simple Strategy (copy us)
 
 `1:05:52 | 2025-10-18 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · [YouTube](https://www.youtube.com/watch?v=PdudtXwEsOQ)
+[transcript](./our-app-makes-30kmonth-profit-using-this-simple-strategy-copy-us/transcript.md) · [YouTube](https://www.youtube.com/watch?v=PdudtXwEsOQ)
 
 - _(video này không có chapters)_
 
 ### 51. How to Make Viral Content 100% Using AI in 2025
 
 `27:59 | 2025-10-09 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · [YouTube](https://www.youtube.com/watch?v=kMO0VYTBC7U)
+[transcript](./how-to-make-viral-content-100-using-ai-in-2025/transcript.md) · [YouTube](https://www.youtube.com/watch?v=kMO0VYTBC7U)
 
 - _(video này không có chapters)_
 
 ### 52. He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!
 
 `23:45 | 2025-09-28 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code · Buy / Sell / Exit`  
-[transcript](./superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · [YouTube](https://www.youtube.com/watch?v=NmIHgCRd04E)
+[transcript](./he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md) · [YouTube](https://www.youtube.com/watch?v=NmIHgCRd04E)
 
 - _(video này không có chapters)_
 
 ### 53. This 20yr old girl is a marketing genius…
 
 `23:27 | 2025-09-14 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/this-20yr-old-girl-is-a-marketing-genius/transcript.md) · [YouTube](https://www.youtube.com/watch?v=MsJNJfFeOCg)
+[transcript](./this-20yr-old-girl-is-a-marketing-genius/transcript.md) · [YouTube](https://www.youtube.com/watch?v=MsJNJfFeOCg)
 
 - _(video này không có chapters)_
 
 ### 54. I Built a $30k/mo App That Helps You Quit Smoking
 
 `32:14 | 2025-08-28 | Paywall & Monetization · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · [YouTube](https://www.youtube.com/watch?v=cYcU4_HQdIk)
+[transcript](./i-built-a-30kmo-app-that-helps-you-quit-smoking/transcript.md) · [YouTube](https://www.youtube.com/watch?v=cYcU4_HQdIk)
 
 - _(video này không có chapters)_
 
 ### 55. My App Makes $600k/Year Using This Easy Growth Strategy (copy me)
 
 `55:05 | 2025-08-15 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=si3HzkBTPl4)
+[transcript](./my-app-makes-600kyear-using-this-easy-growth-strategy-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=si3HzkBTPl4)
 
 - _(video này không có chapters)_
 
 ### 56. This app makes $2m/year using this ridiculously easy strategy
 
 `32:31 | 2025-08-03 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=r_JUxa3RZgM)
+[transcript](./this-app-makes-2myear-using-this-ridiculously-easy-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=r_JUxa3RZgM)
 
 - _(video này không có chapters)_
 
 ### 57. Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)
 
 `29:49 | 2025-07-25 | Paywall & Monetization · UGC & Content · Paid Ads · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · [YouTube](https://www.youtube.com/watch?v=DTree0unT_0)
+[transcript](./meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md) · [YouTube](https://www.youtube.com/watch?v=DTree0unT_0)
 
 - _(video này không có chapters)_
 
 ### 58. The Secret Behind Weirdly Viral Apps
 
 `44:30 | 2025-07-17 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-secret-behind-weirdly-viral-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_a4ch3pk_U0)
+[transcript](./the-secret-behind-weirdly-viral-apps/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_a4ch3pk_U0)
 
 - _(video này không có chapters)_
 
 ### 59. This App Makes $2M/Year With This Viral TikTok Strategy
 
 `45:03 | 2025-07-07 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=AtYlYzw40vo)
+[transcript](./this-app-makes-2myear-with-this-viral-tiktok-strategy/transcript.md) · [YouTube](https://www.youtube.com/watch?v=AtYlYzw40vo)
 
 - _(video này không có chapters)_
 
 ### 60. How I Grow Viral Apps to 1M+ Downloads (just copy me)
 
 `38:33 | 2025-06-23 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=lXGmWdFLsuM)
+[transcript](./how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md) · [YouTube](https://www.youtube.com/watch?v=lXGmWdFLsuM)
 
 - _(video này không có chapters)_
 
 ### 61. The Secrets of Consumer Club: Insights from Joseph Choi - Superwall Podcast
 
 `1:31:54 | 2025-04-04 | Paywall & Monetization · UGC & Content · Growth & ASO · Build & No-Code`  
-[transcript](./superwall/the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_9agAuKOOPg)
+[transcript](./the-secrets-of-consumer-club-insights-from-joseph-choi-superwall-podcast/transcript.md) · [YouTube](https://www.youtube.com/watch?v=_9agAuKOOPg)
 
 - [`0:00`](https://www.youtube.com/watch?v=_9agAuKOOPg&t=0s) Introduction to Consumer Club and Joseph's Background
 - [`3:13`](https://www.youtube.com/watch?v=_9agAuKOOPg&t=193s) The Essence of Distribution in Business

@@ -5,7 +5,7 @@ channel: starter-story
 title: "The $1M Mobile App Playbook"
 date: 2025-09-20
 url: https://www.youtube.com/watch?v=hKqLceTPLWM
-transcript: starter-story-kb/videos/2025-09-20_the-1m-mobile-app-playbook/transcript.md
+transcript: youtube/starter-story/2025-09-20_the-1m-mobile-app-playbook/transcript.md
 kind: founder_case
 speakers:
   - {name: Pat Walls, role: host}

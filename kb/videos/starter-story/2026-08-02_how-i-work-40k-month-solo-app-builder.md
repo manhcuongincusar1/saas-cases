@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Work: $40K/Month Solo App Builder'
 date: 2026-08-02
 url: https://www.youtube.com/watch?v=k-aEdS28AH0
-transcript: starter-story-kb/videos/2026-08-02_how-i-work-40k-month-solo-app-builder/transcript.md
+transcript: youtube/starter-story/2026-08-02_how-i-work-40k-month-solo-app-builder/transcript.md
 kind: founder_case
 speakers:
 - name: Jack Friks

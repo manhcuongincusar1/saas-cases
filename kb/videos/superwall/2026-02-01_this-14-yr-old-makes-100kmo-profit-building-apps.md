@@ -5,7 +5,7 @@ channel: superwall
 title: this 14 yr old makes $100k/mo PROFIT building apps with ai (here's how)
 date: 2026-02-01
 url: https://www.youtube.com/watch?v=FIgn-1kbzZw
-transcript: superwall/youtube-transcript/superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md
+transcript: youtube/superwall/this-14-yr-old-makes-100kmo-profit-building-apps-with-ai-heres-how/transcript.md
 kind: founder_case
 speakers:
 - name: Rafael Kramer

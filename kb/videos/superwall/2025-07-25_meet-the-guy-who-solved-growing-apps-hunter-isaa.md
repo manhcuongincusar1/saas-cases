@@ -5,7 +5,7 @@ channel: superwall
 title: "Meet The Guy Who Solved Growing Apps (Hunter Isaacson Interview)"
 date: 2025-07-25
 url: https://www.youtube.com/watch?v=DTree0unT_0
-transcript: superwall/youtube-transcript/superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md
+transcript: youtube/superwall/meet-the-guy-who-solved-growing-apps-hunter-isaacson-interview/transcript.md
 kind: founder_case
 speakers: [{name: Hunter Isaacson, role: founder}, {name: Joseph Choi, role: host}]
 bias: "Joseph Choi bán Superwall (paywall, tài trợ tập này) và điều hành Consumer Club; Hunter là thành viên Consumer Club. Số liệu app là lời kể, không có dashboard."

@@ -5,7 +5,7 @@ channel: starter-story
 title: I Found a Business for Sale and Rebuilt It Into $20K/Month
 date: 2025-10-19
 url: https://www.youtube.com/watch?v=4BsxnGRbF4k
-transcript: starter-story-kb/videos/2025-10-19_i-found-a-business-for-sale-and-rebuilt-it-into-20k/transcript.md
+transcript: youtube/starter-story/2025-10-19_i-found-a-business-for-sale-and-rebuilt-it-into-20k/transcript.md
 kind: founder_case
 speakers:
 - name: Adrian

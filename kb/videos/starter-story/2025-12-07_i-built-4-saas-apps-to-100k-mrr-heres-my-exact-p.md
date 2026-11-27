@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built 4 SaaS Apps to $100K MRR: Here's My Exact Playbook"
 date: 2025-12-07
 url: https://www.youtube.com/watch?v=xeUhKuJbeWQ
-transcript: starter-story-kb/videos/2025-12-07_i-built-4-saas-apps-to-100k-mrr-heres-my-exact-playb/transcript.md
+transcript: youtube/starter-story/2025-12-07_i-built-4-saas-apps-to-100k-mrr-heres-my-exact-playb/transcript.md
 kind: founder_case
 speakers:
   - {name: Tibo, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Spent 24 Hours With A SaaS Millionaire"
 date: 2026-04-19
 url: https://www.youtube.com/watch?v=iVy5J7iE-3Q
-transcript: starter-story-kb/videos/2026-04-19_i-spent-24-hours-with-a-saas-millionaire/transcript.md
+transcript: youtube/starter-story/2026-04-19_i-spent-24-hours-with-a-saas-millionaire/transcript.md
 kind: founder_case
 speakers:
 - name: Pat Walls

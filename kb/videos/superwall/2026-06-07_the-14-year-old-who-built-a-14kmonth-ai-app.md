@@ -5,7 +5,7 @@ channel: superwall
 title: The 14-Year-Old Who Built a $14k/Month AI App
 date: 2026-06-07
 url: https://www.youtube.com/watch?v=qYYeu0E-1SI
-transcript: superwall/youtube-transcript/superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md
+transcript: youtube/superwall/the-14-year-old-who-built-a-14kmonth-ai-app/transcript.md
 kind: founder_case
 speakers:
 - name: Evan Yadegari

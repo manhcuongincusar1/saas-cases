@@ -8,8 +8,8 @@
 
 ```
 SAAS/
-├── starter-story-kb/videos/…/transcript.md    ┐ LỚP 1 — NGUỒN GỐC (full text, không sửa)
-├── superwall/youtube-transcript/…/transcript.md┘  Transcript đầy đủ có mốc thời gian.
+├── youtube/starter-story/…/transcript.md    ┐ LỚP 1 — NGUỒN GỐC (full text, không sửa)
+├── youtube/superwall/…/transcript.md           ┘  Transcript đầy đủ có mốc thời gian.
 │
 ├── kb/                                          LỚP 2 — PHÂN TÍCH (viết tay / subagent, có kiểm)
 │   ├── README.md                ← file này: cấu trúc, schema, từ vựng chung
@@ -38,7 +38,7 @@ channel: starter-story            # starter-story | starter-story-build | superw
 title: "How I Made $1M Building 30 Micro-Apps"
 date: 2026-11-08
 url: https://www.youtube.com/watch?v=X2T92MVx7xs
-transcript: starter-story-kb/videos/…/transcript.md   # đường dẫn từ gốc repo
+transcript: youtube/starter-story/…/transcript.md   # đường dẫn từ gốc repo
 kind: founder_case                # founder_case | expert_talk | host_essay
 speakers: [{name: Sanskar, role: founder}, {name: Gus, role: host}]
 bias: "…"                         # ai được lợi nếu mình tin video này (nhà tài trợ, bán khoá học, agency…)

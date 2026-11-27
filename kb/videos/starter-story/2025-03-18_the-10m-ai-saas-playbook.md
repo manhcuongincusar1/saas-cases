@@ -5,7 +5,7 @@ channel: starter-story
 title: "The $10M AI SaaS Playbook"
 date: 2025-03-18
 url: https://www.youtube.com/watch?v=KcCnqLBhvXY
-transcript: starter-story-kb/videos/2025-03-18_the-10m-ai-saas-playbook/transcript.md
+transcript: youtube/starter-story/2025-03-18_the-10m-ai-saas-playbook/transcript.md
 kind: founder_case
 speakers:
 - name: David Park

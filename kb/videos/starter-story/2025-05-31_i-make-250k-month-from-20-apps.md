@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $250K/Month From 20 Apps"
 date: 2025-05-31
 url: https://www.youtube.com/watch?v=En34iY-rQc0
-transcript: starter-story-kb/videos/2025-05-31_i-make-250k-month-from-20-apps/transcript.md
+transcript: youtube/starter-story/2025-05-31_i-make-250k-month-from-20-apps/transcript.md
 kind: founder_case
 speakers: [{name: John Rush, role: founder}, {name: Pat Walls, role: host}]
 bias: "Vanta tài trợ đoạn quảng cáo giữa video (`06:50`–`07:38`); Starter Story Build quảng bá cuối video (`17:32`). Founder bán nhiều sản phẩm và được lợi khi quy trình của mình thành case mẫu."

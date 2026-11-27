@@ -5,7 +5,7 @@ channel: starter-story
 title: I Spent 24 Hours With Roblox Millionaires
 date: 2025-04-23
 url: https://www.youtube.com/watch?v=8xgnm6SynH4
-transcript: starter-story-kb/videos/2025-04-23_i-spent-24-hours-with-roblox-millionaires/transcript.md
+transcript: youtube/starter-story/2025-04-23_i-spent-24-hours-with-roblox-millionaires/transcript.md
 kind: founder_case
 speakers:
 - name: Cole

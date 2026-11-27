@@ -5,7 +5,7 @@ channel: starter-story
 title: I Made $1.5M From An App You’ve Never Heard Of
 date: 2026-04-12
 url: https://www.youtube.com/watch?v=bq3-qH-CpYQ
-transcript: starter-story-kb/videos/2026-04-12_i-made-1-5m-from-an-app-youve-never-heard-of/transcript.md
+transcript: youtube/starter-story/2026-04-12_i-made-1-5m-from-an-app-youve-never-heard-of/transcript.md
 kind: founder_case
 speakers:
 - name: Jordan

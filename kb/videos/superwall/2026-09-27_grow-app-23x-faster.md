@@ -5,7 +5,7 @@ channel: superwall
 title: How To Grow Your App 23x Faster Than The Competition
 date: 2026-09-27
 url: https://www.youtube.com/watch?v=SuUJgmbQrVc
-transcript: superwall/youtube-transcript/superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md
+transcript: youtube/superwall/how-to-grow-your-app-23x-faster-than-the-competition/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

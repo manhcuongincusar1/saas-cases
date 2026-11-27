@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a Niche App to $9K MRR"
 date: 2026-02-25
 url: https://www.youtube.com/watch?v=7vz6b_Ohdl0
-transcript: starter-story-kb/videos/2026-02-25_i-built-a-niche-app-to-9k-mrr/transcript.md
+transcript: youtube/starter-story/2026-02-25_i-built-a-niche-app-to-9k-mrr/transcript.md
 kind: founder_case
 speakers:
   - {name: Jonathan Fishner, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Work: $22K/Month Solopreneur"
 date: 2026-08-20
 url: https://www.youtube.com/watch?v=NFWV9wxRuv4
-transcript: starter-story-kb/videos/2026-08-20_how-i-work-22k-month-solopreneur/transcript.md
+transcript: youtube/starter-story/2026-08-20_how-i-work-22k-month-solopreneur/transcript.md
 kind: founder_case
 speakers:
 - name: Rob Hallam

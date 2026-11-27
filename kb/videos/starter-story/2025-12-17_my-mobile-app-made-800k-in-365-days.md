@@ -5,7 +5,7 @@ channel: starter-story
 title: "My mobile app made $800K in 365 days"
 date: 2025-12-17
 url: https://www.youtube.com/watch?v=LYdJ3dfNCVs
-transcript: starter-story-kb/videos/2025-12-17_my-mobile-app-made-800k-in-365-days/transcript.md
+transcript: youtube/starter-story/2025-12-17_my-mobile-app-made-800k-in-365-days/transcript.md
 kind: founder_case
 speakers:
   - {name: Pat Walls, role: host}

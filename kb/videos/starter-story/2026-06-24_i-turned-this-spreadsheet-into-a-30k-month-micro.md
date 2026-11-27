@@ -5,7 +5,7 @@ channel: starter-story
 title: I Turned This Spreadsheet Into a $30K/Month Micro-SaaS
 date: 2026-06-24
 url: https://www.youtube.com/watch?v=d8PdJJcEtE0
-transcript: starter-story-kb/videos/2026-06-24_i-turned-this-spreadsheet-into-a-30k-month-micro-saa/transcript.md
+transcript: youtube/starter-story/2026-06-24_i-turned-this-spreadsheet-into-a-30k-month-micro-saa/transcript.md
 kind: founder_case
 speakers:
 - name: Jack

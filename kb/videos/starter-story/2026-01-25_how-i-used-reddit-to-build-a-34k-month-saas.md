@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Used Reddit to Build a $34K/Month SaaS"
 date: 2026-01-25
 url: https://www.youtube.com/watch?v=pvjalHFNM9Q
-transcript: starter-story-kb/videos/2026-01-25_how-i-used-reddit-to-build-a-34k-month-saas/transcript.md
+transcript: youtube/starter-story/2026-01-25_how-i-used-reddit-to-build-a-34k-month-saas/transcript.md
 kind: founder_case
 speakers:
   - {name: Roman, role: founder}

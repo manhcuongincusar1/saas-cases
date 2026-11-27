@@ -5,7 +5,7 @@ channel: starter-story
 title: "How We Built It: $30K/month Mobile App"
 date: 2025-11-18
 url: https://www.youtube.com/watch?v=rCV-TVCnF6Q
-transcript: starter-story-kb/videos/2025-11-18_how-we-built-it-30k-month-mobile-app/transcript.md
+transcript: youtube/starter-story/2025-11-18_how-we-built-it-30k-month-mobile-app/transcript.md
 kind: founder_case
 speakers:
   - {name: Eyal Hazan, role: founder}

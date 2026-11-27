@@ -5,7 +5,7 @@ channel: starter-story
 title: This app made over $1M
 date: 2025-08-31
 url: https://www.youtube.com/watch?v=VfNRd5Rk0cM
-transcript: starter-story-kb/videos/2025-08-31_this-app-made-over-1m/transcript.md
+transcript: youtube/starter-story/2025-08-31_this-app-made-over-1m/transcript.md
 kind: founder_case
 speakers:
 - name: Ania Wysocka

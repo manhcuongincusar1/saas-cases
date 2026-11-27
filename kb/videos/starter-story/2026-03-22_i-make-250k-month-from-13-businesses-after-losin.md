@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Make $250K/Month From 13 Businesses (After Losing Everything to AI)"
 date: 2026-03-22
 url: https://www.youtube.com/watch?v=spiC5m6AJNs
-transcript: starter-story-kb/videos/2026-03-22_i-make-250k-month-from-13-businesses-after-losing-ev/transcript.md
+transcript: youtube/starter-story/2026-03-22_i-make-250k-month-from-13-businesses-after-losing-ev/transcript.md
 kind: founder_case
 speakers:
   - {name: Jacky, role: founder}

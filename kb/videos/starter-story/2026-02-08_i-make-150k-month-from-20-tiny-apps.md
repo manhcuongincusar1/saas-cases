@@ -5,7 +5,7 @@ channel: starter-story
 title: I Make $150K/Month From 20 Tiny Apps
 date: 2026-02-08
 url: https://www.youtube.com/watch?v=9sJ2R0rM3CA
-transcript: starter-story-kb/videos/2026-02-08_i-make-150k-month-from-20-tiny-apps/transcript.md
+transcript: youtube/starter-story/2026-02-08_i-make-150k-month-from-20-tiny-apps/transcript.md
 kind: founder_case
 speakers:
 - name: Katie Keith

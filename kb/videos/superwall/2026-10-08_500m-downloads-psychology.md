@@ -5,7 +5,7 @@ channel: superwall
 title: What 500M App Downloads Taught Me About Human Psychology
 date: 2026-10-08
 url: https://www.youtube.com/watch?v=Qh314MypshM
-transcript: superwall/youtube-transcript/superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md
+transcript: youtube/superwall/what-500m-app-downloads-taught-me-about-human-psychology/transcript.md
 kind: host_essay
 speakers:
 - name: Joseph Choi

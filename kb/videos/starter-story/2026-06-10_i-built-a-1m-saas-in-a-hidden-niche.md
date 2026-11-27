@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built A $1M SaaS In A Hidden Niche"
 date: 2026-06-10
 url: https://www.youtube.com/watch?v=NPpky92ZfjA
-transcript: starter-story-kb/videos/2026-06-10_i-built-a-1m-saas-in-a-hidden-niche/transcript.md
+transcript: youtube/starter-story/2026-06-10_i-built-a-1m-saas-in-a-hidden-niche/transcript.md
 kind: founder_case
 speakers:
 - {name: Zach, role: founder}

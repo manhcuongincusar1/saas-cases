@@ -5,7 +5,7 @@ channel: superwall
 title: "How I Grow Viral Apps to 1M+ Downloads (just copy me)"
 date: 2025-06-23
 url: "https://www.youtube.com/watch?v=lXGmWdFLsuM"
-transcript: "superwall/youtube-transcript/superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md"
+transcript: "youtube/superwall/how-i-grow-viral-apps-to-1m-downloads-just-copy-me/transcript.md"
 kind: expert_talk
 speakers: [{name: "Joseph Choi", role: host}, {name: "Yev", role: expert}]
 bias: "Superwall (công ty paywall) đăng video; người dẫn Joseph Choi quảng bá Consumer Club trả phí, bữa tối riêng và spytok trong mô tả. Yev là khách mời, kể kinh nghiệm của mình, không phải số liệu đã kiểm chứng."

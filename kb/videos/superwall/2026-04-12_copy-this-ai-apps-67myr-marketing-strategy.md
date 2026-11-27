@@ -5,7 +5,7 @@ channel: superwall
 title: "COPY this ai app's $6.7m/yr marketing strategy"
 date: 2026-04-12
 url: https://www.youtube.com/watch?v=E_4gRy4O03w
-transcript: superwall/youtube-transcript/superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md
+transcript: youtube/superwall/copy-this-ai-apps-67myr-marketing-strategy/transcript.md
 kind: founder_case
 speakers:
   - {name: Joseph Choi, role: host}

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built It: $15K/month Mobile App"
 date: 2025-06-21
 url: "https://www.youtube.com/watch?v=gpn1jEoWT4A"
-transcript: "starter-story-kb/videos/2025-06-21_how-i-built-it-15k-month-mobile-app/transcript.md"
+transcript: "youtube/starter-story/2025-06-21_how-i-built-it-15k-month-mobile-app/transcript.md"
 kind: founder_case
 speakers: [{name: "Sebastian", role: founder}, {name: "Pat Walls", role: host}]
 bias: "Starter Story có tài trợ ZenBusiness (đăng ký LLC) và quảng bá khoá học build app (Starter Story Build, iOS bootcamp qua link mô tả). Số liệu là lời founder; founder là người được kể câu chuyện thành công."

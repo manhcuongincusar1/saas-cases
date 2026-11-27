@@ -5,7 +5,7 @@ channel: starter-story
 title: This app replaced my 9-5 ($150K/year)
 date: 2025-09-24
 url: https://www.youtube.com/watch?v=w3zxMrwWrt0
-transcript: starter-story-kb/videos/2025-09-24_this-app-replaced-my-9-5-150k-year/transcript.md
+transcript: youtube/starter-story/2025-09-24_this-app-replaced-my-9-5-150k-year/transcript.md
 kind: founder_case
 speakers:
 - name: Chris

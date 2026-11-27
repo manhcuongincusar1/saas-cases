@@ -5,7 +5,7 @@ channel: starter-story
 title: 'The Underdog: From Life Changing Accident to $100M/Year'
 date: 2025-02-07
 url: https://www.youtube.com/watch?v=BeRKQkU5Ceo
-transcript: starter-story-kb/videos/2025-02-07_the-underdog-from-life-changing-accident-to-100m-yea/transcript.md
+transcript: youtube/starter-story/2025-02-07_the-underdog-from-life-changing-accident-to-100m-yea/transcript.md
 kind: founder_case
 speakers:
 - name: Ryan Chen

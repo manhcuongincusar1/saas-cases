@@ -5,7 +5,7 @@ channel: starter-story
 title: 'My App Makes $20K/Month: How I Found A Simple Idea And Turned It Into A Profitable Business'
 date: 2026-04-08
 url: https://www.youtube.com/watch?v=PIXXEAfo6MY
-transcript: starter-story-kb/videos/2026-04-08_my-app-makes-20k-month-how-i-found-a-simple-idea-and/transcript.md
+transcript: youtube/starter-story/2026-04-08_my-app-makes-20k-month-how-i-found-a-simple-idea-and/transcript.md
 kind: founder_case
 speakers:
 - name: Ethan

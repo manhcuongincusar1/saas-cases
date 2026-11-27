@@ -5,7 +5,7 @@ channel: superwall
 title: '#1 UGC EXPERT Reveals How To Market Consumer Apps'
 date: 2026-08-03
 url: https://www.youtube.com/watch?v=F2dVvzvwtBY
-transcript: superwall/youtube-transcript/superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md
+transcript: youtube/superwall/1-ugc-expert-reveals-how-to-market-consumer-apps/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

@@ -5,7 +5,7 @@ channel: superwall
 title: If I Had to Start a $1M App From Scratch, I'd Do This
 date: 2026-10-11
 url: https://www.youtube.com/watch?v=TCRUvJ-Fq9U
-transcript: superwall/youtube-transcript/superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md
+transcript: youtube/superwall/if-i-had-to-start-a-1m-app-from-scratch-id-do-this/transcript.md
 kind: host_essay
 speakers:
 - name: Joseph Choi

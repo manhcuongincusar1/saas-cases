@@ -5,7 +5,7 @@ channel: starter-story
 title: I Built a $1M SaaS 100% with No Code (Bubble)
 date: 2025-06-14
 url: https://www.youtube.com/watch?v=x9TUDb4sLE0
-transcript: starter-story-kb/videos/2025-06-14_i-built-a-1m-saas-100-with-no-code-bubble/transcript.md
+transcript: youtube/starter-story/2025-06-14_i-built-a-1m-saas-100-with-no-code-bubble/transcript.md
 kind: founder_case
 speakers:
 - name: Jacob

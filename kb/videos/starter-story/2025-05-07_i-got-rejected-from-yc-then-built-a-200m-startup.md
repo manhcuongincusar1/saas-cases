@@ -5,7 +5,7 @@ channel: starter-story
 title: I Got Rejected From YC, Then Built a $200M Startup
 date: 2025-05-07
 url: https://www.youtube.com/watch?v=PSx0vcUY-sk
-transcript: starter-story-kb/videos/2025-05-07_i-got-rejected-from-yc-then-built-a-200m-startup/transcript.md
+transcript: youtube/starter-story/2025-05-07_i-got-rejected-from-yc-then-built-a-200m-startup/transcript.md
 kind: founder_case
 speakers:
 - name: Sabba Keynejad

@@ -5,7 +5,7 @@ channel: starter-story
 title: How I Made $65K in 3 Days
 date: 2025-09-10
 url: https://www.youtube.com/watch?v=BNr1JOQdSN0
-transcript: starter-story-kb/videos/2025-09-10_how-i-made-65k-in-3-days/transcript.md
+transcript: youtube/starter-story/2025-09-10_how-i-made-65k-in-3-days/transcript.md
 kind: founder_case
 speakers:
 - name: Deven Bhooshan

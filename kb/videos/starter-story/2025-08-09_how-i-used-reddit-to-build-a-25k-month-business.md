@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Used Reddit To Build a $25K/Month Business"
 date: 2025-08-09
 url: https://www.youtube.com/watch?v=3X4VneEHvig
-transcript: starter-story-kb/videos/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
+transcript: youtube/starter-story/2025-08-09_how-i-used-reddit-to-build-a-25k-month-business/transcript.md
 kind: founder_case
 speakers:
 - {name: Avneesh, role: founder}

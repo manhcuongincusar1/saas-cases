@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $100K/Month Android App"
 date: 2026-03-25
 url: https://www.youtube.com/watch?v=0pp4X58q_0s
-transcript: starter-story-kb/videos/2026-03-25_i-built-a-100k-month-android-app/transcript.md
+transcript: youtube/starter-story/2026-03-25_i-built-a-100k-month-android-app/transcript.md
 kind: founder_case
 speakers:
   - {name: Steve, role: founder}

@@ -5,7 +5,7 @@ channel: starter-story
 title: I'm 14 And I Built A $14K/Month App
 date: 2026-04-01
 url: https://www.youtube.com/watch?v=dWeoSKLt_fc
-transcript: starter-story-kb/videos/2026-04-01_im-14-and-i-built-a-14k-month-app/transcript.md
+transcript: youtube/starter-story/2026-04-01_im-14-and-i-built-a-14k-month-app/transcript.md
 kind: founder_case
 speakers:
 - name: Evan

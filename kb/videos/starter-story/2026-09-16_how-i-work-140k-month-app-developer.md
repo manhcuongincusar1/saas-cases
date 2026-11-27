@@ -5,7 +5,7 @@ channel: starter-story
 title: 'How I Work: $140K/Month App Developer'
 date: 2026-09-16
 url: https://www.youtube.com/watch?v=0sO2OSN3jZw
-transcript: starter-story-kb/videos/2026-09-16_how-i-work-140k-month-app-developer/transcript.md
+transcript: youtube/starter-story/2026-09-16_how-i-work-140k-month-app-developer/transcript.md
 kind: founder_case
 speakers:
 - name: Jay

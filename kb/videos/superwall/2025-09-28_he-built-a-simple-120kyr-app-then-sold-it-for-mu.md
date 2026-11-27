@@ -5,7 +5,7 @@ channel: superwall
 title: "He Built a Simple $120k/Yr App, Then Sold It For Multiple 6 Figures!"
 date: 2025-09-28
 url: https://www.youtube.com/watch?v=NmIHgCRd04E
-transcript: superwall/youtube-transcript/superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md
+transcript: youtube/superwall/he-built-a-simple-120kyr-app-then-sold-it-for-multiple-6-figures/transcript.md
 kind: founder_case
 speakers:
   - {name: "Host (không nêu tên)", role: host}

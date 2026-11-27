@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Work: $10M/Year Serial Entrepreneur"
 date: 2026-07-01
 url: https://www.youtube.com/watch?v=jjUf7lrb_xQ
-transcript: starter-story-kb/videos/2026-07-01_how-i-work-10m-year-serial-entrepreneur/transcript.md
+transcript: youtube/starter-story/2026-07-01_how-i-work-10m-year-serial-entrepreneur/transcript.md
 kind: expert_talk
 speakers: [{name: Sam Parr, role: expert}]
 bias: "Sam Parr có podcast và newsletter (video tự nhắc tới), mô tả video quảng bá guide 'Run Your Life Like A $100M Business' qua link. Video kể thói quen cá nhân, không có số liệu kiểm được."

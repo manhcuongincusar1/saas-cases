@@ -5,7 +5,7 @@ channel: starter-story
 title: "I rebuilt a $1B app and now make $14K/month"
 date: 2025-10-16
 url: https://www.youtube.com/watch?v=88BbTpbWVpY
-transcript: starter-story-kb/videos/2025-10-16_i-rebuilt-a-1b-app-and-now-make-14k-month/transcript.md
+transcript: youtube/starter-story/2025-10-16_i-rebuilt-a-1b-app-and-now-make-14k-month/transcript.md
 kind: founder_case
 speakers:
   - {name: "Denis Yurchak", role: founder}

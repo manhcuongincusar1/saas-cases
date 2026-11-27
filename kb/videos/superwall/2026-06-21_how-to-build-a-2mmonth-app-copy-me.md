@@ -5,7 +5,7 @@ channel: superwall
 title: How to Build a $2M/Month App (Copy Me)
 date: 2026-06-21
 url: https://www.youtube.com/watch?v=GUkXzJ2S6Z8
-transcript: superwall/youtube-transcript/superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md
+transcript: youtube/superwall/how-to-build-a-2mmonth-app-copy-me/transcript.md
 kind: expert_talk
 speakers:
 - name: Joseph Choi

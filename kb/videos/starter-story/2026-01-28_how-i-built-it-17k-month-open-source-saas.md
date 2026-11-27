@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Built It: $17K/Month Open Source SaaS"
 date: 2026-01-28
 url: https://www.youtube.com/watch?v=RPM4ImzcIFc
-transcript: starter-story-kb/videos/2026-01-28_how-i-built-it-17k-month-open-source-saas/transcript.md
+transcript: youtube/starter-story/2026-01-28_how-i-built-it-17k-month-open-source-saas/transcript.md
 kind: founder_case
 speakers:
   - {name: Nevo, role: founder}

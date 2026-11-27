@@ -5,7 +5,7 @@ channel: superwall
 title: "Growing $1,000,000/year Apps in 60 Mins – LIVE Coaching"
 date: 2026-07-16
 url: "https://www.youtube.com/watch?v=sYosUxgngEE"
-transcript: superwall/youtube-transcript/superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md
+transcript: youtube/superwall/growing-1000000year-apps-in-60-mins-live-coaching/transcript.md
 kind: expert_talk
 speakers:
   - {name: Vah, role: expert}

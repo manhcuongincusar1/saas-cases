@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Grew My App to $13K/month (Even Though I Hate Marketing)"
 date: 2026-01-07
 url: https://www.youtube.com/watch?v=Adl5_lJfkEE
-transcript: "starter-story-kb/videos/2026-01-07_how-i-grew-my-app-to-13k-month-even-though-i-hate-ma/transcript.md"
+transcript: "youtube/starter-story/2026-01-07_how-i-grew-my-app-to-13k-month-even-though-i-hate-ma/transcript.md"
 kind: founder_case
 speakers: [{name: "Banu", role: founder}, {name: "Pat Walls", role: host}]
 bias: "Starter Story bán Starter Story Build (bootcamp) và có mã giảm giá riêng cho Banu (`07:14`). Banu quảng bá SiteGPT; con số 13K MRR và 1 triệu lượt truy cập là lời founder kể."

@@ -5,7 +5,7 @@ channel: superwall
 title: 1,000 Hours of Studying The Most Profitable Apps in 17 Minutes
 date: 2026-09-23
 url: https://www.youtube.com/watch?v=0mOLs315i04
-transcript: superwall/youtube-transcript/superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md
+transcript: youtube/superwall/1000-hours-of-studying-the-most-profitable-apps-in-17-minutes/transcript.md
 kind: host_essay
 speakers:
 - name: Joseph Choi

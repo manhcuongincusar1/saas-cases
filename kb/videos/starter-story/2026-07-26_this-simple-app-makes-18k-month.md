@@ -5,7 +5,7 @@ channel: starter-story
 title: This Simple App Makes $18K/Month
 date: 2026-07-26
 url: https://www.youtube.com/watch?v=V_4kiR3R4QU
-transcript: starter-story-kb/videos/2026-07-26_this-simple-app-makes-18k-month/transcript.md
+transcript: youtube/starter-story/2026-07-26_this-simple-app-makes-18k-month/transcript.md
 kind: founder_case
 speakers:
 - name: Ryan

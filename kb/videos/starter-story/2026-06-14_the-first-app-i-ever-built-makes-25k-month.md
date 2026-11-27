@@ -5,7 +5,7 @@ channel: starter-story
 title: "The First App I Ever Built Makes $25K/Month"
 date: 2026-06-14
 url: https://www.youtube.com/watch?v=Q4k8JNYKJT0
-transcript: starter-story-kb/videos/2026-06-14_the-first-app-i-ever-built-makes-25k-month/transcript.md
+transcript: youtube/starter-story/2026-06-14_the-first-app-i-ever-built-makes-25k-month/transcript.md
 kind: founder_case
 speakers:
 - {name: Kian, role: founder}

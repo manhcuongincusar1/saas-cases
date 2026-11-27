@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built a $10K/Month App With This One System"
 date: 2026-06-21
 url: https://www.youtube.com/watch?v=-VlJIgj6gM4
-transcript: starter-story-kb/videos/2026-06-21_i-built-a-10k-month-app-with-this-one-system/transcript.md
+transcript: youtube/starter-story/2026-06-21_i-built-a-10k-month-app-with-this-one-system/transcript.md
 kind: founder_case
 speakers:
   - {name: On Neill, role: founder}

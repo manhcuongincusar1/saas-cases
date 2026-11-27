@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Used Reddit to Hit $17K MRR (With ZERO Audience)"
 date: 2025-07-09
 url: https://www.youtube.com/watch?v=BaWUPamqWlA
-transcript: starter-story-kb/videos/2025-07-09_how-i-used-reddit-to-hit-17k-mrr-with-zero-audience/transcript.md
+transcript: youtube/starter-story/2025-07-09_how-i-used-reddit-to-hit-17k-mrr-with-zero-audience/transcript.md
 kind: founder_case
 speakers: [{name: Diego, role: founder}, {name: Pat Walls, role: host}]
 bias: "Video có tài trợ TenWeb ở giữa và kêu gọi mua Starter Story Build ở cuối. Doanh thu và số lượt chỉ là lời founder, không có dashboard."

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How he makes $250K per month from a simple app (Letterly Breakdown)"
 date: 2025-11-24
 url: https://www.youtube.com/watch?v=wvYej-2KWDg
-transcript: starter-story-kb/videos/2025-11-24_how-he-makes-250k-per-month-from-a-simple-app-letter/transcript.md
+transcript: youtube/starter-story/2025-11-24_how-he-makes-250k-per-month-from-a-simple-app-letter/transcript.md
 kind: founder_case
 speakers:
 - name: Anton

@@ -5,7 +5,7 @@ channel: starter-story
 title: "How I Used Twitter to Hit $10K/Month"
 date: 2025-12-28
 url: https://www.youtube.com/watch?v=VYT-ip21P08
-transcript: starter-story-kb/videos/2025-12-28_how-i-used-twitter-to-hit-10k-month/transcript.md
+transcript: youtube/starter-story/2025-12-28_how-i-used-twitter-to-hit-10k-month/transcript.md
 kind: founder_case
 speakers: [{name: Rob Hallam, role: founder}, {name: Pat Walls, role: host}]
 bias: "Starter Story bán Personal Brand Playbook, chương trình Starter Story Build và accelerator (video có nhiều đoạn quảng cáo); Rob là ví dụ cho build in public. Số liệu là tự báo."

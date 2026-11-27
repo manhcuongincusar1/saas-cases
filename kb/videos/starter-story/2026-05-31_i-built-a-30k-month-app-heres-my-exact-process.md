@@ -5,7 +5,7 @@ channel: starter-story
 title: "I Built A $30K/Month App: Here's My Exact Process"
 date: 2026-05-31
 url: https://www.youtube.com/watch?v=P4QodeA_lQ0
-transcript: starter-story-kb/videos/2026-05-31_i-built-a-30k-month-app-heres-my-exact-process/transcript.md
+transcript: youtube/starter-story/2026-05-31_i-built-a-30k-month-app-heres-my-exact-process/transcript.md
 kind: founder_case
 speakers: [{name: Benji, role: founder}, {name: Pat Walls, role: host}, {name: Gus, role: host}]
 bias: "Benji quảng bá Snag (app của chính anh). Video và kênh Starter Story quảng bá Free iOS App Bootcamp (phễu bán khoá). Số dashboard được đọc trong video nhưng không kiểm chứng ngoài."

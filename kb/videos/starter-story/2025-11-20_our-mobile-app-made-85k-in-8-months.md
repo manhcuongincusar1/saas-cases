@@ -5,7 +5,7 @@ channel: starter-story
 title: "Our Mobile App Made $85K in 8 months"
 date: 2025-11-20
 url: https://www.youtube.com/watch?v=nsn94Ad47GY
-transcript: starter-story-kb/videos/2025-11-20_our-mobile-app-made-85k-in-8-months/transcript.md
+transcript: youtube/starter-story/2025-11-20_our-mobile-app-made-85k-in-8-months/transcript.md
 kind: founder_case
 speakers:
   - {name: Jack Sweeney, role: founder}

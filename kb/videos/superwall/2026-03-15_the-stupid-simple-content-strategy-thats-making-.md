@@ -5,7 +5,7 @@ channel: superwall
 title: The Stupid Simple Content Strategy That's Making Apps Go Viral
 date: 2026-03-15
 url: https://www.youtube.com/watch?v=I10xtUiXfeY
-transcript: superwall/youtube-transcript/superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md
+transcript: youtube/superwall/the-stupid-simple-content-strategy-thats-making-apps-go-viral/transcript.md
 kind: founder_case
 speakers:
 - name: Casper
