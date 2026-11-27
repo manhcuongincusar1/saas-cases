@@ -5,7 +5,7 @@ speaker: "Ben van Sprundel (Ben AI), chủ agency AI và cộng đồng AI Accel
 title: "Anthropic Just Dropped Claude for Small Businesses (44 Skills)"
 date: 2026-09-17
 url: https://www.youtube.com/watch?v=f_CC5GRbiYA
-transcript: youtube-other/BenAI92/2026-09-17_anthropic-just-dropped-claude-for-small-businesses-44-skills/transcript.md
+transcript: youtube/BenAI92/2026-09-17_anthropic-just-dropped-claude-for-small-businesses-44-skills/transcript.md
 views: 175957
 duration: "13:39"
 kind: product_walkthrough

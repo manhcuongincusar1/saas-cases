@@ -1,0 +1,32 @@
+{
+  "videoId": "Z-0Vf79GD3w",
+  "title": "How I built an app that makes $2,000 in one month (from scratch)",
+  "channel": "Arthur Spalanzani",
+  "channelHandle": "@arthurspalanzani",
+  "channelId": "UCNVltXzLgXHxy_ztIPeN4Iw",
+  "description": "Get more downloads on the App Store: https://appsprint.app/mac\n\nSee what drives app revenue: https://postback.sh\n\nSell & buy mobile apps with transparent data: http://grewit.app\n\nJoin the app founder community: https://appsprint.app/community\nBook a call with me 1-1: https://appsprint.app/work-together\n\nThe newsletter is where I write more of this:\nhttps://tap-and-swipe.com/?ref=yt-1\n\n---\n\nBe a guest on the podcast:\nhttps://tap-and-swipe.com/share\n\n---\n\nConnect with me:\nhttps://instagram.com/arthurspalanzani\nhttps://linkedin.com/in/arthur-spalanzani\nhttps://x.com/arthursbuilds\n\n---\n\nTimestamps:\n0:00 Intro\n1:28 Challenge\n\nTools I use:\n- Claude Code / Antigravity\n- React Native + Expo\n- RevenueCat\n- Posthog\n- Astro (ASO)\n\nLet's build.",
+  "duration": 3845,
+  "publishDate": "2026-01-10",
+  "viewCount": 397733,
+  "url": "https://www.youtube.com/watch?v=Z-0Vf79GD3w",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/Z-0Vf79GD3w/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Intro",
+      "start": 0,
+      "end": 88
+    },
+    {
+      "title": "Challenge",
+      "start": 88,
+      "end": 3845
+    }
+  ]
+}

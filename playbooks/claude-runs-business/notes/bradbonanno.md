@@ -5,7 +5,7 @@ speaker: "Brad Bonanno, kênh Practical AI, bán bootcamp/guide 'Claude for Foun
 title: "The 13 Claude Workflows That Run My Business"
 date: 2026-06-22
 url: https://www.youtube.com/watch?v=AkdFKnufNQo
-transcript: youtube-other/bradbonanno/2026-06-22_the-13-claude-workflows-that-run-my-business/transcript.md
+transcript: youtube/bradbonanno/2026-06-22_the-13-claude-workflows-that-run-my-business/transcript.md
 views: 6068
 duration: "13:53"
 kind: tutorial

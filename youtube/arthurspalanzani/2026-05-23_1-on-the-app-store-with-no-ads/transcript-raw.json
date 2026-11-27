@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Starc is an offline first budget tracking app uh powered by ondevice AI.",
+    "start": 0,
+    "duration": 5
+  },
+  {
+    "text": "It eventually became number one on the app store.",
+    "start": 5,
+    "duration": 3
+  },
+  {
+    "text": "Today's guest Brill built an app in a single weekend for University Talk to published it as a demo and people started paying for it.",
+    "start": 8,
+    "duration": 6
+  },
+  {
+    "text": "We're willing to u pay for something when there's no free trial.",
+    "start": 14,
+    "duration": 4
+  },
+  {
+    "text": "First month [music] $20,000 on iOS and Android. And this is not the usual free app with a payroll and onboarding conversion. No, this is a paid upfront",
+    "start": 18,
+    "duration": 8
+  },
+  {
+    "text": "app. That means that you have to pay before you download the app. This is a completely different game. That's why I wanted to share this story with you today. No paid ads, no complex marketing and no servers.",
+    "start": 26,
+    "duration": 9
+  },
+  {
+    "text": "A public Facebook group. It gets recommended to their friends or family or connections on Facebook. It just appears on their feed.",
+    "start": 35,
+    "duration": 7
+  },
+  {
+    "text": "So, in this episode, we're going to talk about how he built an app in a single weekend and made $20,000 his first month. Why pet apps with no [music] competition can top the charts easily.",
+    "start": 42,
+    "duration": 10
+  },
+  {
+    "text": "And finally, how he uses Facebook groups instead [music] of ped ads to grow. This is the Tapensoy podcast. I'm Arthur, founder of AppSprint, a mobile",
+    "start": 52,
+    "duration": 7
+  },
+  {
+    "text": "attribution tool for app founders scaling with paid ads. If you're running Apple search ads, Tik Tok ads, meta ads, or even Google ads and you don't know",
+    "start": 59,
+    "duration": 7
+  },
+  {
+    "text": "which campaign actually drive revenue, AppSrint is for you. You just have to connect your app, pick the event you want to optimize for and see which campaigns bring users who convert. And",
+    "start": 66,
+    "duration": 9
+  },
+  {
+    "text": "if you're a beginner launching your mobile app, you can also join AppSprint community. We are a group of app founders shipping together. We do three group calls per week and we are sharing",
+    "start": 75,
+    "duration": 8
+  },
+  {
+    "text": "what's working right now for us. that will be also in the description. Now let's go back to today's guest. So you built this app Tari in a single weekend.",
+    "start": 83,
+    "duration": 8
+  },
+  {
+    "text": "Can you tell us a bit more about what is Tari but also why you built this app?",
+    "start": 91,
+    "duration": 4
+  },
+  {
+    "text": "So Tarsy is an offline first budget tracking app [music] uh powered by ondevice AI um that's Apple intelligence",
+    "start": 95,
+    "duration": 8
+  },
+  {
+    "text": "and it allows uh users to track their finances from their [music] uh debit cards, credit cards and so on and with a",
+    "start": 103,
+    "duration": 9
+  },
+  {
+    "text": "lot more uh features. Now the reason why I built this app is I was invited to a talk at university about vibe coding and",
+    "start": 112,
+    "duration": 9
+  },
+  {
+    "text": "instead of uh presenting a slide or pitch deck I might as well show a demonstration of an app after sharing it",
+    "start": 121,
+    "duration": 7
+  },
+  {
+    "text": "eventually uh became number one on the app store and you built it in a single weekend which is crazy speed. What tools did you use? Probably AI tools.",
+    "start": 128,
+    "duration": 10
+  },
+  {
+    "text": "This was my first time building an app that is mascot driven. I used Nano Banana uh from Gemini. Um I used an",
+    "start": 138,
+    "duration": 8
+  },
+  {
+    "text": "reference image of Bulbasaur and uh I added a prompt to make it look like uh uh Tar which is an animal here in the",
+    "start": 146,
+    "duration": 7
+  },
+  {
+    "text": "Philippines and um give it a baseball cap, a t-shirt to make it uh look cute.",
+    "start": 153,
+    "duration": 5
+  },
+  {
+    "text": "For the development itself, I primarily use codeex. Um I have although I have some templates for um my React Native",
+    "start": 158,
+    "duration": 9
+  },
+  {
+    "text": "applications and then used codeex to quickly iterate [music] on what I wanted. I posted on my socials that I will be interviewing you and I",
+    "start": 167,
+    "duration": 8
+  },
+  {
+    "text": "asked if people had a few questions for you and I got a few times the same one.",
+    "start": 175,
+    "duration": 4
+  },
+  {
+    "text": "What did you use to create your app store screenshots because I think they look very nice and I was not the only one thinking [music] that.",
+    "start": 179,
+    "duration": 7
+  },
+  {
+    "text": "What I use for it is I just use Figma for the mockups. There there's a free plugin on Figma that I use. I use chat",
+    "start": 186,
+    "duration": 7
+  },
+  {
+    "text": "GPT to give me like um an outline of the the the heading title, the subtext. I",
+    "start": 193,
+    "duration": 7
+  },
+  {
+    "text": "took advantage of the um 10 screenshot limit. I just focus on the the features that would drive more uh users to",
+    "start": 200,
+    "duration": 8
+  },
+  {
+    "text": "[music] the app. Uh on the first I think the first three are quite important.",
+    "start": 208,
+    "duration": 4
+  },
+  {
+    "text": "What makes your story very unique is your monetization strategy. Instead of the regular free app with a bill and onboarding conversion, you've went on a",
+    "start": 212,
+    "duration": 8
+  },
+  {
+    "text": "completely different path. Your app is paid [music] upfront. Why did you do that?",
+    "start": 220,
+    "duration": 4
+  },
+  {
+    "text": "The truth is it was easier that way. I didn't have to set up separate payroll accounts or set up uh all those things.",
+    "start": 224,
+    "duration": 7
+  },
+  {
+    "text": "I just have or I just let App Store do the monetization part on it. No, no extra integration parts on my end like",
+    "start": 231,
+    "duration": 8
+  },
+  {
+    "text": "for Revenue Cat or for other payment providers. That was really primarily the main reason was speed. The second thing",
+    "start": 239,
+    "duration": 6
+  },
+  {
+    "text": "is since it was an experiment [music] and I found out that people were willing to um to pay for something when there's",
+    "start": 245,
+    "duration": 8
+  },
+  {
+    "text": "no free trial. So I I think part of the reason for that is users because the",
+    "start": 253,
+    "duration": 8
+  },
+  {
+    "text": "market right now are full of premium apps, right? That gives you like everything is a subscription now. And I feel like users",
+    "start": 261,
+    "duration": 8
+  },
+  {
+    "text": "feel like it's a breath of fresh air that there's a new app that uh gives you unlimited accounts, limited things you can do in the app and uh doesn't require",
+    "start": 269,
+    "duration": 9
+  },
+  {
+    "text": "a subscription. So that's uh I think a unique selling point as well.",
+    "start": 278,
+    "duration": 4
+  },
+  {
+    "text": "What's also really interesting is that the app is paid up front, but you also added some premium features inside the app behind the pay wall. So what is",
+    "start": 282,
+    "duration": 7
+  },
+  {
+    "text": "inside the app behind that pay wall? And also a second question, don't people think it's quite bad because they paid up front and they again have to pay",
+    "start": 289,
+    "duration": 8
+  },
+  {
+    "text": "inside the app. So how do you balance between the features that are accessible up front with a premium uh first payment",
+    "start": 297,
+    "duration": 7
+  },
+  {
+    "text": "and what is available after the pay wall conversion.",
+    "start": 304,
+    "duration": 3
+  },
+  {
+    "text": "The app is a paid app but it also has optional in-app purchases which has subscriptions. So the the reason it has",
+    "start": 307,
+    "duration": 7
+  },
+  {
+    "text": "subscriptions, it it has like cloud features where users upload their profiles, um bill splitting and and and",
+    "start": 314,
+    "duration": 8
+  },
+  {
+    "text": "and [music] a lot more like AI features and these services cost me money to operate. I'm not advertising it",
+    "start": 322,
+    "duration": 8
+  },
+  {
+    "text": "thoroughly that they should buy this. Uh the way I advertise it is [music] that it's optional quality of life features.",
+    "start": 330,
+    "duration": 6
+  },
+  {
+    "text": "They get to experience the full app even without purchasing purchasing it.",
+    "start": 336,
+    "duration": 4
+  },
+  {
+    "text": "Everything I advertise on the app from the app store description to the screenshots, they get that once [music]",
+    "start": 340,
+    "duration": 7
+  },
+  {
+    "text": "when they pay for the app. So I don't advertise the uh cloud features at all on the uh screenshots cuz that might be misleading to to customers, right?",
+    "start": 347,
+    "duration": 10
+  },
+  {
+    "text": "So because it's paid upfront, you do not have recurring revenue basically. What is your marketing strategy? Because you do not run any paid ads. So how do you",
+    "start": 357,
+    "duration": 9
+  },
+  {
+    "text": "get more and new users within Tarsy? There's a link in the settings. [music] Uh there's no feedback form um because I encourage users if",
+    "start": 366,
+    "duration": 9
+  },
+  {
+    "text": "they want to leave a feedback, they can [music] just use the app store um review. I added the link to a Facebook group, a public [music] Facebook group",
+    "start": 375,
+    "duration": 8
+  },
+  {
+    "text": "uh for the app where they can post their questions, suggestions, and feedback.",
+    "start": 383,
+    "duration": 3
+  },
+  {
+    "text": "The great thing about a public Facebook group when users interact with it, it gets recommended to their friends or",
+    "start": 386,
+    "duration": 7
+  },
+  {
+    "text": "family or connections on Facebook. It just appears on their feed. That's free um marketing for me. That has been",
+    "start": 393,
+    "duration": 8
+  },
+  {
+    "text": "really helpful for me. And I haven't really done any paid marketing. I just use what channels I have available mostly on Facebook and uh threads.",
+    "start": 401,
+    "duration": 11
+  },
+  {
+    "text": "You started your app completely offline, so without any databases for convenience, I guess. But do you plan to add a database and maybe features around",
+    "start": 412,
+    "duration": 8
+  },
+  {
+    "text": "APIs? I guess with the AI features, it's already the case, but you have more ideas around new feature integrations. Added now for the subscription tier.",
+    "start": 420,
+    "duration": 9
+  },
+  {
+    "text": "Users get to sync their data um and sync it across their multip multiple devices from Android or uh iOS. I have a server",
+    "start": 429,
+    "duration": 9
+  },
+  {
+    "text": "running and uh that's what drives these uh new features. Let's quickly talk about design because us as developer are",
+    "start": 438,
+    "duration": 7
+  },
+  {
+    "text": "usually pretty bad on that part. So, how do you get inspiration and how do you create your different components inside your app? There's a basic like prototype for it.",
+    "start": 445,
+    "duration": 9
+  },
+  {
+    "text": "Um, it it it actually was an iterative process. I don't use any prototyping tool or Figma. Um, I just re reiterate through the app, through the prompt.",
+    "start": 454,
+    "duration": 9
+  },
+  {
+    "text": "That way, it's faster for me um compared to designing it on a prototyping tool and then adding that design onto the code.",
+    "start": 463,
+    "duration": 9
+  },
+  {
+    "text": "You have a pretty interesting social feature inside your budgeting app. Can you tell us what it is and if it had [music] an impact uh on the traffic you",
+    "start": 472,
+    "duration": 7
+  },
+  {
+    "text": "got on the app because a social feature on a budgeting app is pretty unusual.",
+    "start": 479,
+    "duration": 4
+  },
+  {
+    "text": "Yeah. So, um, as a as a joke,",
+    "start": 483,
+    "duration": 4
+  },
+  {
+    "text": "[music]",
+    "start": 487,
+    "duration": 1
+  },
+  {
+    "text": "um, on the Facebook community, I, uh, I posted a feature that they haven't released yet where they get to share",
+    "start": 488,
+    "duration": 7
+  },
+  {
+    "text": "their spending [music] or their their expenses for the day, um, and like add it on their Instagram story, similar to",
+    "start": 495,
+    "duration": 7
+  },
+  {
+    "text": "Strava where you like post your runs per day. And it it had a lot of engagement",
+    "start": 502,
+    "duration": 7
+  },
+  {
+    "text": "[music]",
+    "start": 509,
+    "duration": 1
+  },
+  {
+    "text": "um from people uh giving laugh reacts or and so on and it drove so many shares",
+    "start": 510,
+    "duration": 6
+  },
+  {
+    "text": "and into the community and um but I still shipped it um in the latest update",
+    "start": 516,
+    "duration": 7
+  },
+  {
+    "text": "and [music] um but also the people also can share how much they save but there's no actual value it's just percentages",
+    "start": 523,
+    "duration": 8
+  },
+  {
+    "text": "um on their Instagram and then uh they post their stories and then also that uh leads to more conversions as well for",
+    "start": 531,
+    "duration": 8
+  },
+  {
+    "text": "the app cuz um I have my app name um as like a watermark on the on the social sharing feature and I feel like that helps as well.",
+    "start": 539,
+    "duration": 10
+  },
+  {
+    "text": "You're also both on iOS and Android. You told me that it took two to 3 weeks before releasing on Android, but do you think it's worth it to release your app",
+    "start": 549,
+    "duration": 8
+  },
+  {
+    "text": "and Android because a lot of developers are only focusing on iOS. What are your thoughts? So, do you adjust your price maybe a bit lower? How do you manage",
+    "start": 557,
+    "duration": 7
+  },
+  {
+    "text": "your your prices on Android? For me, it's worth it. Part of the reason why it I I got delayed on publishing to Android",
+    "start": 564,
+    "duration": 8
+  },
+  {
+    "text": "was there's a new requirement where you have or you need at least 12 users using the app for 14 days straight before you can publish it. I really had no plans",
+    "start": 572,
+    "duration": 9
+  },
+  {
+    "text": "before on publishing to Android. And uh I just put up a wait list uh just a simple Google form and I got 900 responses for the beta testing. So these",
+    "start": 581,
+    "duration": 9
+  },
+  {
+    "text": "are potential sales. And the funny thing is since they are beta testing, I would expect that they can use the app for free and I didn't know how to set that",
+    "start": 590,
+    "duration": 8
+  },
+  {
+    "text": "[music]",
+    "start": 598,
+    "duration": 2
+  },
+  {
+    "text": "and um they still purchased the app even though it's in beta. Uh that also drove sales uh even if the app hasn't been",
+    "start": 600,
+    "duration": 7
+  },
+  {
+    "text": "published yet. App is $2 less. Um the the reason for that is not because it's on Android. Uh the reason for that is",
+    "start": 607,
+    "duration": 8
+  },
+  {
+    "text": "because Android has fewer features than the one on iOS. [music] it lacks like the receipt scanning feature, Apple",
+    "start": 615,
+    "duration": 8
+  },
+  {
+    "text": "intelligence because those are not uh natively available on Android devices.",
+    "start": 623,
+    "duration": 4
+  },
+  {
+    "text": "So, I felt like that was a justifiable um price adjustment for for for them.",
+    "start": 627,
+    "duration": 6
+  },
+  {
+    "text": "You've now built a second app, which is a trip planner app, I would say. Did you follow the exact same playbook?",
+    "start": 633,
+    "duration": 6
+  },
+  {
+    "text": "I did. I did. Um and it's also the number one travel app on the paid category, which meant my strategy",
+    "start": 639,
+    "duration": 8
+  },
+  {
+    "text": "worked. um there's less competition for paid apps. Um and then uh I I built a",
+    "start": 647,
+    "duration": 8
+  },
+  {
+    "text": "community around it as well. Uh but one thing that's different about this one is I didn't have the bandwidth to like",
+    "start": 655,
+    "duration": 7
+  },
+  {
+    "text": "handle two apps anymore. Um cuz I I also have a third app incoming. [music] Um I delegated to some of it uh some of the",
+    "start": 662,
+    "duration": 9
+  },
+  {
+    "text": "development uh to my friends for some equity and uh they're the ones uh maintaining the community and adding other features for that as well.",
+    "start": 671,
+    "duration": 9
+  },
+  {
+    "text": "That's amazing. Now [music] the interesting part can you share with us some numbers? So maybe your upstall connect dashboard.",
+    "start": 680,
+    "duration": 6
+  },
+  {
+    "text": "So the app was published um if I'm not mistaken last month March 17. Um it app",
+    "start": 686,
+    "duration": 8
+  },
+  {
+    "text": "review was taking some time before when when it's a new app. Um right now it's",
+    "start": 694,
+    "duration": 7
+  },
+  {
+    "text": "sitting at 14.9 [music] um USD uh for for like a month or more. And",
+    "start": 701,
+    "duration": 9
+  },
+  {
+    "text": "that's just for iOS uh for for [music] the app.",
+    "start": 710,
+    "duration": 3
+  },
+  {
+    "text": "And in total with iOS and Android, how much? I think around 19 or 20 there's fewer sales are on uh Google Play and uh it's just been around for 3 weeks.",
+    "start": 713,
+    "duration": 12
+  },
+  {
+    "text": "[music]",
+    "start": 725,
+    "duration": 0
+  },
+  {
+    "text": "Okay, that that's crazy. Do you plan to actually extend your current Facebook community around new languages? For instance, Spanish or I don't know.",
+    "start": 725,
+    "duration": 7
+  },
+  {
+    "text": "Uh definitely um localization is in the works. My um my but uh I'm starting first with a um popular Asian countries.",
+    "start": 732,
+    "duration": 10
+  },
+  {
+    "text": "Um I'm adding Japanese support um Chinese support and then eventually go into the other uh markets.",
+    "start": 742,
+    "duration": 7
+  },
+  {
+    "text": "And my last question that I ask to every guest, would you have any tips to share with the audience? Because we have a lot of builders actually [music] they are",
+    "start": 749,
+    "duration": 8
+  },
+  {
+    "text": "really passionate about building apps, building products, but sometimes they struggle on the revenue part. So what would be a cool tip to share with them?",
+    "start": 757,
+    "duration": 8
+  },
+  {
+    "text": "I saw a quote about this. If [music] you think that your your app looks good, then you've probably shipped too late.",
+    "start": 765,
+    "duration": 8
+  },
+  {
+    "text": "[music] And that's the the thing about my app right now is um I get a lot of flak from other developers for um",
+    "start": 773,
+    "duration": 9
+  },
+  {
+    "text": "publishing my app too early without proper testing and so on. [music] And that's the thing um with AI, I get",
+    "start": 782,
+    "duration": 7
+  },
+  {
+    "text": "to iterate fast based on feedback",
+    "start": 789,
+    "duration": 2
+  },
+  {
+    "text": "[music]",
+    "start": 791,
+    "duration": 0
+  },
+  {
+    "text": "and to validate the idea first compared to um other developers out there who um who have clean code but zero sales. Uh",
+    "start": 791,
+    "duration": 9
+  },
+  {
+    "text": "AI is really an amplifier. Um it gets me to um validate my ideas fast and uh to",
+    "start": 800,
+    "duration": 8
+  },
+  {
+    "text": "to builders are out there looking to do the same. um just ju just just shift",
+    "start": 808,
+    "duration": 6
+  },
+  {
+    "text": "your idea. Uh cuz the the only people validate validate it would be the ones who are going to who's going to be using",
+    "start": 814,
+    "duration": 8
+  },
+  {
+    "text": "um your app and it's never going to be perfect. It's always going to be a work in progress. So uh yeah, just you know ship it and let the world uh see what you've built.",
+    "start": 822,
+    "duration": 10
+  },
+  {
+    "text": "Thank you so much for everything. Thank you. Thank you, Arthur.",
+    "start": 832,
+    "duration": 2
+  },
+  {
+    "text": "Don't forget to check out AppSrint if you're currently running paid ads and the community [music] if you want to connect with other app founders. both links in the description.",
+    "start": 834,
+    "duration": 8
+  }
+]

@@ -5,7 +5,7 @@ speaker: "Matt Gray, founder Founder OS (creator/educator kinh doanh)"
 title: "I built a complete \"business operating system\" using claude code"
 date: 2026-05-29
 url: https://www.youtube.com/watch?v=3Bfx4osqbfE
-transcript: youtube-other/realmattgray/2026-05-29_i-built-a-complete-business-operating-system-using-claude-code/transcript.md
+transcript: youtube/realmattgray/2026-05-29_i-built-a-complete-business-operating-system-using-claude-code/transcript.md
 views: 57834
 duration: "19:01"
 kind: product_walkthrough

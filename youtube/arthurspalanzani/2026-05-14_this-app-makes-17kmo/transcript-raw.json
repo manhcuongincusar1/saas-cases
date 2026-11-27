@@ -1,0 +1,612 @@
+[
+  {
+    "text": "If our business is not doing a few millions per year, there's no reliable way of us going into it full-time.",
+    "start": 0,
+    "duration": 5
+  },
+  {
+    "text": "Should you quit your job to build an app? My guest today, Alex A, makes over $17,000 a month from an app he built on the side with his co-founder, Max. We",
+    "start": 5,
+    "duration": 9
+  },
+  {
+    "text": "reach $17,000 in the last month, and neither of them has quit their job.",
+    "start": 14,
+    "duration": 4
+  },
+  {
+    "text": "So, in this episode, we're going to talk about how he balances building a real business while keeping his 9 to5 without losing his mind. what he learned after",
+    "start": 18,
+    "duration": 8
+  },
+  {
+    "text": "trying to hire four different people to do his marketing and why it failed every single time.",
+    "start": 26,
+    "duration": 4
+  },
+  {
+    "text": "Distribution, that's the game. Product is okay. Often product doesn't even matter that much.",
+    "start": 30,
+    "duration": 5
+  },
+  {
+    "text": "And finally, what he tell any developer who want to start building on the side.",
+    "start": 35,
+    "duration": 4
+  },
+  {
+    "text": "This is Tap and Swipe where mobile app builders share the real story behind their apps. Hey Alex, thanks for joining us today in that first episode of that",
+    "start": 39,
+    "duration": 7
+  },
+  {
+    "text": "podcast. First, can you tell me a bit about yourself and what are you building on the site?",
+    "start": 46,
+    "duration": 5
+  },
+  {
+    "text": "Hi, I'm Alex. I'm a software engineer and I'm right now working in a trading firm supporting other teams and traders doing their job better and simpler.",
+    "start": 51,
+    "duration": 12
+  },
+  {
+    "text": "You told me that you spent years building apps and never finishing them. What finally changed?",
+    "start": 63,
+    "duration": 5
+  },
+  {
+    "text": "There's no one right way of doing things. You just do it whatever way works and it's [music] fine. Being pragmatic is a skill to learn for sure",
+    "start": 68,
+    "duration": 8
+  },
+  {
+    "text": "that did not come naturally. But without this like you can't do anything. So it's unavoidable. So you're currently building an app called Everize. What is it for and how did you get the idea?",
+    "start": 76,
+    "duration": 11
+  },
+  {
+    "text": "Uh this is a video recording app, a teleprompter app. Uh the main functionality is you have text scrolling",
+    "start": 87,
+    "duration": 8
+  },
+  {
+    "text": "on the screen and at the same time the app records yourself. So you just read the text off the screen uh without needing to remember. That was not my idea. I'm working with my partner Max.",
+    "start": 95,
+    "duration": 11
+  },
+  {
+    "text": "He came to me with the idea and the reason he had it is he was giving a talk at the mobile developer conference",
+    "start": 106,
+    "duration": 10
+  },
+  {
+    "text": "showcasing some swift UI design, animation, navigation capabilities, something like this.",
+    "start": 116,
+    "duration": 5
+  },
+  {
+    "text": "Perfect. Do you want to showcase the app so we can see how it looks?",
+    "start": 121,
+    "duration": 4
+  },
+  {
+    "text": "Okay. So, let me show you how the app actually works. Uh, you start from the script screen. Here you keep all the",
+    "start": 125,
+    "duration": 7
+  },
+  {
+    "text": "notes of what you might want to record later. Uh it's a simple note takingaking interface. So you edit the things here.",
+    "start": 132,
+    "duration": 8
+  },
+  {
+    "text": "Uh once you are done, you click the record button and you're taken to the camera screen. Here you see the script that you've selected and there's a few",
+    "start": 140,
+    "duration": 7
+  },
+  {
+    "text": "settings such as the text size, the background, and the scrolling speed so",
+    "start": 147,
+    "duration": 7
+  },
+  {
+    "text": "it matches your pace. Uh once you've set it up, uh there's a few video quality settings such as uh 60fps, 4K if you",
+    "start": 154,
+    "duration": 9
+  },
+  {
+    "text": "want to record high quality stuff and you start recording. Uh once the recording has started, uh the script starts automatically scrolling.",
+    "start": 163,
+    "duration": 9
+  },
+  {
+    "text": "So now let's talk about the numbers. Uh what do you want to share with us first?",
+    "start": 172,
+    "duration": 5
+  },
+  {
+    "text": "Is the app crossplatform and what are your revenue download numbers or whatever you you'd like to share? Uh so",
+    "start": 177,
+    "duration": 8
+  },
+  {
+    "text": "the app is built twice natively for two platforms iOS and Android. So no workarounds there. And for the numbers",
+    "start": 185,
+    "duration": 9
+  },
+  {
+    "text": "to share, I'd like to share the revenue over the last 30 days. So we reached",
+    "start": 194,
+    "duration": 6
+  },
+  {
+    "text": "$17,000 in the last month, which is pretty great for a side project, but ambitions are way higher than this. And",
+    "start": 200,
+    "duration": 9
+  },
+  {
+    "text": "on this graph you can see that we've been ignoring Android for too long and only recently it started picking up as",
+    "start": 209,
+    "duration": 7
+  },
+  {
+    "text": "well. So now we are committed to growing both of the platforms.",
+    "start": 216,
+    "duration": 4
+  },
+  {
+    "text": "Also what are your thoughts around Android because a lot of people are only talking about iOS and I'm the first one to do that. I have maybe 95% of my",
+    "start": 220,
+    "duration": 9
+  },
+  {
+    "text": "revenue coming from the app store. Do you think there is still money to make on Android?",
+    "start": 229,
+    "duration": 4
+  },
+  {
+    "text": "For a few years we've been going with the idea that Android users don't pay.",
+    "start": 233,
+    "duration": 4
+  },
+  {
+    "text": "So let's not focus. It's there. But then we realized actually that's not true.",
+    "start": 237,
+    "duration": 5
+  },
+  {
+    "text": "Let's do a proper test. And once we did a proper test, we're like what were we doing this two years? People are less",
+    "start": 242,
+    "duration": 8
+  },
+  {
+    "text": "willing to pay there. So if you find if you end up getting a lot of wrong people on Android, you'll get a bunch of",
+    "start": 250,
+    "duration": 7
+  },
+  {
+    "text": "one-star ratings that hey, the app is paid one star. First, I would probably start with iOS. If you're doing",
+    "start": 257,
+    "duration": 7
+  },
+  {
+    "text": "crossplatform, then Android is just worth launching and testing. If you're doing two native apps, that's a lot of",
+    "start": 264,
+    "duration": 9
+  },
+  {
+    "text": "effort depending on the complexity of the app. Like we've been building a preAI era, so we needed to figure it all out by hand. That was a lot of work.",
+    "start": 273,
+    "duration": 10
+  },
+  {
+    "text": "How much time do you spend on marketing compared to regular development?",
+    "start": 283,
+    "duration": 3
+  },
+  {
+    "text": "The main things we are doing now is optimizing the funnel and the pricing.",
+    "start": 286,
+    "duration": 5
+  },
+  {
+    "text": "So these are the small things that actually affect the acquisition efforts because if you start converting users",
+    "start": 291,
+    "duration": 7
+  },
+  {
+    "text": "better or you are able to take more money from them up front, it means you can spend more money on ads [music] which means you can grow faster.",
+    "start": 298,
+    "duration": 9
+  },
+  {
+    "text": "I heard a lot of people from my community and just online telling that they were struggling to get user feedbacks. How do you handle user",
+    "start": 307,
+    "duration": 9
+  },
+  {
+    "text": "feedbacks and how do you integrate it in your new feature request? There are lots of libraries to handle that. For instance, how does it work in your app?",
+    "start": 316,
+    "duration": 7
+  },
+  {
+    "text": "So, we've actually pushed it to limit in the past. We had a banner in the app and some push notifications. They were",
+    "start": 323,
+    "duration": 7
+  },
+  {
+    "text": "saying book a call with us and get 3 months free and people were booking these calls. So, we just bypassed all",
+    "start": 330,
+    "duration": 7
+  },
+  {
+    "text": "these layers with like text mails back and forth. We're just directly talking to people. Uh that works if you have we",
+    "start": 337,
+    "duration": 9
+  },
+  {
+    "text": "didn't even have that much traffic back then. That's how I learned about that it's not just bloggers and content creators. It's actually for the most",
+    "start": 346,
+    "duration": 8
+  },
+  {
+    "text": "part business owners who are trying to make content. Uh we do have inapp feedback just over the email that works",
+    "start": 354,
+    "duration": 8
+  },
+  {
+    "text": "okay. Uh we had like just inapp popup that sends it to our servers as well but it doesn't really matter. It works",
+    "start": 362,
+    "duration": 7
+  },
+  {
+    "text": "roughly the same. Uh it's a loweffort thing. Uh [music] so you get the feedback you write it down. Once you have like pan same feedbacks, you might",
+    "start": 369,
+    "duration": 8
+  },
+  {
+    "text": "want [music] to think about uh implementing some features. For example, for us, it's uh Bluetooth microphones uh",
+    "start": 377,
+    "duration": 10
+  },
+  {
+    "text": "used to not work and now we made them work cuz people were complaining. I that might be actually still in flight. I don't know. It's been released. The work has been done.",
+    "start": 387,
+    "duration": 9
+  },
+  {
+    "text": "So, you have your day job and your side projects. How do you manage your time without going insane?",
+    "start": 396,
+    "duration": 5
+  },
+  {
+    "text": "So, I think there's multiple components here. Uh, the big one is personality.",
+    "start": 401,
+    "duration": 5
+  },
+  {
+    "text": "Uh, I'm pretty lame and boring. I'm totally happy just being at home glued to my laptop doing stuff. It really helps to do stuff that you don't hate.",
+    "start": 406,
+    "duration": 11
+  },
+  {
+    "text": "So, it's easier to get going. Luckily, my wife is also okay with this, at least for now. Maybe that will change over time.",
+    "start": 417,
+    "duration": 8
+  },
+  {
+    "text": "So, your app is making some cash flow.",
+    "start": 425,
+    "duration": 2
+  },
+  {
+    "text": "You have some money. Have you ever thought of quitting your day job? our [music] business is not doing a few millions per year. There's no reliable",
+    "start": 427,
+    "duration": 8
+  },
+  {
+    "text": "way of us going into it full-time. The peace of mind versus like when you're",
+    "start": 435,
+    "duration": 6
+  },
+  {
+    "text": "fully into your business. Uh every day probably feels like a roller coaster like oh I'm doing awesome the next day",
+    "start": 441,
+    "duration": 8
+  },
+  {
+    "text": "everything is falling apart and a job that like is the exact opposite of that.",
+    "start": 449,
+    "duration": 6
+  },
+  {
+    "text": "Being an employee actually comes with a lot of benefits, especially when it comes [music] to sustainability and peace of mind.",
+    "start": 455,
+    "duration": 7
+  },
+  {
+    "text": "Though, is it still a goal to build an app so big that you can quit your day job?",
+    "start": 462,
+    "duration": 5
+  },
+  {
+    "text": "It is a goal to build a business that you can go fully into. It is not just one product necessarily that would take",
+    "start": 467,
+    "duration": 7
+  },
+  {
+    "text": "us there. In fact, if it's 10 different products, it's better cuz it's diversified. There's less risk.",
+    "start": 474,
+    "duration": 6
+  },
+  {
+    "text": "You told me a few times that marketing was a science. What do you mean by that?",
+    "start": 480,
+    "duration": 5
+  },
+  {
+    "text": "Yeah, I say pseudo science because I think it's a pretty good word for [music] it. Coming from a technical background, we often expect some",
+    "start": 485,
+    "duration": 7
+  },
+  {
+    "text": "solution, some problems to have specific solutions like there's three ways. This is the benefit of this one. This is the",
+    "start": 492,
+    "duration": 8
+  },
+  {
+    "text": "downside of this one. It's like very very clear. In marketing, there's no one",
+    "start": 500,
+    "duration": 6
+  },
+  {
+    "text": "book that would explain how all the ad cabinets work. as an example. Uh right now we decided that uh the best way for",
+    "start": 506,
+    "duration": 9
+  },
+  {
+    "text": "us to master this craft is to get consultations from the experts. And guess what? If you talk to three people",
+    "start": 515,
+    "duration": 7
+  },
+  {
+    "text": "about uh configuring and running meta ads for iOS apps, uh you'll get three contra completely contradicting answers.",
+    "start": 522,
+    "duration": 9
+  },
+  {
+    "text": "And this is the this is very confusing at the start, but then you just realize that okay, maybe all three of these ways",
+    "start": 531,
+    "duration": 8
+  },
+  {
+    "text": "can work. and you can just try and see which one you pick. So there's no, now I realize there's no point to expect a",
+    "start": 539,
+    "duration": 8
+  },
+  {
+    "text": "cohesive picture where everything makes sense. Nothing will make sense. Everyone will have their own opinions that contradict each other. No one truly",
+    "start": 547,
+    "duration": 8
+  },
+  {
+    "text": "understands how all of these big marketing machines work, especially the algorithms that change all the time. And [music] you just got to try things",
+    "start": 555,
+    "duration": 8
+  },
+  {
+    "text": "without overthinking the I call the technicalities and small. Are you running a test inside your app? I mean,",
+    "start": 563,
+    "duration": 8
+  },
+  {
+    "text": "you told us that you were trying different price points, but what worked?",
+    "start": 571,
+    "duration": 5
+  },
+  {
+    "text": "What did you try? Because a lot of people that I talked to see so many things to AB test like the onboarding,",
+    "start": 576,
+    "duration": 6
+  },
+  {
+    "text": "the pay wall, the app store page, like a lot of different stuff. What did you try and what worked for you? You won't get any significant results.",
+    "start": 582,
+    "duration": 9
+  },
+  {
+    "text": "You don't have enough traffic. You need like at least 100 purchases on each to drive meaningful conclusions. double your price and see what happens. Like",
+    "start": 591,
+    "duration": 9
+  },
+  {
+    "text": "that's a pretty drastic change. I tried the thing with the toggle like enable free trial. It did not make any difference.",
+    "start": 600,
+    "duration": 7
+  },
+  {
+    "text": "We talk a lot about AB testing things inside the app, but have you ever tried AB testing your store page? So the app icon and the screenshots",
+    "start": 607,
+    "duration": 8
+  },
+  {
+    "text": "haven't tried it. Yes, the screenshots do matter a lot. I believe uh we haven't tested it. No, which is a one of the big",
+    "start": 615,
+    "duration": 9
+  },
+  {
+    "text": "missed opportunities. custom product pages. Some founders achieved like crazy conversion rates.",
+    "start": 624,
+    "duration": 6
+  },
+  {
+    "text": "That's one thing that I found and just changing my app icon, trying to increase the contrast with the logo on it and the",
+    "start": 630,
+    "duration": 8
+  },
+  {
+    "text": "background color double my conversion literally. If someone is watching this and has a regular dev day job, but they",
+    "start": 638,
+    "duration": 7
+  },
+  {
+    "text": "would like to launch their site project, their app, and maybe launch a business, what would be your different tips or what do they need to know to get",
+    "start": 645,
+    "duration": 7
+  },
+  {
+    "text": "started? forget everything you've learned. [laughter] It's not a very useful tip, right? Uh",
+    "start": 652,
+    "duration": 8
+  },
+  {
+    "text": "I'm coming from the perspective that if you're doing a full-time software engineer jobs, you've been learning software engineer for quite some time.",
+    "start": 660,
+    "duration": 7
+  },
+  {
+    "text": "[music] You think you know what's good, what's bad, and so on. It's totally different when you work on your own.",
+    "start": 667,
+    "duration": 6
+  },
+  {
+    "text": "Like most of these things don't really matter. The only thing that matters is you just get it over the line. And second thing is like distribution.",
+    "start": 673,
+    "duration": 10
+  },
+  {
+    "text": "That's the game. Product is okay. Often product doesn't even matter that much.",
+    "start": 683,
+    "duration": 5
+  },
+  {
+    "text": "And for technical people like it's a really hard build as well cuz okay we're going to obsess about building it. It's",
+    "start": 688,
+    "duration": 8
+  },
+  {
+    "text": "super resilient, super great. Maybe even design maybe it's like super pretty. But in the end distribution is what matters.",
+    "start": 696,
+    "duration": 7
+  },
+  {
+    "text": "And this is the hardest one to approach because it's so far from [music] what we do as software engineers. Uh the closest",
+    "start": 703,
+    "duration": 9
+  },
+  {
+    "text": "one I found is paid acquisition cuz it's the strict formula. You follow it.",
+    "start": 712,
+    "duration": 5
+  },
+  {
+    "text": "There's of course a bunch of ambiguity, but it's still an equation that you need to solve. Uh what you're doing with the",
+    "start": 717,
+    "duration": 7
+  },
+  {
+    "text": "organic stuff, that's next level for me cuz it's even more vague, even more ambiguous. Organic content is literally free.",
+    "start": 724,
+    "duration": 8
+  },
+  {
+    "text": "Exactly.",
+    "start": 732,
+    "duration": 1
+  },
+  {
+    "text": "The margins are like you can push them only so far. With organic, if you find something that works like it it can just",
+    "start": 733,
+    "duration": 8
+  },
+  {
+    "text": "give you lots of free things without the limiting uh like return and ad spend. So it has a lot of potential in my eyes.",
+    "start": 741,
+    "duration": 9
+  },
+  {
+    "text": "It's just a lot harder to grasp. As an engineer, I think it's way harder to think um organic content, for instance,",
+    "start": 750,
+    "duration": 7
+  },
+  {
+    "text": "launching a new Instagram account, launching a new page, and trying to post content because there are lots of codes that we don't fully understand around",
+    "start": 757,
+    "duration": 10
+  },
+  {
+    "text": "how to create it, how to create trendy content. There are lots of guys talking about how to optimize it on on X for instance, but I think it's super hard to",
+    "start": 767,
+    "duration": 9
+  },
+  {
+    "text": "do than bad ads. One thing, one thing I want to say here is there may be an illusion that like if you create an Instagram page and post once a week, something will happen. Absolutely not.",
+    "start": 776,
+    "duration": 10
+  },
+  {
+    "text": "Like if you're doing content, it needs to be a lot of content and very very consistently. Uh and it's just trying to",
+    "start": 786,
+    "duration": 7
+  },
+  {
+    "text": "increase your chances. So uh if you are on your own and you need to produce lots of content, you need to find a way not",
+    "start": 793,
+    "duration": 8
+  },
+  {
+    "text": "only how to like build a product but also how much time do you need for example to post at least like one piece",
+    "start": 801,
+    "duration": 7
+  },
+  {
+    "text": "of content per day in three networks. So that's what your life is becoming basically if you choose this route. But",
+    "start": 808,
+    "duration": 8
+  },
+  {
+    "text": "the good side is that you don't need lots of upfront investment in terms of okay if you want to run ads like if you",
+    "start": 816,
+    "duration": 7
+  },
+  {
+    "text": "don't have a few spare thousand in the bank it's pretty hard to do anything but with organic you can try it.",
+    "start": 823,
+    "duration": 6
+  },
+  {
+    "text": "Sure. And you can also have the hybrid approach by doing organic content and when some piece of content outperforms",
+    "start": 829,
+    "duration": 7
+  },
+  {
+    "text": "everything on your page you start to put money on it. That's what I do because I know that my CPM would be lower that my",
+    "start": 836,
+    "duration": 8
+  },
+  {
+    "text": "CPC will also be lower. So that's the approach I have because I started with literally no money. So I had to make money first without any upfront investment.",
+    "start": 844,
+    "duration": 9
+  },
+  {
+    "text": "Talking about pseudocience, you can find people who will argue with you. Think that performs well organically. Does not mean that it will perform well in the",
+    "start": 853,
+    "duration": 8
+  },
+  {
+    "text": "ads. I've heard this opinion so many times.",
+    "start": 861,
+    "duration": 2
+  },
+  {
+    "text": "I think we're done. Thank you so much for spending a bit of time with me.",
+    "start": 863,
+    "duration": 5
+  },
+  {
+    "text": "There is lots of value in in that podcast. So thanks a lot.",
+    "start": 868,
+    "duration": 4
+  }
+]

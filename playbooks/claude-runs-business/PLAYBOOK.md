@@ -1,7 +1,7 @@
 # Playbook: để Claude chạy business, nhất là marketing
 
 > Chưng cất ngày 24/11/2026 từ 13 video của truy vấn YouTube `claude run my business` (85 kết quả, giữ 13 video có người thật vận hành business hoặc thử nghiệm thật; bỏ tutorial nhập môn).
-> Dữ liệu gốc: `youtube-other/<kênh>/…/transcript.md` (đã đối chiếu SHA-256). Note từng video: `notes/<kênh>.md`. Mốc `[hh:mm:ss]` trỏ vào transcript.
+> Dữ liệu gốc: `youtube/<kênh>/…/transcript.md` (đã đối chiếu SHA-256). Note từng video: `notes/<kênh>.md`. Mốc `[hh:mm:ss]` trỏ vào transcript.
 > Góc nhìn: solo founder bán SaaS/app cho khách global, ưu tiên tăng trưởng organic.
 
 ---

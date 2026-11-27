@@ -5,7 +5,7 @@ speaker: "Các nhà nghiên cứu Anthropic và Andon Labs (không gọi tên tr
 title: "Claude ran a business in our office"
 date: 2025-12-18
 url: https://www.youtube.com/watch?v=5KTHvKCrQ00
-transcript: youtube-other/anthropic-ai/2025-12-18_claude-ran-a-business-in-our-office/transcript.md
+transcript: youtube/anthropic-ai/2025-12-18_claude-ran-a-business-in-our-office/transcript.md
 views: 677499
 duration: "06:10"
 kind: experiment

@@ -5,7 +5,7 @@ channel: jason-lee
 title: "How these $100K/mo apps actually get users (New Strategy)"
 date: 2026-09-23
 url: https://www.youtube.com/watch?v=qGIWJBw1dyU
-transcript: youtube-other/jasonleefinance/2026-09-23_how-these-100kmo-apps-actually-get-users-new-strategy/transcript.md
+transcript: youtube/jasonleefinance/2026-09-23_how-these-100kmo-apps-actually-get-users-new-strategy/transcript.md
 kind: expert_talk
 speakers:
   - {name: Jason Lee, role: expert}

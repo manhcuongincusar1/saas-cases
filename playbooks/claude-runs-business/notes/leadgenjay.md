@@ -5,7 +5,7 @@ speaker: "Jay (Lead Gen Jay), chủ agency cold email + software + cộng đồn
 title: "How I ACTUALLY Run My $12 Million Business with Claude Code"
 date: 2026-07-23
 url: https://www.youtube.com/watch?v=wIp-DukYmaU
-transcript: youtube-other/leadgenjay/2026-07-23_how-i-actually-run-my-12-million-business-with-claude-code/transcript.md
+transcript: youtube/leadgenjay/2026-07-23_how-i-actually-run-my-12-million-business-with-claude-code/transcript.md
 views: 4432
 duration: "37:20"
 kind: practitioner

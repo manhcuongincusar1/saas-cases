@@ -1,0 +1,77 @@
+{
+  "videoId": "f14ZhFcrfnA",
+  "title": "My second app made $2,443 last month (my ASO playbook)",
+  "channel": "Arthur Spalanzani",
+  "channelHandle": "@arthurspalanzani",
+  "channelId": "UCNVltXzLgXHxy_ztIPeN4Iw",
+  "description": "Get more downloads on the App Store: https://appsprint.app/mac\n\nSee what drives app revenue: https://postback.sh\n\nSell & buy mobile apps with transparent data: http://grewit.app\n\nJoin the app founder community: https://appsprint.app/community\nBook a call with me 1-1: https://appsprint.app/work-together\n\nThe newsletter is where I write more of this:\nhttps://tap-and-swipe.com/?ref=yt-3\n\n---\n\nBe a guest on the podcast:\nhttps://tap-and-swipe.com/share\n\n---\n\nConnect with me:\nhttps://instagram.com/arthurspalanzani\nhttps://linkedin.com/in/arthur-spalanzani\nhttps://x.com/arthursbuilds\n\n---\n\nLet's build.",
+  "duration": 1098,
+  "publishDate": "2026-03-19",
+  "viewCount": 63010,
+  "url": "https://www.youtube.com/watch?v=f14ZhFcrfnA",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/f14ZhFcrfnA/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "Introduction and ASO overview",
+      "start": 0,
+      "end": 62
+    },
+    {
+      "title": "Defining ASO and SEO basics",
+      "start": 62,
+      "end": 127
+    },
+    {
+      "title": "Keywords and app metadata",
+      "start": 127,
+      "end": 201
+    },
+    {
+      "title": "Influencing ASO with reviews",
+      "start": 201,
+      "end": 267
+    },
+    {
+      "title": "Using ASO tools for research",
+      "start": 267,
+      "end": 464
+    },
+    {
+      "title": "Optimizing app store listings",
+      "start": 464,
+      "end": 580
+    },
+    {
+      "title": "Advanced US matrix localization",
+      "start": 580,
+      "end": 646
+    },
+    {
+      "title": "Iterating ASO and testing",
+      "start": 646,
+      "end": 713
+    },
+    {
+      "title": "Optimizing screenshots and icons",
+      "start": 713,
+      "end": 788
+    },
+    {
+      "title": "Apple search ads strategy",
+      "start": 788,
+      "end": 946
+    },
+    {
+      "title": "ASO marathon recap",
+      "start": 946,
+      "end": 1098
+    }
+  ]
+}

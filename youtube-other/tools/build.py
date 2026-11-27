@@ -1,4 +1,4 @@
-"""Build youtube-other/<handle>/<date>_<slug>/ folders from Chrome-panel raw JSON + yt-dlp meta.
+"""Build youtube/<handle>/<date>_<slug>/ folders from Chrome-panel raw JSON + yt-dlp meta.
 
 python3 -I build.py <scratch_dir> <out_root> <id> [<id> ...]
   scratch_dir has raw/<id>.json (from grab.js), meta/<id>.json (yt-dlp -j), covers/<id>.jpg

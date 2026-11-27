@@ -5,7 +5,7 @@ channel: alex-slater
 title: no one teaches this, so I’m leaking my $7.5M app blueprint (6+ hours)
 date: 2026-11-14
 url: https://www.youtube.com/watch?v=FvY8RZHTwTU
-transcript: youtube-other/alexsllater/2026-11-14_no-one-teaches-this-so-im-leaking-my-75m-app-blueprint-6-hours/transcript.md
+transcript: youtube/alexsllater/2026-11-14_no-one-teaches-this-so-im-leaking-my-75m-app-blueprint-6-hours/transcript.md
 kind: founder_case
 speakers:
 - name: Alex Slater

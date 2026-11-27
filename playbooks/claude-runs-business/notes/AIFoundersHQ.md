@@ -5,7 +5,7 @@ speaker: "Người dẫn kênh AI Founders (tên không nêu trong transcript; n
 title: "I Spent 60 Minutes Onboarding Claude. Now It Runs My Business."
 date: 2026-04-24
 url: https://www.youtube.com/watch?v=rJSdQ9pLkas
-transcript: youtube-other/AIFoundersHQ/2026-04-24_i-spent-60-minutes-onboarding-claude-now-it-runs-my-business/transcript.md
+transcript: youtube/AIFoundersHQ/2026-04-24_i-spent-60-minutes-onboarding-claude-now-it-runs-my-business/transcript.md
 views: 170940
 duration: "15:26"
 kind: tutorial

@@ -1,0 +1,747 @@
+[
+  {
+    "text": "Tier three countries tend to be the cheapest with the most purchased power.",
+    "start": 0,
+    "duration": 4
+  },
+  {
+    "text": "I do believe that if you want to really really optimize your budget, start with tier 2 and tier three countries and just never stop testing.",
+    "start": 4,
+    "duration": 9
+  },
+  {
+    "text": "Today's guest, Yonatan, runs multiple apps and one of his main app just [music] more than $10,000 in the last month and his main acquisition channel",
+    "start": 13,
+    "duration": 8
+  },
+  {
+    "text": "is Apple Searchhat. So no viral content, no UGC, not [music] even Tik Tok ads, only Apple Searchhat. At the end of this episode, you will share a screen and",
+    "start": 21,
+    "duration": 8
+  },
+  {
+    "text": "[music] walk us through the exact steps to create your first Apple Search Ads campaign with a small budget. So, if you're building an app, have no audience, and want [music] to get your",
+    "start": 29,
+    "duration": 8
+  },
+  {
+    "text": "first paying customers through Apple Search Ads, this is your episode. By the end of this video, you'll learn the exact playbook behind how to use Apple Search Ads to scale an app with a small",
+    "start": 37,
+    "duration": 8
+  },
+  {
+    "text": "[music] budget. Why targeting countries outside the US can be way more profitable, and finally, how to structure your entire funnel around",
+    "start": 45,
+    "duration": 8
+  },
+  {
+    "text": "search intent. This is the Tensor Podcast. I'm Arthur, founder of AppSprint, which is a Mac app that I'm building for app founders who want more downloads from the app store. You can",
+    "start": 53,
+    "duration": 8
+  },
+  {
+    "text": "find better keywords, study competitors, track rankings by country, edit your app store metadata, localize pricing, and even manage Apple search ads from one",
+    "start": 61,
+    "duration": 8
+  },
+  {
+    "text": "place. And if you connect revenue cats or super wall, you can also see which Apple ads keywords bring trials, subscriptions, revenue, and return on ad",
+    "start": 69,
+    "duration": 8
+  },
+  {
+    "text": "spend. Basically, it helps you stop guessing why your app is not growing.",
+    "start": 77,
+    "duration": 3
+  },
+  {
+    "text": "Check it out at apps.app. That will be the first link in the description. So, hey, you're currently scaling your app through Apple search ads. So, why did",
+    "start": 80,
+    "duration": 9
+  },
+  {
+    "text": "you pick Apple search ads when there are for instance meta ads, Tik Tok ads that looks probably easier to start with? So, why did you start scaling your apps with Apple search ads?",
+    "start": 89,
+    "duration": 9
+  },
+  {
+    "text": "The first most obvious obvious reason for me is I'm just not a consumer of meta and Tik Tok. I truly believe that ASA is just way more easier and quicker.",
+    "start": 98,
+    "duration": 11
+  },
+  {
+    "text": "But it just makes more sense for me to go with ASA mainly because ASA it's like capturing [music] an existing intent.",
+    "start": 109,
+    "duration": 7
+  },
+  {
+    "text": "People already searching for your app.",
+    "start": 116,
+    "duration": 3
+  },
+  {
+    "text": "People already searching to solve their problem. You just place in a bid and you compete for those uh customers and you can get sales.",
+    "start": 119,
+    "duration": 9
+  },
+  {
+    "text": "Okay, perfect. The main difference compared to for instance organic is that you need a budget to start with. What do",
+    "start": 128,
+    "duration": 7
+  },
+  {
+    "text": "you think is the minimum required budget to start Apple search ads?",
+    "start": 135,
+    "duration": 4
+  },
+  {
+    "text": "I would say it depends on your niche. If you have like a competitive niche, I would say that you should set your",
+    "start": 139,
+    "duration": 7
+  },
+  {
+    "text": "budget expectation between like $200 to $500 to see some meaningful results and maybe to find yourself first winners.",
+    "start": 146,
+    "duration": 7
+  },
+  {
+    "text": "Maybe the overall budget is going to lose a little bit of money, but this is like the game. This is how you start.",
+    "start": 153,
+    "duration": 6
+  },
+  {
+    "text": "You're testing a lot of keywords. You're testing countries and you figure it out.",
+    "start": 159,
+    "duration": 4
+  },
+  {
+    "text": "And for low competitive niches, you can have success with like even $100. Uh I would set my expectation to around $100",
+    "start": 163,
+    "duration": 9
+  },
+  {
+    "text": "to $300. It really depends on your execution inside the app and your execution in the product of page obviously, but between 100 to 300 for lower competition.",
+    "start": 172,
+    "duration": 10
+  },
+  {
+    "text": "What do you mean by building everything around the search intent? So what is that package you're trying to build around the search intent?",
+    "start": 182,
+    "duration": 8
+  },
+  {
+    "text": "So the funnel is essentially that your future customers has to go till the moment he actually pays you money. So it",
+    "start": 190,
+    "duration": 8
+  },
+  {
+    "text": "starts with searching for a specific keyword then he will say he will see your product page then he will hopefully install and then he will see on boarding",
+    "start": 198,
+    "duration": 8
+  },
+  {
+    "text": "and payroll and offering and pricing etc. So this is like the funnel. The first step is obviously the product",
+    "start": 206,
+    "duration": 7
+  },
+  {
+    "text": "page. If I'm placing bids on specific search intent such as PL identification, it's best to just focus the entire fun",
+    "start": 213,
+    "duration": 9
+  },
+  {
+    "text": "funnel around that intent. For example, for plant ident identification, I would create an icon, an app icon that is",
+    "start": 222,
+    "duration": 7
+  },
+  {
+    "text": "conveying this message of identifying plant as much as possible with app title. Your app title need to convey the message of plant identification. It can",
+    "start": 229,
+    "duration": 9
+  },
+  {
+    "text": "be like something like plant quiz for example because quiz it's just not relevant for a notification and this is",
+    "start": 238,
+    "duration": 6
+  },
+  {
+    "text": "why you just won't convert. Same for the screenshot. Huge tip that I have for you in screenshots try to use the actual",
+    "start": 244,
+    "duration": 8
+  },
+  {
+    "text": "search intent inside the screenshot. So if somebody is search for the keyword the specific keyword plant identifier",
+    "start": 252,
+    "duration": 8
+  },
+  {
+    "text": "and that keyword has the most impressions for me I would actually use it inside my screenshots because I'm",
+    "start": 260,
+    "duration": 6
+  },
+  {
+    "text": "actually using the terminology of the future customer of that customer and this is increasing my chances to actually convert and better I convert",
+    "start": 266,
+    "duration": 9
+  },
+  {
+    "text": "each user the less it cost me to bring is I just lower the CPIs the cost per install and this is what ended up making",
+    "start": 275,
+    "duration": 8
+  },
+  {
+    "text": "me profitable. You want to to make the user feel like your app is the most relevant way to solve his problem. And",
+    "start": 283,
+    "duration": 8
+  },
+  {
+    "text": "this is how you will essentially ending up converting him. If you like want to maximize your chances and you know that",
+    "start": 291,
+    "duration": 7
+  },
+  {
+    "text": "you're going to compete for plant identification keyword for example, just do it in advance. Don't wait for the result to come. Improve your chances to",
+    "start": 298,
+    "duration": 9
+  },
+  {
+    "text": "convert as cheap as possible because this is how you're not burning your money. So, we just talked about uh keywords [music] with less competition.",
+    "start": 307,
+    "duration": 8
+  },
+  {
+    "text": "Now, what about markets? Because you target countries outside of the US. So, how do you find other good markets to start spending money on on different keywords?",
+    "start": 315,
+    "duration": 9
+  },
+  {
+    "text": "First of all, I want to clarify why you shouldn't go for the US at the beginning. The US tend to be it's like the holy grail of app marketing.",
+    "start": 324,
+    "duration": 10
+  },
+  {
+    "text": "Everybody's competing for the US because the US population tend to spend the most and it [music] is easier to convert and",
+    "start": 334,
+    "duration": 7
+  },
+  {
+    "text": "the pricing is the usually one of the highest those countries called tier one countries. Tier one countries is like",
+    "start": 341,
+    "duration": 7
+  },
+  {
+    "text": "the US, Canada, Australia, New Zealand, maybe the UK, maybe Ireland. These are the most expensive countries to get",
+    "start": 348,
+    "duration": 8
+  },
+  {
+    "text": "installed where the US is like the most most expensive one. So if you don't have a lot of budget, it will be a lot more expensive to just get a [music] sense if",
+    "start": 356,
+    "duration": 9
+  },
+  {
+    "text": "it will work there. So I just wouldn't recommend for new people to do it.",
+    "start": 365,
+    "duration": 4
+  },
+  {
+    "text": "Second tier is like Germany, France, Italy, Spain, the Netherlands, Finland.",
+    "start": 369,
+    "duration": 7
+  },
+  {
+    "text": "These countries tend to be a lot more cheaper than the US. The third is like kind of strong economies with population",
+    "start": 376,
+    "duration": 8
+  },
+  {
+    "text": "willing to spend a lot of money on subscriptions but weaker economies. The tier 2 country those countries is like",
+    "start": 384,
+    "duration": 7
+  },
+  {
+    "text": "Slovakia, Slovenia, Estonia, Albania, maybe Argentina maybe third but I consider them all fourth. Tier three",
+    "start": 391,
+    "duration": 8
+  },
+  {
+    "text": "countries tend to be the cheapest with the most purchase power. I do believe that if you want to really really",
+    "start": 399,
+    "duration": 7
+  },
+  {
+    "text": "optimize your budget, start with tier 2 [music] and tier three countries and just never stop testing.",
+    "start": 406,
+    "duration": 6
+  },
+  {
+    "text": "When you play with ads, it's quite easy to lose money. How do you know which keywords to cut and which ones to scale?",
+    "start": 412,
+    "duration": 8
+  },
+  {
+    "text": "And how do you scale? Do you just increase budget every week for instance? How does it work?",
+    "start": 420,
+    "duration": 5
+  },
+  {
+    "text": "First of all, you need to figure out your winners and your losers. You need to compare the spending with the revenue. You will find out that some of your keywords really burning you money.",
+    "start": 425,
+    "duration": 10
+  },
+  {
+    "text": "So the first thing that I would suggest you even before answering your question is something that come up to me just",
+    "start": 435,
+    "duration": 7
+  },
+  {
+    "text": "now. Don't keep never keep keywords that losing money with the hope that someday they will just [music] turn profitable.",
+    "start": 442,
+    "duration": 9
+  },
+  {
+    "text": "This is how you burn money. This is how I burned maybe more than 10 grand in ASA. It's a lot of money for us. I mean it's just part of the game but it can be",
+    "start": 451,
+    "duration": 9
+  },
+  {
+    "text": "like avoided just if you see a keyword that is not performing well. just pause it or decrease the bid. If that keyword",
+    "start": 460,
+    "duration": 9
+  },
+  {
+    "text": "made you some money, but in economic perspective, you just have like uh get back like the half of the amount you",
+    "start": 469,
+    "duration": 7
+  },
+  {
+    "text": "spend, you have like 0.5 ROS, you should just experiment with changing the bid.",
+    "start": 476,
+    "duration": 4
+  },
+  {
+    "text": "If you have zero sales and you spend a lot of money and just pause it and never think about it ever again. If you have a winner, there's few metrics that you",
+    "start": 480,
+    "duration": 9
+  },
+  {
+    "text": "need to consider. You have like the top two rate, you have the conversion rate, and you have the impression share.",
+    "start": 489,
+    "duration": 5
+  },
+  {
+    "text": "Impression share is the easiest to understand. If you got like 50% of the possible impression that you [music] can get for a winning keyword, you should",
+    "start": 494,
+    "duration": 8
+  },
+  {
+    "text": "raise your bids gradually to capture more impressions. So, if you have the impression, tap to rate is how many people converted from just as",
+    "start": 502,
+    "duration": 8
+  },
+  {
+    "text": "impressions just viewing your product page to actually tapping them.",
+    "start": 510,
+    "duration": 4
+  },
+  {
+    "text": "Obviously, you pay for tabs. You don't pay for installs. And the conversion rate is like where your free money lays.",
+    "start": 514,
+    "duration": 7
+  },
+  {
+    "text": "Conversion rate is measuring how many people tapped but installed as well. Everything under 80% can be improved.",
+    "start": 521,
+    "duration": 8
+  },
+  {
+    "text": "But if you have like 80% or 75% you have like other better stuff to do. It's fine. So this is the way to spend the",
+    "start": 529,
+    "duration": 8
+  },
+  {
+    "text": "same amount of money but get more sales out of it. Improving your RO was and this is like huge if you like 1.1 for",
+    "start": 537,
+    "duration": 8
+  },
+  {
+    "text": "example. If you're just barely making any money but you have a lot of potential there improving the conversion rate is like it's free money.",
+    "start": 545,
+    "duration": 8
+  },
+  {
+    "text": "The most important part is what we called rorowass what we talked about so return on ad spend. So basically the spending that I'm making on specific",
+    "start": 553,
+    "duration": 8
+  },
+  {
+    "text": "keywords is it bringing on revenue cat or super wall trials and conversions that's the most important part and Apple",
+    "start": 561,
+    "duration": 7
+  },
+  {
+    "text": "ads dashboard do not give you those informations because they do not have access to your revenue cat or or whatever that's why I built an ASO/AS",
+    "start": 568,
+    "duration": 8
+  },
+  {
+    "text": "tool with a tiny SDK to basically uh get all of that information but you also did it. I I I just wanted to say how",
+    "start": 576,
+    "duration": 7
+  },
+  {
+    "text": "important it is to not only look at Apple data but also what money it's bringing because in the end the only reason why you're spending money on",
+    "start": 583,
+    "duration": 8
+  },
+  {
+    "text": "Apple ads is to get money back. So you need to track it. Let's get our hands dirty. Let's say I'm a founder. I have around $300 to $500 of budget and I want",
+    "start": 591,
+    "duration": 9
+  },
+  {
+    "text": "to start Apple search ads. So the easy way, how would you create a campaign? Add keywords. What settings are using?",
+    "start": 600,
+    "duration": 7
+  },
+  {
+    "text": "Can you take us through the whole playbook of creating a campaign from scratch? I mean the first thing that I would start with is just to select",
+    "start": 607,
+    "duration": 7
+  },
+  {
+    "text": "countries to choose what countries I'm trying to go for should be for this budget. Tier two or tier three countries preferably tier three countries if you",
+    "start": 614,
+    "duration": 10
+  },
+  {
+    "text": "want to super optimize everything to be super conservative. You have I believe 91 countries that Apple supports to do",
+    "start": 624,
+    "duration": 7
+  },
+  {
+    "text": "ads. So just get this list and just walk through it and maybe ask GPT to help you like uh decide. Don't think about it too",
+    "start": 631,
+    "duration": 9
+  },
+  {
+    "text": "much [music] that just select few countries and go for it. Before starting the essay, you should optimize the localization before like the first step",
+    "start": 640,
+    "duration": 8
+  },
+  {
+    "text": "and you know after the first step that you selected your country you should should localize everything. You should make sure to validate it before you publish it. Then you're good to go.",
+    "start": 648,
+    "duration": 8
+  },
+  {
+    "text": "You're set. So now we are at selecting keyword. So you can build your keyword list using AI using GPT chloride go for",
+    "start": 656,
+    "duration": 8
+  },
+  {
+    "text": "at start. Uh if you have low budget go for both showtail keywords and longtail keywords. Show keywords are in the",
+    "start": 664,
+    "duration": 7
+  },
+  {
+    "text": "example of plant identification plants or just plant identifier. Those impression tend to be a lot more cheaper. So if you really want to be",
+    "start": 671,
+    "duration": 8
+  },
+  {
+    "text": "like super optimized, this is the way to do. Just test both. Don't go just in one direction. Test both and it will work",
+    "start": 679,
+    "duration": 7
+  },
+  {
+    "text": "for you. So this is how you first [music] get into creating campaigns. The only option that in campaigning that I",
+    "start": 686,
+    "duration": 8
+  },
+  {
+    "text": "would recommend people do is going for search results. Don't uh experiment with the rest of them. Just not as good as search results. Let's go with Germany.",
+    "start": 694,
+    "duration": 10
+  },
+  {
+    "text": "It's like second tier country. You should go for third tier countries obviously. And just for the sake of of showing you, I will start with Germany.",
+    "start": 704,
+    "duration": 9
+  },
+  {
+    "text": "Just what one question. you do one country per campaign. It's important to to tell it because sometimes people are adding 10 different countries in the same campaign.",
+    "start": 713,
+    "duration": 9
+  },
+  {
+    "text": "The the way I do it is I go with one country per campaign. Sometimes when I do board match campaigns or like",
+    "start": 722,
+    "duration": 8
+  },
+  {
+    "text": "discovery campaigns, even an exact match, but I I just wouldn't recommend new people just getting into ASA to test",
+    "start": 730,
+    "duration": 8
+  },
+  {
+    "text": "a lot of different countries because it's hard to understand your data. So how I name my campaign is I going with",
+    "start": 738,
+    "duration": 6
+  },
+  {
+    "text": "the app name first. Let's just say plant and country. In this example it's Germany. So this campaign specifically",
+    "start": 744,
+    "duration": 7
+  },
+  {
+    "text": "is going to be exact match. So I'm going to write exact bit strategy. I'm using only manage bits. Daily budget depending",
+    "start": 751,
+    "duration": 8
+  },
+  {
+    "text": "on your budget. Let's say like 20 bucks a day. Add group name. Just copy everything. And I'm going to add the",
+    "start": 759,
+    "duration": 8
+  },
+  {
+    "text": "language that I'm going to use. So this ad group will show keywords in Germany exact match only English keywords with the intent of plantification.",
+    "start": 767,
+    "duration": 9
+  },
+  {
+    "text": "I would start if you want to start conservative just if you get a suggested 1.4 just go with $1 for example just cut",
+    "start": 776,
+    "duration": 9
+  },
+  {
+    "text": "around third of the suggestion and experiment with it. You can always raise you can always uh lower your bid. So",
+    "start": 785,
+    "duration": 8
+  },
+  {
+    "text": "just experiment with it. I would always start with 30% below. If you had a lot of budget and you don't mind spending it",
+    "start": 793,
+    "duration": 7
+  },
+  {
+    "text": "to get the data quicker, then you can write like $3 if you want. It doesn't matter because auctioning app store is",
+    "start": 800,
+    "duration": 8
+  },
+  {
+    "text": "the second highest bit is what you actually end up paying even if you the highest one. So, I just go with $1.",
+    "start": 808,
+    "duration": 8
+  },
+  {
+    "text": "Search match the oldest rule in the book. You never turn it turn it on. It always up. I just I don't even want to",
+    "start": 816,
+    "duration": 9
+  },
+  {
+    "text": "explain what is it. It just apples will spend your money the way they think is best which is the worst way. So keywords",
+    "start": 825,
+    "duration": 8
+  },
+  {
+    "text": "this is like the interesting part. First of all we always going for exact match keyword meaning like the keyword is",
+    "start": 833,
+    "duration": 8
+  },
+  {
+    "text": "going to be the exact way you w it. So if I write for example plant identification and I going to do use",
+    "start": 841,
+    "duration": 9
+  },
+  {
+    "text": "those ch those I believe called brackets right you cover it with inside brackets those going to be exact you can change",
+    "start": 850,
+    "duration": 8
+  },
+  {
+    "text": "it from this menu this is the exact term that you are competing for if you will write it like that this is the exact",
+    "start": 858,
+    "duration": 8
+  },
+  {
+    "text": "term that you are going to compete for just know it this is the main difference between exact and broad is is letting",
+    "start": 866,
+    "duration": 8
+  },
+  {
+    "text": "the flexibility to play with the keyword or play with the intention of the keyword to get you more impressions.",
+    "start": 874,
+    "duration": 7
+  },
+  {
+    "text": "It's easier to lose money that way. So, I do recommend to experiment with broad when you have money and you have the experience. This is like the the right",
+    "start": 881,
+    "duration": 9
+  },
+  {
+    "text": "time to do it. Long tiff keywords. This keyword probably is going to be the look at like Apple is defaulting always for",
+    "start": 890,
+    "duration": 8
+  },
+  {
+    "text": "broad match because broad match tend to spend more. So, you have to be careful.",
+    "start": 898,
+    "duration": 4
+  },
+  {
+    "text": "This is the the format of keyword that tend to be the cheapest because most of the marketers just don't go for them.",
+    "start": 902,
+    "duration": 7
+  },
+  {
+    "text": "They go for where is the masses the masses obviously using plant identification maybe this is where the masses of impressions are and this is",
+    "start": 909,
+    "duration": 9
+  },
+  {
+    "text": "you see like the popularity so just use AI use GPT and you're good to go audience so never you select reach all",
+    "start": 918,
+    "duration": 9
+  },
+  {
+    "text": "eligible I hope I said it correctly users use specific audiences I assume that you optimize your app for iPhone",
+    "start": 927,
+    "duration": 7
+  },
+  {
+    "text": "only so I would go only for iPhone customer types are a little bit more tricky. Everybody has their own opinion.",
+    "start": 934,
+    "duration": 8
+  },
+  {
+    "text": "I just going for a new users. This is what makes the most sense for me. But if you want to test it, you should test new",
+    "start": 942,
+    "duration": 8
+  },
+  {
+    "text": "users. Demographic. If you figured out your your demographics and it's obvious for you, you know your spec your app is specifically for males or specifically",
+    "start": 950,
+    "duration": 9
+  },
+  {
+    "text": "for females. For example, period tracker, menstrual flow tracker for it's obviously for for women. [music] So just",
+    "start": 959,
+    "duration": 9
+  },
+  {
+    "text": "don't spend money on male and age ranges. I usually don't touch the demographic, but if you know uh what is",
+    "start": 968,
+    "duration": 7
+  },
+  {
+    "text": "working you for you best. For example, if you're already running meta ads or Tik Tok ads and you already have this data of what uh gender and age it tend",
+    "start": 975,
+    "duration": 9
+  },
+  {
+    "text": "to convert more, you should change it, but I just keep it on all genders and all ages. Location and edge scheduling,",
+    "start": 984,
+    "duration": 8
+  },
+  {
+    "text": "don't use it. Don't uh touch it. This is where you select your custom uh CPP, your custom product page. Just don't touch it if you don't have a custom",
+    "start": 992,
+    "duration": 8
+  },
+  {
+    "text": "product page. Just use the default option.",
+    "start": 1000,
+    "duration": 3
+  },
+  {
+    "text": "Just one question around managing the campaign because you said, okay, let's start with 30% less than the default CPT",
+    "start": 1003,
+    "duration": 9
+  },
+  {
+    "text": "that Apple is talking about. But how do you manage your campaign if it's not yet spending or just spending [music] a tiny bit like a few cents or a few bucks per",
+    "start": 1012,
+    "duration": 8
+  },
+  {
+    "text": "day? How do you increase it from how much? And what is the max amount like above that it's probably not not worth it.",
+    "start": 1020,
+    "duration": 7
+  },
+  {
+    "text": "Every increase I make even on winning keywords is half a dollar like 50 cent.",
+    "start": 1027,
+    "duration": 6
+  },
+  {
+    "text": "After I test it on half a dollar I uh see like the the impression chart. If I see it trending up I know that I",
+    "start": 1033,
+    "duration": 8
+  },
+  {
+    "text": "shouldn't raise anymore. I should just wait to see the results the sales to to come in. But if you just raise it in",
+    "start": 1041,
+    "duration": 7
+  },
+  {
+    "text": "like half a dollar, another time half a dollar after like a week or 4 days, you doesn't see anything changes. If your",
+    "start": 1048,
+    "duration": 8
+  },
+  {
+    "text": "maximum CPT is above like $3, I would say just probably you can't really capture more impressions. If you know",
+    "start": 1056,
+    "duration": 8
+  },
+  {
+    "text": "for a fact you get less than 100% or less than 90% of the impression share, somebody's outbidding you. So you can",
+    "start": 1064,
+    "duration": 8
+  },
+  {
+    "text": "experiment with like raising it to $50 and see what happens. But the best practice is when you above $3, just",
+    "start": 1072,
+    "duration": 8
+  },
+  {
+    "text": "continue on to the next keyword. Just don't bother.",
+    "start": 1080,
+    "duration": 3
+  },
+  {
+    "text": "And my final question is how much do you wait between changes? Because Apple ads is slow. For instance, on Tik Tok ads, you just change one setting and in 1",
+    "start": 1083,
+    "duration": 9
+  },
+  {
+    "text": "hour it's applied and you see direct effects, but it's not the case on Apple ads. So, how long do you wait between every changes?",
+    "start": 1092,
+    "duration": 6
+  },
+  {
+    "text": "Well, that's a good question. I wait about 3 to 4 days. Sometimes I can get the result. I can see like impression",
+    "start": 1098,
+    "duration": 9
+  },
+  {
+    "text": "coming in and the changes starting to to become live in like 12 hours. It really depends on the country, on the popularity of the keyword, but 3 days, 4",
+    "start": 1107,
+    "duration": 9
+  },
+  {
+    "text": "days, it's like the maximum to to wait for me.",
+    "start": 1116,
+    "duration": 2
+  },
+  {
+    "text": "It's amazing what we've talked about today. So, thank you so much for everything that you shared. It's it's amazing. Yeah, sure.",
+    "start": 1118,
+    "duration": 6
+  },
+  {
+    "text": "If you want to rank higher on the app store, don't forget to check out appstream.app. And again, this will be the first link in the description.",
+    "start": 1124,
+    "duration": 7
+  }
+]

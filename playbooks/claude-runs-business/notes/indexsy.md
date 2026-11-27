@@ -5,7 +5,7 @@ speaker: "Jacky Chou, chủ Indexsy/Local Rank (SEO, agency, LLM citation), podc
 title: "I Let Claude Cowork Run My Business for a Day"
 date: 2026-01-13
 url: https://www.youtube.com/watch?v=ghf8R_G9oNs
-transcript: youtube-other/indexsy/2026-01-13_i-let-claude-cowork-run-my-business-for-a-day/transcript.md
+transcript: youtube/indexsy/2026-01-13_i-let-claude-cowork-run-my-business-for-a-day/transcript.md
 views: 2509
 duration: "12:19"
 kind: experiment

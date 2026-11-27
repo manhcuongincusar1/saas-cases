@@ -5,7 +5,7 @@ speaker: "Jordan Bown, chủ store dropshipping/e-commerce (bắt đầu dropshi
 title: "Claude FULLY Runs This Dropshipping Store By Itself.."
 date: 2026-10-10
 url: https://www.youtube.com/watch?v=ODqTAPf9PR0
-transcript: youtube-other/JordanBown/2026-10-10_claude-fully-runs-this-dropshipping-store-by-itself/transcript.md
+transcript: youtube/JordanBown/2026-10-10_claude-fully-runs-this-dropshipping-store-by-itself/transcript.md
 views: 39368
 duration: "13:40"
 kind: experiment

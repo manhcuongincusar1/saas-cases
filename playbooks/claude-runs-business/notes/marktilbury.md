@@ -5,7 +5,7 @@ speaker: "Mark Tilbury, YouTuber/doanh nhân Anh (Kent, UK), làm thử thách 7
 title: "I Built A Business From Scratch Only Following Claude's Advice"
 date: 2026-11-16
 url: https://www.youtube.com/watch?v=ZzDRSxx3zgY
-transcript: youtube-other/marktilbury/2026-11-16_i-built-a-business-from-scratch-only-following-claudes-advice/transcript.md
+transcript: youtube/marktilbury/2026-11-16_i-built-a-business-from-scratch-only-following-claudes-advice/transcript.md
 views: 1551334
 duration: "27:51"
 kind: experiment

@@ -23,7 +23,7 @@ speaker: "tên người nói + vai trò"
 title: "..."
 date: YYYY-MM-DD
 url: https://www.youtube.com/watch?v=...
-transcript: youtube-other/<handle>/<thư mục>/transcript.md
+transcript: youtube/<handle>/<thư mục>/transcript.md
 views: <số>
 duration: "mm:ss"
 kind: practitioner | experiment | product_walkthrough | tutorial | interview

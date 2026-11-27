@@ -5,7 +5,7 @@ speaker: "Người dẫn của kênh HubSpot Marketing (tên không nêu trong t
 title: "Claude AI for Business: The Complete Marketing Tutorial"
 date: 2026-04-20
 url: https://www.youtube.com/watch?v=OK2E3rpaun0
-transcript: youtube-other/HubSpotMarketing/2026-04-20_claude-ai-for-business-the-complete-marketing-tutorial/transcript.md
+transcript: youtube/HubSpotMarketing/2026-04-20_claude-ai-for-business-the-complete-marketing-tutorial/transcript.md
 views: 24220
 duration: "11:27"
 kind: tutorial

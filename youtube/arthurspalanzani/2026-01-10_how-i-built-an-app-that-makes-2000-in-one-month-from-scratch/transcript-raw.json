@@ -1,0 +1,2447 @@
+[
+  {
+    "text": "Okay, so I challenged myself to build an app that reaches $2,000 of monthly profits starting from scratch as a student.",
+    "start": 0,
+    "duration": 7
+  },
+  {
+    "text": "Yeah, [music] I'm overzealous when I'm thinking about the cash flow. I never had no handouts came natural so much.",
+    "start": 7,
+    "duration": 8
+  },
+  {
+    "text": "I thought 30 days max. Well, that's what I thought because a lot's going to go [music] wrong. Apple rejections, content strategies that completely flop and",
+    "start": 15,
+    "duration": 8
+  },
+  {
+    "text": "hitting $0 thinking it's over. And you'll see it ends up a lot closer to 60 days. Through this challenge, I'm going to test different ideas, different",
+    "start": 23,
+    "duration": 7
+  },
+  {
+    "text": "strategies, but most importantly, I'm going to prove to you that even as a CS student doing a remote internship, you can build something that actually makes",
+    "start": 30,
+    "duration": 8
+  },
+  {
+    "text": "money. But before we start, who I am and why should you care. I'm Arthur. I'm 20, fourth year of computer science. Last year, I co-ounded an AI startup for",
+    "start": 38,
+    "duration": 9
+  },
+  {
+    "text": "doctors. We raised money, build for months, but long story short, that was a complete failure. We never talked to users, ignore your market fit, and build",
+    "start": 47,
+    "duration": 7
+  },
+  {
+    "text": "features nobody wanted. But that failure taught me more than all my classes combined. So that's why I started this YouTube channel to prove that you don't",
+    "start": 54,
+    "duration": 8
+  },
+  {
+    "text": "need the perfect ID. You don't need funding and you don't even need to know everything. Stop waiting and start building. In this video, I'm showing",
+    "start": 62,
+    "duration": 7
+  },
+  {
+    "text": "everything. No filter. How I found the ID, build it, failed it, and iterated until people actually started paying money. No fake timeline, no VC money,",
+    "start": 69,
+    "duration": 9
+  },
+  {
+    "text": "and no going viral. Just a regular student with $200 of ad budget testing until something works. If you're watching this, it means something worked. Let's build.",
+    "start": 78,
+    "duration": 11
+  },
+  {
+    "text": "I need to find an app idea, but I'm not trying to invent something revolutionary. I want something that's already proven to work, just with a different angle or target market. The",
+    "start": 89,
+    "duration": 9
+  },
+  {
+    "text": "goal is to build as fast as possible an MVP, minimum viable product. Basically, the simplest version of the app to test if people will actually pay for this.",
+    "start": 98,
+    "duration": 9
+  },
+  {
+    "text": "So, I go straight to the app store. I'm scrolling through the top grossing apps and I notice that affirmation apps are everywhere. These are literally apps that just show you motivational quotes.",
+    "start": 107,
+    "duration": 8
+  },
+  {
+    "text": "One feature, that's it. Perfect for what I want. It's super simple to build, quick to test, no complex feature. I don't know the top three. I am, daily",
+    "start": 115,
+    "duration": 8
+  },
+  {
+    "text": "affirmations, and daily motivation. They are literally identical. Same quotes, same design, same everything. Now, here's where it gets interesting. I'll",
+    "start": 123,
+    "duration": 9
+  },
+  {
+    "text": "actually be on exchange next semester in those countries. And Nordic countries are known to have brutal winters. We are talking about 4 hours of sunlight per day and huge seasonal depressions.",
+    "start": 132,
+    "duration": 10
+  },
+  {
+    "text": "That's my opportunity. Same app concept, but actually designed for people going through dark winters. Warm UI, cozy feeling, and quotes that acknowledge",
+    "start": 142,
+    "duration": 8
+  },
+  {
+    "text": "their reality. So, here's my process. I screenshot everything from the IM app to understand the patterns. Every screen, every flow, and holy, the onboarding is",
+    "start": 150,
+    "duration": 8
+  },
+  {
+    "text": "painful. More than 40 questions. But right after this marathon on boarding, they hit you with a 3-day free trial pop-up. Just like Dualingo, pay now or",
+    "start": 158,
+    "duration": 8
+  },
+  {
+    "text": "start the trial. It's quite smart, but aggressive. The app is actually dead simple. Swipe to see and like quotes. Literally Tik Tok but for affirmations.",
+    "start": 166,
+    "duration": 8
+  },
+  {
+    "text": "Then I open Figma. That's where you design apps before coding. I'm dumping all the screenshots in. But I'm not keeping all this. The onboarding is way",
+    "start": 174,
+    "duration": 7
+  },
+  {
+    "text": "too long for me. I'm keeping maybe 15 screens max. Tomorrow we will actually start designing our app. Yesterday I mapped out what features I need. Today",
+    "start": 181,
+    "duration": 8
+  },
+  {
+    "text": "it's all about design. I want to make this app feel cozy and warm, not a robot sending you those codes. Now, you might think I'm wasting time not starting",
+    "start": 189,
+    "duration": 8
+  },
+  {
+    "text": "coding right now, but I want to plan everything to know the button size, the screens, the shapes, and the colors. My cut flows way faster when I know exactly",
+    "start": 197,
+    "duration": 9
+  },
+  {
+    "text": "what I want to do. The first thing for inspiration is this website called Dribble. It's basically Pinterest, but for designers. I want to find UI",
+    "start": 206,
+    "duration": 7
+  },
+  {
+    "text": "elements I really love and that could match the cozy and warm mood we're going for. So, to create my brand and app identity, I need to create a mascot. I'm",
+    "start": 213,
+    "duration": 9
+  },
+  {
+    "text": "following this tutorial from Chris Rarok, who's a solo app developer who's making those cute little mascots for his apps. And he's recently made a video",
+    "start": 222,
+    "duration": 8
+  },
+  {
+    "text": "explaining his whole process creating those mascots with GPT. So, I just followed it. Chad GPT suggested me a Kendall character. And I think that's",
+    "start": 230,
+    "duration": 8
+  },
+  {
+    "text": "perfect. A little candle that keeps glowing even when everything's dark.",
+    "start": 238,
+    "duration": 4
+  },
+  {
+    "text": "That's literally the whole concept of the app. I'm calling him Glow, our little Kindle friend. Now for the actual UI components, I'm using code to help me",
+    "start": 242,
+    "duration": 8
+  },
+  {
+    "text": "generate IDs for the color palette, input, and button styles. It's not perfect at all, but that's also a good base. I'm not a designer, so with this I",
+    "start": 250,
+    "duration": 8
+  },
+  {
+    "text": "can have a pretty good base to start the coding part. Let the coding begin. We'll start by creating the basic structure.",
+    "start": 258,
+    "duration": 5
+  },
+  {
+    "text": "For that, I'm opening the terminal and I create a new expo project. All right, I've just set it up a new expo project.",
+    "start": 263,
+    "duration": 7
+  },
+  {
+    "text": "So here is the blank project. I set up the server. So it's running on the simulator. So, I'm just following the the basic get started. It's really wellm",
+    "start": 270,
+    "duration": 9
+  },
+  {
+    "text": "made and quite easy to follow. You just have to run a few commands and you have your your basic app running there. Now, the base is created. We need to add all",
+    "start": 279,
+    "duration": 9
+  },
+  {
+    "text": "the other features. We won't have any login or sign up on the app because we will store everything on device. That's way easier for us. The only thing that",
+    "start": 288,
+    "duration": 8
+  },
+  {
+    "text": "we have to set up right now is notifications, but we won't use a complex system with the server back end and so on. The app will work by itself.",
+    "start": 296,
+    "duration": 8
+  },
+  {
+    "text": "So even on airplane mode it will work.",
+    "start": 304,
+    "duration": 2
+  },
+  {
+    "text": "I'm using cloud code to quickly test the notifications just to be sure that it works as expected. So you can send test notifications. So you also have them on",
+    "start": 306,
+    "duration": 9
+  },
+  {
+    "text": "the notification center just there. And then if you click on them app it opens the app. Now the fun part that first on boarding screen. This is so important.",
+    "start": 315,
+    "duration": 9
+  },
+  {
+    "text": "This is where users decide if they trust your app or delete it. One chance to make them feel welcome. I'm translating my Figma design into React Native code.",
+    "start": 324,
+    "duration": 8
+  },
+  {
+    "text": "Then positioning glow, our Kendall mascot, right in the center. The mascot animation is key. I want him to do this little bounce when the screen loads like",
+    "start": 332,
+    "duration": 8
+  },
+  {
+    "text": "he's excited to meet you. After an hour of tweaking, the first screen is perfect. It feels warm. It feels welcoming. It doesn't feel like every other app. Glow is coming to life.",
+    "start": 340,
+    "duration": 9
+  },
+  {
+    "text": "Today's mission is to build the entire onboarding flow and somehow figure out the widgets. Apparently, you need to code in native language for widgets. So,",
+    "start": 349,
+    "duration": 8
+  },
+  {
+    "text": "it will be Swift for iOS. I'll only start with iOS for now, but I've never used Swift in my whole life, so that's going to be interesting. First, I need",
+    "start": 357,
+    "duration": 7
+  },
+  {
+    "text": "to create an animation for when users allow notifications. You know, sometimes you hesitate, so that's why I want to create an animation to make this whole",
+    "start": 364,
+    "duration": 8
+  },
+  {
+    "text": "process about notifications a bit less invasive. I'm using Jitter for this.",
+    "start": 372,
+    "duration": 4
+  },
+  {
+    "text": "Think of it as Canva, but for animations. They have templates for everything, loading animations, success dates, whatever. I'm taking their",
+    "start": 376,
+    "duration": 8
+  },
+  {
+    "text": "notification template and customizing it. Now, for the next 3 hours, I coded all the emboding screens. And honestly, it's just copy pasting components and",
+    "start": 384,
+    "duration": 8
+  },
+  {
+    "text": "changing text. Super repetitive. So, I'm speedr runninging through this part because I'm just typing the same React Native components over and over. I'm",
+    "start": 392,
+    "duration": 7
+  },
+  {
+    "text": "done with the onboarding. I just wanted to quickly show you what it looks like.",
+    "start": 399,
+    "duration": 4
+  },
+  {
+    "text": "So, this screen was the screen we made yesterday with the animation. Then I ask your name. So, whatever. I ask for your",
+    "start": 403,
+    "duration": 7
+  },
+  {
+    "text": "edge. It will be very useful for analytics. Then, how do you identify? So female, male or prefer not to say then",
+    "start": 410,
+    "duration": 8
+  },
+  {
+    "text": "how do you improve your mental health that's also for analytics if I want to add some categories and so on. A screen about the benefits of daily affirmations",
+    "start": 418,
+    "duration": 7
+  },
+  {
+    "text": "because you don't necessarily know why and what it is for the notifications part. So here's the animation we made this morning. I'll just show you again.",
+    "start": 425,
+    "duration": 9
+  },
+  {
+    "text": "You can choose how many notifications you want per day and the time, the start and end time. I wanted to create a daily habit thing a bit like Dualingo. So you",
+    "start": 434,
+    "duration": 9
+  },
+  {
+    "text": "have to check the app every day for attentionbased app. It's amazing. Then you can choose the categories. So what type of codes do you want? Then the",
+    "start": 443,
+    "duration": 8
+  },
+  {
+    "text": "widgets. It's only a fake screen for now because I don't even know how to code widgets. And then the special offer screen. Exactly like the IM app because",
+    "start": 451,
+    "duration": 9
+  },
+  {
+    "text": "if you want to pay now, you can. So that's it for the onboarding. There are lots of screens, but actually it's really fast to complete everything. The",
+    "start": 460,
+    "duration": 7
+  },
+  {
+    "text": "onboarding is finally done. Now it's time for the unknown, the widgets. So, here's the thing about widgets. Expo can do them. So, that's going to be pretty",
+    "start": 467,
+    "duration": 8
+  },
+  {
+    "text": "fun because I have to write native code and I'm so bad at Swift. But, I'm following this tutorial from a guy who explains how to implement those widgets,",
+    "start": 475,
+    "duration": 7
+  },
+  {
+    "text": "which is exactly what I need. The concept is actually really simple. A widget is just a tiny app that lives on your home screen. It can do much. Just",
+    "start": 482,
+    "duration": 9
+  },
+  {
+    "text": "display information and have a few interactions like simple buttons. So, for me, that's perfect because I just want to display basic codes. So, only",
+    "start": 491,
+    "duration": 7
+  },
+  {
+    "text": "text. That's probably going to be pretty easy to do, guys. Just look at that.",
+    "start": 498,
+    "duration": 5
+  },
+  {
+    "text": "I've made two widgets. So, the first one is the small squared one and a full width one. I've also added the mascot at the bottom left. And it looks like he's",
+    "start": 503,
+    "duration": 8
+  },
+  {
+    "text": "looking at the code. I think it looks really nice. And when you click on it, it just open the app. So, that's really basic actually. The widget will fetch a",
+    "start": 511,
+    "duration": 8
+  },
+  {
+    "text": "random quote every hour and show it. So, it will change throughout the day. Today was actually a good day. We implemented so much. We made all the onboarding",
+    "start": 519,
+    "duration": 8
+  },
+  {
+    "text": "screens and the two widgets. Tomorrow is going to be interesting. I'll try to implement inapp subscriptions with revenue cats. And I think I have to buy",
+    "start": 527,
+    "duration": 8
+  },
+  {
+    "text": "a new Apple developer account because my current one is linked to my startup and I want to differentiate them. Today is the expensive day. That's time to",
+    "start": 535,
+    "duration": 8
+  },
+  {
+    "text": "actually set up payments because a business without revenue is just an expensive hobby. And I'll start by buying a new Apple developer account. So",
+    "start": 543,
+    "duration": 7
+  },
+  {
+    "text": "that should be good. We are just waiting the processing time. It should be a few hours. But we can start the revenue cap part right now because that's going to be a bit long. Let me quickly explain",
+    "start": 550,
+    "duration": 9
+  },
+  {
+    "text": "how app monetization works because nobody breaks this down. When someone pays on your app, Apple and Google just take a 30% cut which is huge. But Apple",
+    "start": 559,
+    "duration": 8
+  },
+  {
+    "text": "made a small business program which just reduces the 30% cut to 15%. So you have 85% of the global price left to you.",
+    "start": 567,
+    "duration": 8
+  },
+  {
+    "text": "That's where Revenue Cat comes in. They handle all the painful stuff. Receipt validation, subscription status, the whole mess. and it's free if you make",
+    "start": 575,
+    "duration": 8
+  },
+  {
+    "text": "under $2500 per month, which is perfect for starting out. Setting up Revenue Cat with Apple is a mess. I need to create something called an API key, which is",
+    "start": 583,
+    "duration": 9
+  },
+  {
+    "text": "basically a password that lets Revenue Cat talk to Apple. I'm going through Apple's dashboard and I download my key.",
+    "start": 592,
+    "duration": 5
+  },
+  {
+    "text": "Then I upload it to Revenue Cat. Next, I name my project and add the bundle ID, which is the unique code that identifies it. But before creating it, Apple wants",
+    "start": 597,
+    "duration": 9
+  },
+  {
+    "text": "to know everything. Will you use the camera, the localization, and so on.",
+    "start": 606,
+    "duration": 4
+  },
+  {
+    "text": "Finally creating the app in app store connect with the bundle ID. Then I copy to revenue cat. One more key to upload the purchase key which is another password specifically for payments.",
+    "start": 610,
+    "duration": 10
+  },
+  {
+    "text": "After 30 minutes of back and forth between dashboards, Revenue Cat is finally connected. Now the fun part, creating the actual subscriptions. I'm",
+    "start": 620,
+    "duration": 8
+  },
+  {
+    "text": "making two options. Monthly for $10 and yearly for 40 with a 3 days free trial.",
+    "start": 628,
+    "duration": 5
+  },
+  {
+    "text": "That's a huge difference, but I want people committing long-term. The pricing gets tricky though because I need different prices for Nordic countries.",
+    "start": 633,
+    "duration": 7
+  },
+  {
+    "text": "Each country needs its own price point because currencies are different. Now building the actual payw wall in the app. What's brilliant about Revenue Cat",
+    "start": 640,
+    "duration": 8
+  },
+  {
+    "text": "is they have payw wall templates. I chose this clean one with three sections. Hero image at the top where glow our mascot will go. Testimonials in",
+    "start": 648,
+    "duration": 8
+  },
+  {
+    "text": "the middle and pricing cards at the bottom. Once it looks perfect, one click to publish. Now comes the slightly technical part. Adding this to my app",
+    "start": 656,
+    "duration": 9
+  },
+  {
+    "text": "code. installing the revenue cat library. Adding my API credentials and creating a custom build. I've integrated the pay wall on the app. So you have the",
+    "start": 665,
+    "duration": 8
+  },
+  {
+    "text": "yearly and monthly plan. The yearly has a 3 days free trial because I think that's way better for conversion. So it's in test mode, but you can directly",
+    "start": 673,
+    "duration": 8
+  },
+  {
+    "text": "pay there. So that's it for the inapp payments. Now I want to quickly create a superbase database because it's getting quite late. I want to store all the data",
+    "start": 681,
+    "duration": 9
+  },
+  {
+    "text": "linked to the onboarding and the inapp feedbacks because I want to have some analytics that will guide me through the iterations. I'm keeping this dead",
+    "start": 690,
+    "duration": 7
+  },
+  {
+    "text": "simple. Two tables, one for users with boarding answers and another one for feedbacks like feature requests. So when user finishes on boarding, I just send",
+    "start": 697,
+    "duration": 9
+  },
+  {
+    "text": "their choices to Superbase. Tomorrow's mission is finishing all the app content. We're so close to having something real. Today was a marathon.",
+    "start": 706,
+    "duration": 7
+  },
+  {
+    "text": "Literally eight hours straight of coding to finish every single screen in the app. From the home screen with categories to the settings, the strict",
+    "start": 713,
+    "duration": 8
+  },
+  {
+    "text": "tracker and the favorite section, everything. That's the day, the app reveal. So, I'll show you exactly what I've added today. Everything that I've",
+    "start": 721,
+    "duration": 7
+  },
+  {
+    "text": "coded. So, first thing first, the swipe feature. You can swipe up and down like Tik Tok. You can also like the coat by clicking on the heart or double clicking",
+    "start": 728,
+    "duration": 10
+  },
+  {
+    "text": "on the coat. I've also made a cool animation with the mascot at the bottom left. So if you click on him, he'll do a little jump and wear glasses. So he",
+    "start": 738,
+    "duration": 8
+  },
+  {
+    "text": "looks like he's reading the code with you. And if you click again on him, he'll just disappear at the bottom left.",
+    "start": 746,
+    "duration": 6
+  },
+  {
+    "text": "I've also added categories. So if you click at the bottom right, you can choose between all the categories. So let's choose the favorites. For instance, I've also added the mix. So if",
+    "start": 752,
+    "duration": 9
+  },
+  {
+    "text": "you want to select multiple categories, you can. You just click there and select them and it will create your own mix.",
+    "start": 761,
+    "duration": 7
+  },
+  {
+    "text": "And the last thing is all the settings things. So you can see your streak and modify your name, your gender, and also",
+    "start": 768,
+    "duration": 8
+  },
+  {
+    "text": "make a feedback. So if you want to send features request or whatever, that's here. Today was actually an amazing day because I finished the app. I mean, I'm",
+    "start": 776,
+    "duration": 8
+  },
+  {
+    "text": "not done yet because I have to submit it to the app store and maybe they'll reject it. So tomorrow I'll create the different policies and the landing page",
+    "start": 784,
+    "duration": 8
+  },
+  {
+    "text": "to submit everything to the app store and the process will be between 24 and 48 hours for for the review to happen.",
+    "start": 792,
+    "duration": 7
+  },
+  {
+    "text": "So fingers crossed for tomorrow. I won't publish that app so bad. And if it works first try, that would be amazing. I've created a new NexJS project and",
+    "start": 799,
+    "duration": 8
+  },
+  {
+    "text": "honestly, Cloud wrote 90% of it. I tweaked the styling and try to add the exact same look as the app. The whole process is blazing fast when you're not",
+    "start": 807,
+    "duration": 8
+  },
+  {
+    "text": "trying to be fancy. And I've also made some assets in Figma. Just iPhone mockups with our app screens inside.",
+    "start": 815,
+    "duration": 6
+  },
+  {
+    "text": "That's not perfect, but it looks professional enough. The landing page is done in 1 hour. It's very basic. It's purely UI. So you have a little",
+    "start": 821,
+    "duration": 8
+  },
+  {
+    "text": "description on the left and a screenshot on the right. I've also made three cards explaining the different features. So the widget, the notification, and the",
+    "start": 829,
+    "duration": 8
+  },
+  {
+    "text": "categories. That's really basic. I've added two policies. So the privacy policy and the terms of use. Those are mandatory if you want to publish your",
+    "start": 837,
+    "duration": 8
+  },
+  {
+    "text": "app because Apple requires them. I've written everything with chat GPT and it's okay for now because at the beginning, I've described in details how",
+    "start": 845,
+    "duration": 8
+  },
+  {
+    "text": "the app works, but if the app grows, I'll rewrite them with a lawyer. Now the submission part with Expo, it's stupidly simple. EAS build to create the package",
+    "start": 853,
+    "duration": 9
+  },
+  {
+    "text": "and EAS submit to send it to Apple. EAS handles all the complicated signing certificates and provisioning profiles that used to make developers cry. I'm",
+    "start": 862,
+    "duration": 8
+  },
+  {
+    "text": "heading to the airport right now because I have a flight to Bangkok to see my girlfriend. She's there on her exchange semester, so I'll spend 1 month with",
+    "start": 870,
+    "duration": 8
+  },
+  {
+    "text": "her. I'll submit the app from the airport, so the timing is actually perfect. Apple usually takes 24 to 48 hours to review the app and my flight is",
+    "start": 878,
+    "duration": 8
+  },
+  {
+    "text": "in six hours. So, while I'm in the air, Apple will be reviewing Glow. Wait, I forgot the App Store assets. The real pain. Screenshots for all the different",
+    "start": 886,
+    "duration": 8
+  },
+  {
+    "text": "iPhone sizes. I'm at the airport right now trying to design these in Figma. I use the template with a clean background, screenshots of the app, and",
+    "start": 894,
+    "duration": 8
+  },
+  {
+    "text": "some explanation text. Nothing fancy, but it needs to be done before I can submit. I'm submitting from my gate, and when I land, we'll know if we approved",
+    "start": 902,
+    "duration": 8
+  },
+  {
+    "text": "or rejected. Guess who's back. I just landed in Bangkok. I'm in the Shatshak district right now, which is right in the heart of the city. Check out this",
+    "start": 910,
+    "duration": 8
+  },
+  {
+    "text": "view from here. That's beautiful. And that will be my new office for the next few weeks. Now, the sad part. Apple rejected glow. That's not a big deal",
+    "start": 918,
+    "duration": 8
+  },
+  {
+    "text": "because the issue is so stupid. So, in App Store Connect, there is this section called privacy where you have to list everything your app collects. Name,",
+    "start": 926,
+    "duration": 7
+  },
+  {
+    "text": "email, that kind of stuff. But there is a checkbox for each data type asking you if you're using it for tracking purposes, which in Apple language means",
+    "start": 933,
+    "duration": 8
+  },
+  {
+    "text": "advertising or reselling this data to third parties. And my dumbass checked yes on everything without even reading.",
+    "start": 941,
+    "duration": 7
+  },
+  {
+    "text": "So Apple thinks I'm building the next Facebook stealing all your data when really I just store your name to say, \"Hey Sara,\" on the app. The reviewer was",
+    "start": 948,
+    "duration": 8
+  },
+  {
+    "text": "actually really nice about it. It just told me there was a mismatch between my privacy policy and what I entered in App Store Connect. And in my case, it's",
+    "start": 956,
+    "duration": 7
+  },
+  {
+    "text": "pretty simple to fix it. I just have to modify the App Store Connect part. So, no code to change. The fix takes 5 minutes. Unchecking all the tracking",
+    "start": 963,
+    "duration": 9
+  },
+  {
+    "text": "boxes and making sure it's now reflecting properly what I'm actually doing with this data. Also adding a comment explaining exactly what changed",
+    "start": 972,
+    "duration": 7
+  },
+  {
+    "text": "so the next reviewer doesn't have to dig through everything. And this is actually super common. Most apps get rejected on first submission for tiny things like",
+    "start": 979,
+    "duration": 8
+  },
+  {
+    "text": "this. privacy policy mismatch like in my case or forgot to test on iPad or whatever. It's actually Apple's way of keeping quality high. So, I'm",
+    "start": 987,
+    "duration": 8
+  },
+  {
+    "text": "resubmitting the app right now. See you in 48 hours when hopefully we're actually live. It's been 5 days, five whole days. I don't know why it took so",
+    "start": 995,
+    "duration": 8
+  },
+  {
+    "text": "long, but Apple finally reviewed and accepted the app. So, we're finally live. But right now, nobody knows we exist, and it's time to change that.",
+    "start": 1003,
+    "duration": 7
+  },
+  {
+    "text": "First, app store optimization or ASO, which is basically SEO, but for apps. If you don't optimize for the right",
+    "start": 1010,
+    "duration": 8
+  },
+  {
+    "text": "keywords, there is too much competition, so you're invisible. For this, I'm using this tool called Astro. And I'm smiling because that's a pure banger. This tool",
+    "start": 1018,
+    "duration": 8
+  },
+  {
+    "text": "is exactly what you need to find and spot the right keywords. It will show you for every keyword the competition by country. The strategy is really basic.",
+    "start": 1026,
+    "duration": 9
+  },
+  {
+    "text": "You need to find popularity above 20 and difficulty under 50. So you can check the keywords used by other apps to have",
+    "start": 1035,
+    "duration": 7
+  },
+  {
+    "text": "some ideas or just try by hand like asking chat GPT what would be right keywords for my app and describing your app and you also have some suggestions",
+    "start": 1042,
+    "duration": 8
+  },
+  {
+    "text": "here that you can try. This is a pretty good keyword in Norway health which means health in Norwegian. The",
+    "start": 1050,
+    "duration": 7
+  },
+  {
+    "text": "popularity is nearly at 70 and the difficulty is under 50 at 46. So that might be a keyword that I want to keep.",
+    "start": 1057,
+    "duration": 8
+  },
+  {
+    "text": "Now for the launch strategy I need users. I need feedbacks and create some initial traction. So, I want to try something making the app completely free",
+    "start": 1065,
+    "duration": 7
+  },
+  {
+    "text": "with a lifetime access of the pro version. No payment, no subscription.",
+    "start": 1072,
+    "duration": 4
+  },
+  {
+    "text": "Just download the app and keep it forever. I won't make any money from this, but that's not the point. I really want to have some downloads and some app store feedbacks to start that initial",
+    "start": 1076,
+    "duration": 9
+  },
+  {
+    "text": "traction. The next part is leveraging my YouTube community. So, that's you guys.",
+    "start": 1085,
+    "duration": 4
+  },
+  {
+    "text": "I already make tech content on this channel, and you guys are literally my first users. So, I'm creating YouTube shorts documenting the whole process",
+    "start": 1089,
+    "duration": 8
+  },
+  {
+    "text": "exactly like this video but in short formats. I quickly wrote the script in Ocean then recorded my voice and then edited the video in Premiere Pro. I",
+    "start": 1097,
+    "duration": 8
+  },
+  {
+    "text": "created two different shorts. I post one every two days and hopefully we'll get some downloads. So, the first few days are crucial. If we can get to 100",
+    "start": 1105,
+    "duration": 8
+  },
+  {
+    "text": "downloads and some feedbacks, the app store will do its algorithm thing and start to show us to more people. I'll probably back in a few days when we'll",
+    "start": 1113,
+    "duration": 8
+  },
+  {
+    "text": "get some interesting news. The rhythm's been slower lately, less filming and more analyzing. I wanted to gather some real data before adjusting the strategy.",
+    "start": 1121,
+    "duration": 8
+  },
+  {
+    "text": "So, let me show you where we at. Current downloads nearly 900. So, let's break down the traffic sources. We can see that app prefer made the most downloads.",
+    "start": 1129,
+    "duration": 8
+  },
+  {
+    "text": "What is appreer? It's simply when an app like Instagram just sent a user to my app store page and then they download the app. We can see the details by",
+    "start": 1137,
+    "duration": 9
+  },
+  {
+    "text": "clicking there. We chat made nearly 200 downloads. WeChat is a chat app used in Asia. A lot of Chinese people use WeChat",
+    "start": 1146,
+    "duration": 7
+  },
+  {
+    "text": "to chat and actually I had lots of Chinese download. So I think someone shared the app on a group or whatever and it drove lots of traffic. Then App",
+    "start": 1153,
+    "duration": 8
+  },
+  {
+    "text": "Raven with App Guns free. It was an old method to promote your app but I didn't do anything but I still had traffic. I",
+    "start": 1161,
+    "duration": 8
+  },
+  {
+    "text": "just checked and I have a page there but automatically created that drove some traffic and then Telegram and some other",
+    "start": 1169,
+    "duration": 7
+  },
+  {
+    "text": "apps. I also made one single Reddit post because the other ones got banned on the productivity app subreddits. I just",
+    "start": 1176,
+    "duration": 7
+  },
+  {
+    "text": "explained, \"Hey, the app is free for now. Do you want to test it?\" And I got 10 up votes and nearly 3,000 views. Now, YouTube, I made two shorts that got",
+    "start": 1183,
+    "duration": 9
+  },
+  {
+    "text": "20,000 views in total. And I put a special link there to really track how many users clicked on the link. Here is",
+    "start": 1192,
+    "duration": 7
+  },
+  {
+    "text": "the tracking. We got nearly 300 clicks, which is really good. But then when we check in app store the web refers we can",
+    "start": 1199,
+    "duration": 8
+  },
+  {
+    "text": "see that tap it. So the tool that I used just made 10 downloads. That's actually a really bad conversion for 20,000 views",
+    "start": 1207,
+    "duration": 7
+  },
+  {
+    "text": "to have only 10 downloads. But that was pretty normal because my audience on YouTube or only developers so they don't really look for affirmation apps. The",
+    "start": 1214,
+    "duration": 9
+  },
+  {
+    "text": "last thing is revenue cap. If we check nonsubscription that's more than 600 people just claim their free trial. It doesn't mean that we will have lots of",
+    "start": 1223,
+    "duration": 9
+  },
+  {
+    "text": "subscriptions after that. It was free, so obviously lots of people claimed it, but I wanted to share it with you. I also got some reviews because at the",
+    "start": 1232,
+    "duration": 8
+  },
+  {
+    "text": "beginning, the goal of that lifetime free access was to have some traffic and some reviews on the app store. I got eight ratings with two one-star review,",
+    "start": 1240,
+    "duration": 9
+  },
+  {
+    "text": "which makes an average of four out of five. That's actually pretty bad to one star reviews, but whatever. And one of those onestar reviews was someone",
+    "start": 1249,
+    "duration": 8
+  },
+  {
+    "text": "complaining that they couldn't buy premium. Obviously, because the app was free. I don't know why I deserve a one-star review for that. Keep in mind that you have to answer those comments.",
+    "start": 1257,
+    "duration": 10
+  },
+  {
+    "text": "You're not answering to that angry guy.",
+    "start": 1267,
+    "duration": 2
+  },
+  {
+    "text": "You're actually showing to all the future users that you give a I made a straightforward answer explaining, \"Oh, sorry for the",
+    "start": 1269,
+    "duration": 7
+  },
+  {
+    "text": "confusion. It was actually an offer, and here's how you can claim your free trial.\" And maybe when you're really nice in the comments, they could change the review, but I don't really think so.",
+    "start": 1276,
+    "duration": 10
+  },
+  {
+    "text": "The app store keywords need work though because I'm getting downloads, but retention sucks. Only 15% of users came back day two, so people downloaded but",
+    "start": 1286,
+    "duration": 8
+  },
+  {
+    "text": "expected something else. So, I'm tweaking less generic keywords and more specific ones. The title now has two to three main keywords and subtitle as",
+    "start": 1294,
+    "duration": 9
+  },
+  {
+    "text": "supporting ones. This tells Apple exactly who to show the app to. I'm doing this before driving new traffic because I really want good stats on",
+    "start": 1303,
+    "duration": 7
+  },
+  {
+    "text": "those new specific keywords. Apple ranking system is actually a black box, but we know that they rank apps based on the most recent reviews. So, new reviews on new keywords equals higher ranking.",
+    "start": 1310,
+    "duration": 12
+  },
+  {
+    "text": "From now on, I'm only coding updates based on actual data. I noticed that only twothird of users actually allow",
+    "start": 1322,
+    "duration": 7
+  },
+  {
+    "text": "notifications, which kills the whole concept of daily codes. I'm adding a new screen before the permission popup explaining that notifications are a core",
+    "start": 1329,
+    "duration": 9
+  },
+  {
+    "text": "feature of the app. And if they still say no, there is another screen after that that will explain them that they're really missing something from the app.",
+    "start": 1338,
+    "duration": 8
+  },
+  {
+    "text": "And I will obviously measure if this improved the rate. As I said, I'm only coding two things from now. Stuff from user feedbacks already got dozens of",
+    "start": 1346,
+    "duration": 7
+  },
+  {
+    "text": "suggestions and improvements to key metrics. My key metrics are simply retention, conversion, and user demographics. The most important one is",
+    "start": 1353,
+    "duration": 9
+  },
+  {
+    "text": "retention by far because if users log in daily on the app, I won't have any problem to convert them. Now that we know the app works and traffic sources",
+    "start": 1362,
+    "duration": 8
+  },
+  {
+    "text": "are identified, it's time for the real game, organic content creation. Today is day 18, and that's time to go all in in organic content. For Tik Tok, I just",
+    "start": 1370,
+    "duration": 8
+  },
+  {
+    "text": "spent the last few days just warming up the account. It means liking, commenting, and interacting with the type of post you want to target. But I",
+    "start": 1378,
+    "duration": 8
+  },
+  {
+    "text": "didn't post anything because I want the Tik Tok algorithm to flag me in that niche. So when I'll start to post, it will know exactly who to show my my",
+    "start": 1386,
+    "duration": 8
+  },
+  {
+    "text": "content to. The key is testing different hooks. So only change the beginning of the video just to see which one grabs the most attention and then all in on",
+    "start": 1394,
+    "duration": 8
+  },
+  {
+    "text": "that kind of video. And the strategy is really simple. We'll post only three formats. The first type is POV videos.",
+    "start": 1402,
+    "duration": 6
+  },
+  {
+    "text": "Like POV, you finally found a wellness app for theal depression. That kind of video is really easy to make and works pretty well if you can identify your",
+    "start": 1408,
+    "duration": 8
+  },
+  {
+    "text": "users problems. The second type is product demos like here's my morning routine with glow. Here you just want to show your apps features. For me it will",
+    "start": 1416,
+    "duration": 8
+  },
+  {
+    "text": "be widgets on the home screen, opening the app and swiping through codes.",
+    "start": 1424,
+    "duration": 3
+  },
+  {
+    "text": "People love seeing apps in action. The third and last one is results or transformation. Like I used this app for 3 weeks. Here's what's changed. It's",
+    "start": 1427,
+    "duration": 8
+  },
+  {
+    "text": "before and after vibes but targeted for your niche. The plan for the next few days is actually pretty simple but really exhausting. Just create 10 to 20",
+    "start": 1435,
+    "duration": 8
+  },
+  {
+    "text": "pieces of content and post two to three per day. I just want to see what hits and then just iterate and create more content of that kind. It's a numbers",
+    "start": 1443,
+    "duration": 8
+  },
+  {
+    "text": "game. Most will flop for sure, but we only need one to pop off. I'm also setting up a link tree. That's the link in bio tool everyone uses. One link that",
+    "start": 1451,
+    "duration": 9
+  },
+  {
+    "text": "leads to the app store also shows everything. Plus, it tracks clicks so I know exactly where the traffic comes from. Quick Reddit update. I'm still",
+    "start": 1460,
+    "duration": 8
+  },
+  {
+    "text": "posting every day on one or two subreddits. And yesterday, I posted on the expo subreddit and the team actually reached out. They want me to write a",
+    "start": 1468,
+    "duration": 7
+  },
+  {
+    "text": "blog post about the whole process and that's freaking sick. As an expo developer, to be able to write a blog post on their own websites feels",
+    "start": 1475,
+    "duration": 9
+  },
+  {
+    "text": "amazing. I'm also getting emails and DMs from users about what they like, what features they like to see added, and how they're using the app. This engagement",
+    "start": 1484,
+    "duration": 8
+  },
+  {
+    "text": "is so valuable for truly understanding how to help them the most. This is the grind phase. No more coding unless something's broken. Just creating",
+    "start": 1492,
+    "duration": 8
+  },
+  {
+    "text": "content, content, and more content. The app works and people like it when they find it. Now, we need to be sure that they will find it. It's day 22 and I've",
+    "start": 1500,
+    "duration": 8
+  },
+  {
+    "text": "posted about 15 videos on my Tik Tok account and only two broke the 2,000 views. And that converted to exactly two",
+    "start": 1508,
+    "duration": 8
+  },
+  {
+    "text": "trial signups and they both canled immediately. I'll keep posting because you never know what might randomly blow up. But it's time to prepare plan B.",
+    "start": 1516,
+    "duration": 8
+  },
+  {
+    "text": "Paid ads. Right now, when someone downloads the app from Tik Tok, I have no idea where it came from. But Tik Tok needs to know, okay, this guy came from",
+    "start": 1524,
+    "duration": 9
+  },
+  {
+    "text": "this ad or this one to really optimize the ad. So, I'm installing the Tik Tok events SDK, adding tracking codes, and making sure it fires when someone",
+    "start": 1533,
+    "duration": 8
+  },
+  {
+    "text": "installs the app, opens the app, and starts a trial. While updating the code, I'm adding the most requested feature, dark mode. I got at least 20 messages",
+    "start": 1541,
+    "duration": 9
+  },
+  {
+    "text": "asking for it, and glow looks even cuter on dark backgrounds. That part took ages, like literally six or seven hours",
+    "start": 1550,
+    "duration": 8
+  },
+  {
+    "text": "of coding because it was so hard. Let me show you what happened. When you create a campaign in the Tik Tok ads manager, you can select app promotion and app",
+    "start": 1558,
+    "duration": 8
+  },
+  {
+    "text": "install. So, Tik Tok will optimize the campaign to gather the most app installs per dollar spent. You have three choices. The first one is to connect to",
+    "start": 1566,
+    "duration": 7
+  },
+  {
+    "text": "a mobile measurement partner, which is super expensive, like a few cents per app installed, which is way too expensive for me. or you can select I",
+    "start": 1573,
+    "duration": 9
+  },
+  {
+    "text": "don't use a mobile measurement partner service but this won't really work because Tik Tok won't have enough data or just data at all to optimize the",
+    "start": 1582,
+    "duration": 8
+  },
+  {
+    "text": "campaign. The last choice is to use Tik Tok events SDK which is not supported by React Native or Expo. So I had to build",
+    "start": 1590,
+    "duration": 7
+  },
+  {
+    "text": "my own library with native code on top of a broken library which was super exhausting but it finally works. I'm submitting the new app version to Apple.",
+    "start": 1597,
+    "duration": 9
+  },
+  {
+    "text": "The update includes Tik Tok attribution tracking, dark mode, and a clearer onboarding. So, everything should be set up. I'll keep posting on Tik Tok while",
+    "start": 1606,
+    "duration": 8
+  },
+  {
+    "text": "waiting for Apple team to review the app. And in the next few days, I'll show you exactly how to set up a Tik Tok ad campaign. Everything from the video to",
+    "start": 1614,
+    "duration": 8
+  },
+  {
+    "text": "the different settings. It's day 23 and the app is already accepted by Apple. It went so quick. We will now create the campaign on the Tik Tok ads manager. The",
+    "start": 1622,
+    "duration": 9
+  },
+  {
+    "text": "first thing is to explain to Tik Tok why do you want to spend money on ads? Easy to get views, to get interactions, to get sales. For us, it's app install. So, we will switch to the full version.",
+    "start": 1631,
+    "duration": 11
+  },
+  {
+    "text": "Confirm. And there we can see app promotion and we'll select smart campaign. Tik Tok will target by itself the best audience. We won't have to set",
+    "start": 1642,
+    "duration": 9
+  },
+  {
+    "text": "up anything. Then iOS 14 dedicated campaign. We want to only target iOS users because our app is only on iOS",
+    "start": 1651,
+    "duration": 8
+  },
+  {
+    "text": "app. And let's select the app we created yesterday. So by default the goal will be click but we don't want click we want",
+    "start": 1659,
+    "duration": 7
+  },
+  {
+    "text": "install. Then the budget. So how much money do you want to spend per day. At the beginning of this challenge I told",
+    "start": 1666,
+    "duration": 6
+  },
+  {
+    "text": "that we will use in total $200 from my money. Daily spend should be at least",
+    "start": 1672,
+    "duration": 7
+  },
+  {
+    "text": "$50 per day. Here it's in euros. So a bit less like 45 per day. But because we have so low budget I'll only use",
+    "start": 1679,
+    "duration": 8
+  },
+  {
+    "text": "something like 25 to30. Then the schedule. We won't touch anything because this campaign is a test campaign. It will run for 3 days to see",
+    "start": 1687,
+    "duration": 9
+  },
+  {
+    "text": "which creative is the best. And then we will put all the remaining money on the the last creative. Then there is the audience targeting. So which country do",
+    "start": 1696,
+    "duration": 9
+  },
+  {
+    "text": "you want to target? In my case, it will be Nordic countries. So I'll add three or four of them. Then there is the",
+    "start": 1705,
+    "duration": 7
+  },
+  {
+    "text": "minimum age. I won't touch this, but you can select 18 or 25 years old. I would",
+    "start": 1712,
+    "duration": 7
+  },
+  {
+    "text": "say that 25 years old should be better, but I'm not really sure. So, I will I will leave 18. We won't touch anything",
+    "start": 1719,
+    "duration": 7
+  },
+  {
+    "text": "on placement. And then the best part, add generation. That's here that we can add our creatives. I will simply just add video or image and use Tik Tok post.",
+    "start": 1726,
+    "duration": 11
+  },
+  {
+    "text": "So, the the post that I've made are now listed here and I can select like two of them. For instance, through those",
+    "start": 1737,
+    "duration": 7
+  },
+  {
+    "text": "creatives, I try to target different part of the app. So one will showcase for instance the the widget, one will showcase the notifications and so on. I",
+    "start": 1744,
+    "duration": 10
+  },
+  {
+    "text": "just forgot to mention one parameter which is languages. Just select your app language so that users you're targeting",
+    "start": 1754,
+    "duration": 7
+  },
+  {
+    "text": "will speak the language of your app. For me it will be just English. I'm quickly editing three new Tik Toks to have more samples for the campaign. Then back to",
+    "start": 1761,
+    "duration": 8
+  },
+  {
+    "text": "the Tik Tok dashboard to import the post I just made. I'm testing six different videos in this campaign. And finally we can click on publish. Hopefully, we will",
+    "start": 1769,
+    "duration": 9
+  },
+  {
+    "text": "make some conversion because with $100 of ads, we will get lots of traffic. So, fingers crossed and I'll keep you",
+    "start": 1778,
+    "duration": 6
+  },
+  {
+    "text": "updated if anything happen. Day 24. My ads got approved and run for one day.",
+    "start": 1784,
+    "duration": 6
+  },
+  {
+    "text": "But from the logs, I'm not sure I'm perfectly sending the Tik Tok payload for the attribution part. So, I'm posing the Tik Tok campaign and making a quick",
+    "start": 1790,
+    "duration": 7
+  },
+  {
+    "text": "update to patch it. Exactly like last time when I implemented that mode, this time I also implement a new feature and this will be themes. So, I changed a bit",
+    "start": 1797,
+    "duration": 9
+  },
+  {
+    "text": "the UI on the top left. You now have a premium button. If you click on it and you're not subscribed, the payw wall will open. I also changed the beat the",
+    "start": 1806,
+    "duration": 7
+  },
+  {
+    "text": "payw wall just to show what features you unlock when you pay. The new feature is on the bottom right. It's only a premium feature and you can select a new",
+    "start": 1813,
+    "duration": 8
+  },
+  {
+    "text": "background for your affirmations. Lots of users asked for it because the other affirmations app are doing the same. So, I just implemented it. And when approved",
+    "start": 1821,
+    "duration": 8
+  },
+  {
+    "text": "by Apple, I'll just resume the Tik Tok campaign for the last two days. Today is day 26, I guess. And I have two good",
+    "start": 1829,
+    "duration": 8
+  },
+  {
+    "text": "news, two really good news. First, I was scrolling on Reddit and I found this post about Apple ads. On the app store,",
+    "start": 1837,
+    "duration": 6
+  },
+  {
+    "text": "you can pay Apple to make an ad and have better ranking on some keywords. I read the post and I saw in a comments that",
+    "start": 1843,
+    "duration": 8
+  },
+  {
+    "text": "Apple gave $100 credits. So, I immediately created an account on Apple Ads. And a few minutes later, I received",
+    "start": 1851,
+    "duration": 8
+  },
+  {
+    "text": "this email. We've applied your $100 promo credit to your account. I've added a few trending keywords to hopefully rank on them, but it's free credit, so",
+    "start": 1859,
+    "duration": 9
+  },
+  {
+    "text": "we'll see what happened. The second good news is on Tik Tok ads. I've created a new account for this challenge. And I",
+    "start": 1868,
+    "duration": 6
+  },
+  {
+    "text": "saw this thing, get up to 6,000 USD as credit for new accounts. The offer is pretty simple. If you spend $200,",
+    "start": 1874,
+    "duration": 10
+  },
+  {
+    "text": "they'll give you $200 in ad credit. So, in total with Apple, we will have $300 of credits by only spending $200, which",
+    "start": 1884,
+    "duration": 8
+  },
+  {
+    "text": "is amazing. That's $500 in total. Really good news for today. It's day 31. I'm finally back in France. And today, I wanted to show you the Tik Tok ads",
+    "start": 1892,
+    "duration": 9
+  },
+  {
+    "text": "results because I have all the data. As you'll see, results are really bad, but you have to keep running your ads for at least 3 days because Tik Tok algorithm",
+    "start": 1901,
+    "duration": 8
+  },
+  {
+    "text": "works really well, but you have to give him time. If you cut it too early, it won't have time to really target the right audience and show your ad to the",
+    "start": 1909,
+    "duration": 9
+  },
+  {
+    "text": "right people. Here are the results. You can post the video if you want to check in details, but what matters is the budget. So, I spend €30 every day. I got",
+    "start": 1918,
+    "duration": 9
+  },
+  {
+    "text": "nearly 100 downloads per day. I have a trial to paid ratio really low, even 0%.",
+    "start": 1927,
+    "duration": 7
+  },
+  {
+    "text": "10 people started the trial, but nobody paid. And due to that really low conversion from trial to paid, our gross profit is really bad. We lost nearly",
+    "start": 1934,
+    "duration": 8
+  },
+  {
+    "text": "every money we spent nearly €60. So something like 55 and we spent €60 in total. That really low conversion is due",
+    "start": 1942,
+    "duration": 9
+  },
+  {
+    "text": "to the fact that people start a trial but then don't see the real value because they can sell their trial something like 2 or 3 minutes just after",
+    "start": 1951,
+    "duration": 9
+  },
+  {
+    "text": "starting it. And I'm not lying on the on boarding or during the pay wall. So I think they don't see the value. That's",
+    "start": 1960,
+    "duration": 7
+  },
+  {
+    "text": "why I want to change two things. During the onboarding, I'll ask more questions to really target the users and create a for you section in the app to recommend",
+    "start": 1967,
+    "duration": 9
+  },
+  {
+    "text": "some categories based on your answers during the onboarding. And I also create a tutorial. So when you finish the onboarding, you'll have a few screens",
+    "start": 1976,
+    "duration": 8
+  },
+  {
+    "text": "explaining how the app works and how to change categories and so on. [music]",
+    "start": 1984,
+    "duration": 13
+  },
+  {
+    "text": "I'm done cutting the new on boarding and the for you sections. So, I'll just show you how it looks. As before, you have different questions during the on",
+    "start": 1997,
+    "duration": 7
+  },
+  {
+    "text": "boarding. What's your name? How old are you? What's your gender? And so on. Then you'll have some more personal questions that I'll use to really target the user",
+    "start": 2004,
+    "duration": 9
+  },
+  {
+    "text": "and try to recommend the best categories that will match his mood or current situations. Finally, I finished the",
+    "start": 2013,
+    "duration": 7
+  },
+  {
+    "text": "onboarding. Now the tutorial starts. So, welcome to Glow. I'll show you around and help you get started. The goal of this tutorial is just to show the",
+    "start": 2020,
+    "duration": 8
+  },
+  {
+    "text": "category button and how it works. I made a bouncy animation to make the user tap on the category badge. As you can see, there is a new section called for you",
+    "start": 2028,
+    "duration": 9
+  },
+  {
+    "text": "which contains four categories. So, let's select growth. Don't forget to install the widgets. And that's all for him. And now the whole UI appears. So, that's how I actually onboard users.",
+    "start": 2037,
+    "duration": 11
+  },
+  {
+    "text": "Now, trying to explain the features at the top. I added a light goal because I want users on their first session to really use the app to understand",
+    "start": 2048,
+    "duration": 8
+  },
+  {
+    "text": "everything in it. It's really basic so you can understand everything in 1 minute. I submitted the app to app review preview 2 hours ago and it's",
+    "start": 2056,
+    "duration": 7
+  },
+  {
+    "text": "already accepted by Apple. It went really quick. So I resumed the Tik Tok campaigns. I mean I didn't resume it. I created a new one because I want to have",
+    "start": 2063,
+    "duration": 9
+  },
+  {
+    "text": "a new learning phase with that new app with a new onboarding and tutorial. So we will have to wait again for 3 days",
+    "start": 2072,
+    "duration": 7
+  },
+  {
+    "text": "with €30 daily budget. And this morning I also created this analytics dashboard with cloud code to keep track of the key",
+    "start": 2079,
+    "duration": 7
+  },
+  {
+    "text": "metrics like revenue per install download to try all. And if we check the detailed view we can see screen per screen during the onboarding where users",
+    "start": 2086,
+    "duration": 9
+  },
+  {
+    "text": "quit the app. So I really know which screen should be removed or kept. I'll keep you updated in a few days maybe when the Tik Tok ad campaign will have",
+    "start": 2095,
+    "duration": 8
+  },
+  {
+    "text": "enough learning to to be relevant. Today is day 32 and I was just thinking about what would happen if I translated all",
+    "start": 2103,
+    "duration": 8
+  },
+  {
+    "text": "the ads in native languages because for now all my ads and even the app is in English, but I'm targeting countries",
+    "start": 2111,
+    "duration": 7
+  },
+  {
+    "text": "that don't speak natively English. For instance, let's say Norway, they speak Norwegian. What would happen if the ad",
+    "start": 2118,
+    "duration": 7
+  },
+  {
+    "text": "was in Norwegian? And the second part of the question is what would happen if the app was translated to Norwegian? Would we have more conversion in app and",
+    "start": 2125,
+    "duration": 9
+  },
+  {
+    "text": "through the ad? We already spent half the budget during the test campaign and now we resumed it for 3 days. So it will be the other €100 left. But I really",
+    "start": 2134,
+    "duration": 8
+  },
+  {
+    "text": "want to test it. I received some direct messages through Reddit, some emails, and some comments on YouTube asking about specific parts of developing a",
+    "start": 2142,
+    "duration": 9
+  },
+  {
+    "text": "mobile app. And I thought about creating a discord somewhere where I could share some resources about the idea, how to validate it, the design, the",
+    "start": 2151,
+    "duration": 8
+  },
+  {
+    "text": "development, and even the marketing part exactly like this video. The goal is also to talk every day about your project, where you at, and how we could",
+    "start": 2159,
+    "duration": 8
+  },
+  {
+    "text": "help you. Maybe someone went through the exact same thing and could help you to debug, to create a better pay wall or even to create some better ads. There",
+    "start": 2167,
+    "duration": 9
+  },
+  {
+    "text": "will be a small on boarding with a few questions. Where are you in your app journey? So let's say currently building. Then what's your current M or",
+    "start": 2176,
+    "duration": 8
+  },
+  {
+    "text": "R status? So not launched yet. And what do you need the most help with? Let's say marketing and growth. And when you",
+    "start": 2184,
+    "duration": 7
+  },
+  {
+    "text": "arrive, it will give you different roles and people will be able to help you. And I've created different categories. So the getting started, the community one,",
+    "start": 2191,
+    "duration": 9
+  },
+  {
+    "text": "the road map where I'll explain everything step by step to launch your own mobile app. And then the journey",
+    "start": 2200,
+    "duration": 7
+  },
+  {
+    "text": "again step by step the ID the design the development the pay wall and monetization and the marketing and growth all the community will be able to",
+    "start": 2207,
+    "duration": 9
+  },
+  {
+    "text": "talk there and exchange the different tips the different news and we'll grow together. So if you want some help motivation and join a community just",
+    "start": 2216,
+    "duration": 8
+  },
+  {
+    "text": "join the discord and we will spend time together that's going to be pretty fun and we will learn a lot. I won't teach you how to make $1 million through your",
+    "start": 2224,
+    "duration": 8
+  },
+  {
+    "text": "app because I never did. The goal is just to share knowledge and help each other to build a few thousand per month app and just have fun through learning.",
+    "start": 2232,
+    "duration": 15
+  },
+  {
+    "text": "Today is the end of day 34 and I have a really nice news. We've made nearly $160 by spending only €30 on ads. I resumed",
+    "start": 2247,
+    "duration": 9
+  },
+  {
+    "text": "the campaign 3 days ago and I have only a 3 days free trial. So users converted today. The key learning is that trying",
+    "start": 2256,
+    "duration": 7
+  },
+  {
+    "text": "to improve your onboarding can have a huge impact on sales. Talking about ads, I've spent nearly all the budget. So, I spent €180,",
+    "start": 2263,
+    "duration": 9
+  },
+  {
+    "text": "6 days at €30 per day. And as I told you, there is a Tik Tok promotion that gave me €180 of free credits if I spent",
+    "start": 2272,
+    "duration": 9
+  },
+  {
+    "text": "180. They actually gave me 172, which is nearly 180. For the next 5 to 6 days, we",
+    "start": 2281,
+    "duration": 7
+  },
+  {
+    "text": "will only run on free credits for my ads, which will cost nothing and will be only profit. Talking about conversion,",
+    "start": 2288,
+    "duration": 7
+  },
+  {
+    "text": "here is my user journey funnel for the 21st. And I think I can improve it just a bit because right now only 76% of",
+    "start": 2295,
+    "duration": 8
+  },
+  {
+    "text": "people who installed the app completed the onboarding and that seems a bit low.",
+    "start": 2303,
+    "duration": 5
+  },
+  {
+    "text": "I want to make it 80 or 85%. That way we will have more payroll shown and then probably more conversion at the end. I",
+    "start": 2308,
+    "duration": 8
+  },
+  {
+    "text": "looked for tips online and I found this article on revenue website which just explains how to fix your funnel and from",
+    "start": 2316,
+    "duration": 8
+  },
+  {
+    "text": "this article there are two key things I want to implement to hopefully improve again the onboarding. The first thing is called commitment psychology and it's",
+    "start": 2324,
+    "duration": 8
+  },
+  {
+    "text": "used in apps like flow or jolingo and headway where they ask you to commit. So just like here, tap to commit.",
+    "start": 2332,
+    "duration": 8
+  },
+  {
+    "text": "Committing to goals boost motivation.",
+    "start": 2340,
+    "duration": 2
+  },
+  {
+    "text": "And apparently doing this just before showing the pay wall can improve dramatically the payroll conversion. So",
+    "start": 2342,
+    "duration": 7
+  },
+  {
+    "text": "I'll add that. And I've also seen on this screenshots at the bottom right there [snorts] that there is a",
+    "start": 2349,
+    "duration": 8
+  },
+  {
+    "text": "completion bar during the onboarding that I completely missed. In my onboarding, users don't really know where they're at and adding this can really improve it. At least I think so.",
+    "start": 2357,
+    "duration": 10
+  },
+  {
+    "text": "We will try that. I'll show you what I've implemented. So the first thing is the progress bar. You can now see at the top there is uh a progress bar that will",
+    "start": 2367,
+    "duration": 8
+  },
+  {
+    "text": "fill during the onboarding. A regular thing that everyone thinks about but I literally forgot to add it. And I think just that can really improve the",
+    "start": 2375,
+    "duration": 8
+  },
+  {
+    "text": "onboarding completion. We will see tomorrow after I submit this app to app review preview. Now the commitment part.",
+    "start": 2383,
+    "duration": 6
+  },
+  {
+    "text": "I literally copy pasted the example from revikat. So it looks like that. I author will use glow to feel more self-confident and if you hold your",
+    "start": 2389,
+    "duration": 9
+  },
+  {
+    "text": "finger the fingerprints behind will just feel and at the end it shows the pay wall. It's a three steps payroll. So",
+    "start": 2398,
+    "duration": 7
+  },
+  {
+    "text": "it's really important during the onboarding that you show only one information per screen. The first one is only explaining that we offer 3 days",
+    "start": 2405,
+    "duration": 9
+  },
+  {
+    "text": "free trial. The next one is there will be a reminder one day before and the next one what you will get by subscribing. It's really important to",
+    "start": 2414,
+    "duration": 9
+  },
+  {
+    "text": "explain to the user what you will get if you pay for it. And don't create one pay wall with all this information. Just create different screens. That's really",
+    "start": 2423,
+    "duration": 8
+  },
+  {
+    "text": "important because users won't read everything and they could miss an information. That's it for the on boarding. I build the app and send it to app review and tomorrow we will see if",
+    "start": 2431,
+    "duration": 9
+  },
+  {
+    "text": "the onboarding completion is just a bit better. Let me show you a quick tip. I was submitting my app to app store connect submitting my build to just add",
+    "start": 2440,
+    "duration": 8
+  },
+  {
+    "text": "it to the app store but I'm using ES submit and I'm only a free user so I'm under free TLQ which is really long",
+    "start": 2448,
+    "duration": 8
+  },
+  {
+    "text": "sometimes 1 hour sometimes even 2 hours I looked for an alternative and there is this app called transporter it's an app",
+    "start": 2456,
+    "duration": 8
+  },
+  {
+    "text": "from Apple you just open it and sign in with your Apple account take the build you made and drag and drop the file on",
+    "start": 2464,
+    "duration": 7
+  },
+  {
+    "text": "the transporter app you just have to click Click on the deliver button and this build will be sent to App Store Connect in something like 5 minutes. So",
+    "start": 2471,
+    "duration": 8
+  },
+  {
+    "text": "you just skip the whole EASQ which is way faster if you're only submitting to App Store and not Play Store. With the",
+    "start": 2479,
+    "duration": 8
+  },
+  {
+    "text": "end of day 35 and today we gained two new paying customers for a total of $80.",
+    "start": 2487,
+    "duration": 5
+  },
+  {
+    "text": "The new app version with the new onboarding got approved last night and it had a huge impact on on boarding completion because today we are at 83%",
+    "start": 2492,
+    "duration": 8
+  },
+  {
+    "text": "and yesterday we were at 74%. So hopefully this trend will continue in the next few days. Also today we got 10 premium purchases which means that 10",
+    "start": 2500,
+    "duration": 9
+  },
+  {
+    "text": "users started a free trial. That's pretty good that I spent only €180 in ad spense because it's approximately",
+    "start": 2509,
+    "duration": 7
+  },
+  {
+    "text": "$200. So that's going to be way better for me to just track everything in dollars. Today is day 36 and we made $164",
+    "start": 2516,
+    "duration": 9
+  },
+  {
+    "text": "of revenue. That's four new paying customers. Here is the user journey funnel for today and we can see that onboarding completion went down just a",
+    "start": 2525,
+    "duration": 8
+  },
+  {
+    "text": "bit. So I'll wait a few days to see if the trend continues or not. Talking about onboarding in the next few days I'm going to test lots of things. I'll",
+    "start": 2533,
+    "duration": 8
+  },
+  {
+    "text": "keep the ads running because it's driving really good traffic to the app, more than 200 downloads per day, but I think our stats are still a bit low. We",
+    "start": 2541,
+    "duration": 8
+  },
+  {
+    "text": "could increase onboarding completion but also really increase trial start rate which is still really low. I'll try different things to improve the",
+    "start": 2549,
+    "duration": 8
+  },
+  {
+    "text": "onboarding like different messages, different screen orders, different pay walls. And when the combination seems pretty good, we will just increase that",
+    "start": 2557,
+    "duration": 8
+  },
+  {
+    "text": "spend to drive more revenue. From now on, the formula is pretty simple. Just try to improve the onboarding to drive more conversion and then spend more on",
+    "start": 2565,
+    "duration": 9
+  },
+  {
+    "text": "Tik Tok ads to obviously make more revenue. To AB test my different pay walls, I'm using the experiments feature from Postto. I just created a new",
+    "start": 2574,
+    "duration": 8
+  },
+  {
+    "text": "experiment called onboarding. I created four variants which is no packed so I removed one specific screen the full on",
+    "start": 2582,
+    "duration": 7
+  },
+  {
+    "text": "boarding obviously one with a bit less questions and another one with less questions but at a different spot and then you have to specify what kind of",
+    "start": 2589,
+    "duration": 8
+  },
+  {
+    "text": "metrics do you want to track I set it up two metrics the onboarding completion rate and the onboarding conversion rate",
+    "start": 2597,
+    "duration": 7
+  },
+  {
+    "text": "that means that when a new users arrives on the app he will get a random variant for instance no packed we will measure",
+    "start": 2604,
+    "duration": 7
+  },
+  {
+    "text": "if he completes the on boarding and converts during the onboarding with a huge pool of users. We're going to have lots of results and we will be able to",
+    "start": 2611,
+    "duration": 9
+  },
+  {
+    "text": "measure which variant is the best and that's going to be the one that we will pick for production later. Day 46, long time no see, but it feels really good",
+    "start": 2620,
+    "duration": 8
+  },
+  {
+    "text": "because the last days were really interesting. I think my work starts to pay off. That's the part I love the most. You see some traction so it seems",
+    "start": 2628,
+    "duration": 9
+  },
+  {
+    "text": "it kind of work. You just test new things through AB test. Then you gather some data, some feedbacks and then",
+    "start": 2637,
+    "duration": 7
+  },
+  {
+    "text": "iterate on it. And that's the same cycle you have to repeat again and again. And really small changes like just swapping a few screens during onboarding can have",
+    "start": 2644,
+    "duration": 8
+  },
+  {
+    "text": "a huge impact on your trial start rate or just revenue. I didn't run any ads during 4 days because I waited Apple",
+    "start": 2652,
+    "duration": 7
+  },
+  {
+    "text": "review team to review the new app with the ABI test for the onboarding and it got pretty long because the app got rejected the first time. So I had to",
+    "start": 2659,
+    "duration": 7
+  },
+  {
+    "text": "submit it twice. During that time I had a few trial through organic conversions.",
+    "start": 2666,
+    "duration": 6
+  },
+  {
+    "text": "So one or two per day which is a really really good sign. Now let me show you how the ABI test looks like in post hog.",
+    "start": 2672,
+    "duration": 6
+  },
+  {
+    "text": "In a few days more than 300 people went through the onboarding and went through the ABI test. I had four variants. The",
+    "start": 2678,
+    "duration": 7
+  },
+  {
+    "text": "control which is the basic on boarding flow. One without a specific screen, one with less personal questions and one",
+    "start": 2685,
+    "duration": 8
+  },
+  {
+    "text": "without a few specific screens about personal plan. My primary metric was just onboarding completion and we can see that the notepad variant was really",
+    "start": 2693,
+    "duration": 9
+  },
+  {
+    "text": "better than the three other ones. And then if we look at onboarding conversion, so who started the trial through the onboarding process, we can",
+    "start": 2702,
+    "duration": 7
+  },
+  {
+    "text": "see that again the noact is really better. But the less personal, so when I removed a few questions about you like",
+    "start": 2709,
+    "duration": 8
+  },
+  {
+    "text": "how do you feel right now and so on drove no conversion. So just three screens removed drove no conversion. And",
+    "start": 2717,
+    "duration": 7
+  },
+  {
+    "text": "that's why you have to abbit because really small changes can change everything for your conversion and revenue. So this variance seems to be",
+    "start": 2724,
+    "duration": 8
+  },
+  {
+    "text": "the best one. This is my app store connect page and yesterday I received a very cool email. Let me show you in the",
+    "start": 2732,
+    "duration": 8
+  },
+  {
+    "text": "payments and financial reports. We got for the last month 800 more than 800 USD which is amazing. Quick clarification on",
+    "start": 2740,
+    "duration": 8
+  },
+  {
+    "text": "the challenge rules because I said that I only use $200 of my own money for Tik Tok ads and that's still true. I haven't spent a single dollar more than that.",
+    "start": 2748,
+    "duration": 10
+  },
+  {
+    "text": "But here the thing with app revenue, when someone buys a subscription, I don't actually get the money right away.",
+    "start": 2758,
+    "duration": 6
+  },
+  {
+    "text": "Apple it for 30 to 45 days before paying me out. So let's say I've made €50 from the app this week. This money exists and",
+    "start": 2764,
+    "duration": 9
+  },
+  {
+    "text": "it's mine, but I can't touch it yet. So, I'm just sitting there waiting while my ads could be running. What I did is basically I loan myself the money. I",
+    "start": 2773,
+    "duration": 8
+  },
+  {
+    "text": "fronted it from my own pocket temporarily knowing that it's coming back when Apple pays out. This cash flow problem is actually so common that Revenue Cat announced they are building",
+    "start": 2781,
+    "duration": 9
+  },
+  {
+    "text": "a feature to fix it. So, they would do exactly what I'm doing to myself, but with their own money, and they would take a percentage, obviously, like a tax",
+    "start": 2790,
+    "duration": 8
+  },
+  {
+    "text": "on the revenue you made, but they would give you the money instantly. Anyways, I just wanted to be transparent. Now, let me show you the revenue cat dashboard.",
+    "start": 2798,
+    "duration": 9
+  },
+  {
+    "text": "What it looks like. Currently, we have 22 active trials and 37 active subscriptions. Our M is only at $143,",
+    "start": 2807,
+    "duration": 9
+  },
+  {
+    "text": "but our revenue is nearly $1,500. I think I'm going to keep this challenge going until we hit $2,000 in profits,",
+    "start": 2816,
+    "duration": 8
+  },
+  {
+    "text": "not revenue, in one single month. I'm going to keep AB testing for at least one week because I want to ab test prices, pay walls, and finish the",
+    "start": 2824,
+    "duration": 8
+  },
+  {
+    "text": "onboarding test. But honestly, it's getting repetitive and I think the core lesson is done. From here, it's just scaling. So, doing the exact same thing,",
+    "start": 2832,
+    "duration": 8
+  },
+  {
+    "text": "but just with bigger numbers, bigger ad spends. So, bigger revenue and reinvest, reinvest, and reinvest. I'll show you how to make $2,000 of profit per month.",
+    "start": 2840,
+    "duration": 10
+  },
+  {
+    "text": "But continuing feels like more the same.",
+    "start": 2850,
+    "duration": 2
+  },
+  {
+    "text": "Let's get back to the interesting things. I'm going to show you my current pay wall, which is this one. It looks like that. And I just show you how your",
+    "start": 2852,
+    "duration": 8
+  },
+  {
+    "text": "free trial works. This one works pretty well from my statistics. And I've created a second variant, which is the",
+    "start": 2860,
+    "duration": 7
+  },
+  {
+    "text": "claim variant. It's really similar, but uh the the box here changed. And I just copied this one from this video from",
+    "start": 2867,
+    "duration": 9
+  },
+  {
+    "text": "Superwool. Superwool is exactly like Revenue Cat, but they have a really cool podcast where they show everything about",
+    "start": 2876,
+    "duration": 7
+  },
+  {
+    "text": "apps and interview different people. And I copied this pay wall. Let me show you how it looks because I thought it looked really nice and could really fit our",
+    "start": 2883,
+    "duration": 9
+  },
+  {
+    "text": "onboarding. I'm going to AB test the P too. And to AB test with revenue cat, you just go to the experiments tab.",
+    "start": 2892,
+    "duration": 8
+  },
+  {
+    "text": "Create a new experiment. So you can name it. Then select the experiment type.",
+    "start": 2900,
+    "duration": 5
+  },
+  {
+    "text": "This one is going to be a payroll design. You choose the primary metric which is initial conversion rate.",
+    "start": 2905,
+    "duration": 6
+  },
+  {
+    "text": "Enrollment criteria everyone. And then you select the two variants you want to abbit test and revenue cat will adjust",
+    "start": 2911,
+    "duration": 7
+  },
+  {
+    "text": "exactly like post hog send different pay walls to different users and measure the impact. This morning I discovered a new Tik Tok ads feature. I just wanted to",
+    "start": 2918,
+    "duration": 8
+  },
+  {
+    "text": "show you I've made a basic script which just analyze the trial repetition on every day. It looks like that. So I",
+    "start": 2926,
+    "duration": 8
+  },
+  {
+    "text": "store all my revenue cat data on my computer and then I can see the different trial distribution by hour",
+    "start": 2934,
+    "duration": 7
+  },
+  {
+    "text": "with my current time zone and that way I can see when I'm converting the most and knowing that when you go on Tik Tok ads",
+    "start": 2941,
+    "duration": 8
+  },
+  {
+    "text": "on the budget and schedule part you can go to more option and select specific time of the day I've selected the best",
+    "start": 2949,
+    "duration": 8
+  },
+  {
+    "text": "time for me and that way my ads are only running on those times which should maximize the conversion. That's a quick tip I found that I'm not really sure if",
+    "start": 2957,
+    "duration": 9
+  },
+  {
+    "text": "that works, but I thought that was pretty smart to test. And the last thing I want to show you, which is Apple ads, I don't know what I did wrong, but it's",
+    "start": 2966,
+    "duration": 8
+  },
+  {
+    "text": "not working and it's not spending any money. I've tried different CPT bid and I think I just have to wait. Maybe my",
+    "start": 2974,
+    "duration": 7
+  },
+  {
+    "text": "keywords aren't very smart. I don't know. But I got only four downloads for now. This is not working. I mean, that",
+    "start": 2981,
+    "duration": 8
+  },
+  {
+    "text": "was free money, so we don't care. But yeah, that's not the best strategy I ever tried. That's it for today. I showed you lots of things. I'm going to",
+    "start": 2989,
+    "duration": 9
+  },
+  {
+    "text": "keep the ads running and I really want to to just reach the $2,000 of profits for the last 28 days. I'm going to keep updating you and show you how it goes.",
+    "start": 2998,
+    "duration": 11
+  },
+  {
+    "text": "Hey, so today is day, let me check, 49.",
+    "start": 3009,
+    "duration": 3
+  },
+  {
+    "text": "And I wanted to change a bit because in the last few days I worked a lot for school. That's soon the Christmas holidays. and I have lots of homework",
+    "start": 3012,
+    "duration": 8
+  },
+  {
+    "text": "about my internship and some papers to do. So I wanted to dedicate a few hours today to ship a new feature. The feature is pretty basic. It's called practice",
+    "start": 3020,
+    "duration": 9
+  },
+  {
+    "text": "and you want to have some voice reading some affirmations for you in a story like UI. That's pretty simple. Let's go coding. To create this feature, I'm",
+    "start": 3029,
+    "duration": 8
+  },
+  {
+    "text": "going to use a model called a texttospech model because I want to give some AI model, some text like the affirmation text, and I'm going to have",
+    "start": 3037,
+    "duration": 8
+  },
+  {
+    "text": "back some audio file containing a robot just reading the text I gave him. Every day when you open the app, I'm going to",
+    "start": 3045,
+    "duration": 7
+  },
+  {
+    "text": "download the last audio files from Superbase that I generated with the Gemini API. I was submitting my app to app review and I wanted to show you one",
+    "start": 3052,
+    "duration": 9
+  },
+  {
+    "text": "small setting that I changed a few days ago on app store connect that literally made me some money. So when you go in",
+    "start": 3061,
+    "duration": 7
+  },
+  {
+    "text": "subscriptions you have the billing grace period and actually this was switched off. I made it to 3 days. when there is a billing problem like the credit card",
+    "start": 3068,
+    "duration": 9
+  },
+  {
+    "text": "didn't work or any any kind of problem, Apple will just try again to charge the credit card in 3 days and during that",
+    "start": 3077,
+    "duration": 7
+  },
+  {
+    "text": "time the customer just keep the premium or free trial and that's that's just how it works. So when sometimes the billing",
+    "start": 3084,
+    "duration": 8
+  },
+  {
+    "text": "isn't working for whatever reason, it just tries to charge again one day after and another day after. Just switching",
+    "start": 3092,
+    "duration": 7
+  },
+  {
+    "text": "this on made me three or four new subscriptions, which is amazing because I did nothing more. It just tried to charge again when there was some error.",
+    "start": 3099,
+    "duration": 9
+  },
+  {
+    "text": "Also, I changed the name to be even more explicit. So, now it's glow daily affirmations and nothing more. Talking about keywords, let me show you how",
+    "start": 3108,
+    "duration": 9
+  },
+  {
+    "text": "Astro looks like currently. My rankings are getting better every day, but I'm still not perfect at all. And in some countries like Denmark, I'm pretty good.",
+    "start": 3117,
+    "duration": 11
+  },
+  {
+    "text": "That's why I have some natural downloads every day because my rankings are getting better every day. I also ended the onboarding ABI test on Post Hog and",
+    "start": 3128,
+    "duration": 9
+  },
+  {
+    "text": "that's the no pack version that got the most conversions. So that's the one that I kept on my onboarding. For instance,",
+    "start": 3137,
+    "duration": 7
+  },
+  {
+    "text": "yesterday we got 136 downloads and 17 free trials started, which is pretty good. That means that 12.5%",
+    "start": 3144,
+    "duration": 9
+  },
+  {
+    "text": "of users that installed the app started a trial. And currently today, we only had 29 downloads, but we have six new",
+    "start": 3153,
+    "duration": 8
+  },
+  {
+    "text": "trials started, which is a 20.6% conversion rate from all the people who downloaded the app, which is even",
+    "start": 3161,
+    "duration": 7
+  },
+  {
+    "text": "better. The onboarding looks pretty good. I'm really happy with those results. And I'm just going to keep updating and trying to improve it even",
+    "start": 3168,
+    "duration": 7
+  },
+  {
+    "text": "more until the Christmas holidays. I'm submitting the new app to app review preview and I really hope this new feature will drive even more trials.",
+    "start": 3175,
+    "duration": 9
+  },
+  {
+    "text": "We're going to see. I'll keep you updated obviously. Today is day 54 and we've made three conversions so far. So",
+    "start": 3184,
+    "duration": 7
+  },
+  {
+    "text": "that's more than $120 for one single day and yesterday was my best day so far.",
+    "start": 3191,
+    "duration": 6
+  },
+  {
+    "text": "I've made seven conversion in one single day which is just impressive actually. And that's more than $278.",
+    "start": 3197,
+    "duration": 9
+  },
+  {
+    "text": "I don't know if you remember but a few weeks ago when I tried organic marketing I've made different post on Reddit and",
+    "start": 3206,
+    "duration": 6
+  },
+  {
+    "text": "one on the expo subreddit and I've had the expo team commenting and just said oh you could wrote an article about the",
+    "start": 3212,
+    "duration": 8
+  },
+  {
+    "text": "widgets that could be really interesting and guess what yesterday really late at night in France the article went out so",
+    "start": 3220,
+    "duration": 8
+  },
+  {
+    "text": "I have my own article on the expo blog which is crazy again I just talk about how I implemented widget. It's pretty basic article, but still really cool.",
+    "start": 3228,
+    "duration": 12
+  },
+  {
+    "text": "And the expo team was so cool, they even sent me a free t-shirt and obviously I asked for an internship. We never know.",
+    "start": 3240,
+    "duration": 7
+  },
+  {
+    "text": "I've also started the experiment so to test different payroll variants. Here is how it looks so far. The B variant is",
+    "start": 3247,
+    "duration": 7
+  },
+  {
+    "text": "apparently the best one so far. I'm going to wait again uh more than 50 conversion per payroll to know which one",
+    "start": 3254,
+    "duration": 8
+  },
+  {
+    "text": "is the best. Apparently, that's what Revenue Cat recommends. Also, here is the current dashboard. So, our current stats revenue nearly $2,100.",
+    "start": 3262,
+    "duration": 10
+  },
+  {
+    "text": "Looking pretty good. And talking about AB test, I also learned a few days ago that you could AB test your app store",
+    "start": 3272,
+    "duration": 7
+  },
+  {
+    "text": "front page. So, that's on App Store Connect on product page optimization and you can create a test. I'd like to only",
+    "start": 3279,
+    "duration": 7
+  },
+  {
+    "text": "test the app icon. Apparently, it can have a huge impact. So, let's see. I've made uh three four new variants. I'm",
+    "start": 3286,
+    "duration": 9
+  },
+  {
+    "text": "just going to create the test. I mean, I'm not sure about that one, but you know what? Let's test tomorrow. I'd like",
+    "start": 3295,
+    "duration": 8
+  },
+  {
+    "text": "to show you the different Tik Toks videos that I've made so you can see what worked and what didn't. Day 55. So,",
+    "start": 3303,
+    "duration": 8
+  },
+  {
+    "text": "first thing first, the revenue cat dashboard. We have 39 active trials, 61 active subscriptions, and 2400 revenue",
+    "start": 3311,
+    "duration": 9
+  },
+  {
+    "text": "in the last 28 days. And today I wanted to show you the different ads that I run and which one worked the best. Let me",
+    "start": 3320,
+    "duration": 7
+  },
+  {
+    "text": "show you my Tik Tok. So I tried lots of formats, really lots of them. The one that worked the best in terms of cost",
+    "start": 3327,
+    "duration": 7
+  },
+  {
+    "text": "per click. So, the one that cost me the less to have one download was this one at less than 10 cents per download, which is crazy good. It looks like that.",
+    "start": 3334,
+    "duration": 11
+  },
+  {
+    "text": "There is a rhythmic music and a default iOS wallpaper with the Earth and the sun moving around it depending on the time",
+    "start": 3345,
+    "duration": 8
+  },
+  {
+    "text": "of the day. This one worked really well, too. I just took a video from YouTube and I did the exact same thing with the",
+    "start": 3353,
+    "duration": 7
+  },
+  {
+    "text": "earth uh just after it with another trendy music. And the last format which worked also pretty well was this one. I",
+    "start": 3360,
+    "duration": 9
+  },
+  {
+    "text": "actually paid a girl $20 per video and she made three videos of 5 seconds. It worked really well because it's Tik Tok",
+    "start": 3369,
+    "duration": 8
+  },
+  {
+    "text": "native format like vertical screen and so on. I tried really lots of different formats. Even Pinterest videos like glow",
+    "start": 3377,
+    "duration": 8
+  },
+  {
+    "text": "up in one month. These formats work crazy well. Like the cost per click is freaking low, but I couldn't get",
+    "start": 3385,
+    "duration": 8
+  },
+  {
+    "text": "downloads after the click. So my app isn't what people were waiting for after clicking on it. But if you have a glow",
+    "start": 3393,
+    "duration": 9
+  },
+  {
+    "text": "up app, just try this format. That's freaking amazing. It works so well. I tried different type of Pinterest glow",
+    "start": 3402,
+    "duration": 7
+  },
+  {
+    "text": "up things and all of them worked really well with a very low cost per click. So try it by yourself if you have an app",
+    "start": 3409,
+    "duration": 8
+  },
+  {
+    "text": "matching that kind of format. Tomorrow I'll make different videos to just show you step by step exactly how to set up",
+    "start": 3417,
+    "duration": 8
+  },
+  {
+    "text": "the subscriptions, how to set up App Store Connect dashboard and revenue and everything. The different setups can be",
+    "start": 3425,
+    "duration": 7
+  },
+  {
+    "text": "really tricky sometimes. So that's why I'm really happy with what I'm building because I'm sure it will help you and I think I'm going to create a new app from",
+    "start": 3432,
+    "duration": 8
+  },
+  {
+    "text": "scratch especially for the Discord because I want to build with you. So we will be all together starting from",
+    "start": 3440,
+    "duration": 6
+  },
+  {
+    "text": "scratch or from different steps. I think that can be really interesting. I'm really hyped by all this and start again a new app with all the community. That's",
+    "start": 3446,
+    "duration": 9
+  },
+  {
+    "text": "going to be pretty sick. I bought the AppSprint domain name and in a few days I'll create a very basic landing page for all of that to look pretty clean.",
+    "start": 3455,
+    "duration": 10
+  },
+  {
+    "text": "Day 56. Let's start with Revenue Cat.",
+    "start": 3465,
+    "duration": 3
+  },
+  {
+    "text": "Oh, maybe just Tik Tok ads. I had this new coupon like €100 for free again. I",
+    "start": 3468,
+    "duration": 8
+  },
+  {
+    "text": "think Tik Tok ads really wants to keep their customers. So they offer you lots of free ad credits at the beginning and",
+    "start": 3476,
+    "duration": 7
+  },
+  {
+    "text": "then when you start spending they stop to give you free ad credits. But we add again €100 of free ad credits which is",
+    "start": 3483,
+    "duration": 9
+  },
+  {
+    "text": "approximately something like $115. Crazy good. Again we won't spend that much on ads. I mean we used lots of credits but",
+    "start": 3492,
+    "duration": 9
+  },
+  {
+    "text": "it wasn't that expensive. Then for the revenue cat part here is the current",
+    "start": 3501,
+    "duration": 6
+  },
+  {
+    "text": "dashboard. So, we are at 46 trials, 66 active subscriptions, and the revenue is",
+    "start": 3507,
+    "duration": 8
+  },
+  {
+    "text": "nearly 2600. Uh, today I also filmed some part of the course. So, I filmed",
+    "start": 3515,
+    "duration": 8
+  },
+  {
+    "text": "this one um about how to set up your Revenue Cat dashboard, how to set up your App Store Connect dashboard, how to",
+    "start": 3523,
+    "duration": 8
+  },
+  {
+    "text": "link them because it might be quite challenging. So, I'm uploading all of that to YouTube to the Discord for you",
+    "start": 3531,
+    "duration": 8
+  },
+  {
+    "text": "to have access to it. So, yeah, pretty good day. The revenue is steady. Like every day we have between five and",
+    "start": 3539,
+    "duration": 8
+  },
+  {
+    "text": "seven, eight conversion, which is amazing. We have a really really good uh download to trial conversion. Let me",
+    "start": 3547,
+    "duration": 8
+  },
+  {
+    "text": "show you. Today we had 50 downloads, 50 on boarding completed. Amazing. and",
+    "start": 3555,
+    "duration": 7
+  },
+  {
+    "text": "eight conversion eight trial started. So that means that we have a 16% conversion",
+    "start": 3562,
+    "duration": 8
+  },
+  {
+    "text": "from download to trial which is again really nice. I think we might have the the sweet spot. The onboarding is pretty good. The payroll is pretty good.",
+    "start": 3570,
+    "duration": 10
+  },
+  {
+    "text": "Everything Yeah. Yeah. Everything seems to work. Today is day 57, and that might be our last day together because I think",
+    "start": 3580,
+    "duration": 7
+  },
+  {
+    "text": "we hit our threshold of $2,000 of profit. Right now, we are at $2,800 of revenue in the last 28 days. And I think",
+    "start": 3587,
+    "duration": 10
+  },
+  {
+    "text": "it's a bit more than the $2,000 of profit. So, let me create a notion and show you all the different stats, our",
+    "start": 3597,
+    "duration": 8
+  },
+  {
+    "text": "current conversion rate, our current trial rates, and everything, so you'll know in details where we at. I've made",
+    "start": 3605,
+    "duration": 7
+  },
+  {
+    "text": "three lines. The green one is the profit. The blue one the revenue and the red one the ad spent. The revenue is",
+    "start": 3612,
+    "duration": 7
+  },
+  {
+    "text": "simply the money that users paid. The profit is the revenue minus Apple cut which is 15% minus ad spent. So that's",
+    "start": 3619,
+    "duration": 9
+  },
+  {
+    "text": "actually the money left in my pocket at the end. We've made a really good profit because I had lots of free credits on Tik Tok ads which really helped us. To",
+    "start": 3628,
+    "duration": 9
+  },
+  {
+    "text": "recap the Tik Tok ads, I ran 20 days of ads at $35 per day. So that would have",
+    "start": 3637,
+    "duration": 7
+  },
+  {
+    "text": "been $700 of ad spent, but I had two coupons on the Tik Tok ads dashboard. So",
+    "start": 3644,
+    "duration": 7
+  },
+  {
+    "text": "two times they gave me free credits. The first time $210 and the second time $150.",
+    "start": 3651,
+    "duration": 7
+  },
+  {
+    "text": "So nearly half the ad spent was actually free credits from Tik Tok. And I also spent $60 for the three videos to pay",
+    "start": 3658,
+    "duration": 9
+  },
+  {
+    "text": "the girl on Tik Tok. And yeah, I've have my different videos. I think the best things to remember from this experiment is just only optimize your onboarding.",
+    "start": 3667,
+    "duration": 10
+  },
+  {
+    "text": "Try to spend nearly 90% of your time on the onboarding. Just try to improve every steps, every conversion during the",
+    "start": 3677,
+    "duration": 7
+  },
+  {
+    "text": "onboarding because that's where all the money is left. Like more than 80% of conversions are during the onboarding.",
+    "start": 3684,
+    "duration": 7
+  },
+  {
+    "text": "So work on that. Trust me, that's way more important that the app itself. That seems crazy, but that's the case. And",
+    "start": 3691,
+    "duration": 8
+  },
+  {
+    "text": "switch on the grace period. I mean, I had lots of money coming from that.",
+    "start": 3699,
+    "duration": 4
+  },
+  {
+    "text": "Nearly 10% of the revenue is coming from that. So, trust me, turn on that just grace period, you'll gain some money.",
+    "start": 3703,
+    "duration": 8
+  },
+  {
+    "text": "Now the interesting numbers my current download to trial rate is in average more than 14% and my trial to paid rate",
+    "start": 3711,
+    "duration": 8
+  },
+  {
+    "text": "is a bit more than 31% which is also pretty good. So that means that if I",
+    "start": 3719,
+    "duration": 7
+  },
+  {
+    "text": "have 100 downloads I will have 14 trials started and at the end for trial",
+    "start": 3726,
+    "duration": 6
+  },
+  {
+    "text": "conversion I'll earn $164 for 100 downloads. That means that for every download I earn $164.",
+    "start": 3732,
+    "duration": 10
+  },
+  {
+    "text": "I also wanted to show you my different reviews. I have 55 ratings in total with like good ones. I got premium for free",
+    "start": 3742,
+    "duration": 7
+  },
+  {
+    "text": "because on the Reddit campaigns I I offered those. But yeah, some some really really nice ratings. We are",
+    "start": 3749,
+    "duration": 7
+  },
+  {
+    "text": "currently at 4.7 out of five, which is quite good. So I'm happy with that. If you watched this video so far, I'm",
+    "start": 3756,
+    "duration": 8
+  },
+  {
+    "text": "pretty sure that you have an idea of any kind of project sitting in the back of your head. Maybe an app, maybe a website or something completely different like",
+    "start": 3764,
+    "duration": 9
+  },
+  {
+    "text": "creating a wooden table. It actually doesn't matter. And I know what you're thinking because I was there too. Like I",
+    "start": 3773,
+    "duration": 7
+  },
+  {
+    "text": "don't know enough. I'll start later. But that's not the right mindset. I've built things that nobody used. I've spent lot",
+    "start": 3780,
+    "duration": 8
+  },
+  {
+    "text": "of money on things that didn't work. I tried and failed a lot. But that's exactly how I learned. I didn't know",
+    "start": 3788,
+    "duration": 7
+  },
+  {
+    "text": "anything. I started something, learned in the process, failed, learned from that failure and again and again.",
+    "start": 3795,
+    "duration": 7
+  },
+  {
+    "text": "Learning by doing and failing is actually the best way of learning. And don't try to build anything just for the result. Like if you want to be rich or",
+    "start": 3802,
+    "duration": 10
+  },
+  {
+    "text": "create something, I don't know, revolutionary, don't work only for the result. Trust me, you have to enjoy the",
+    "start": 3812,
+    "duration": 6
+  },
+  {
+    "text": "whole process. Enjoy learning, enjoy failing because you'll spend lots of time just in the process and spend a",
+    "start": 3818,
+    "duration": 9
+  },
+  {
+    "text": "little little time at the end like at at the result. So if you want your life to be enjoyable, trust me, you have to",
+    "start": 3827,
+    "duration": 7
+  },
+  {
+    "text": "enjoy the process. Try to fall in love with learning because at the end, I truly think that that's the only way to make it sustainable and worth it. All",
+    "start": 3834,
+    "duration": 8
+  },
+  {
+    "text": "right, that's it. See you in the next one.",
+    "start": 3842,
+    "duration": 3
+  }
+]

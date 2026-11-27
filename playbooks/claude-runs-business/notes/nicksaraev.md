@@ -5,7 +5,7 @@ speaker: "Nick Saraev, chủ LeftClick (agency AI growth) và người bán kho�
 title: "Can Claude Run a $1M/Yr Business? I Tested It on Mine.."
 date: 2026-10-13
 url: https://www.youtube.com/watch?v=rvkjS3YoVio
-transcript: youtube-other/nicksaraev/2026-10-13_can-claude-run-a-1myr-business-i-tested-it-on-mine/transcript.md
+transcript: youtube/nicksaraev/2026-10-13_can-claude-run-a-1myr-business-i-tested-it-on-mine/transcript.md
 views: 107905
 duration: "07:30"
 kind: tutorial

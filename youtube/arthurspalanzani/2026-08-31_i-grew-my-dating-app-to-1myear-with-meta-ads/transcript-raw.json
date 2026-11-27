@@ -1,0 +1,512 @@
+[
+  {
+    "text": "a month after we launched the app, we started monetizing it. 2 days afterwards, so like on Monday, after the first weekend, we had already like a",
+    "start": 0,
+    "duration": 7
+  },
+  {
+    "text": "thousand in MR. How did we do it? I mean, just like any other dating app, we today's guest Gabrielle built BPM, [music] a dating app for sporty singles.",
+    "start": 7,
+    "duration": 9
+  },
+  {
+    "text": "That sounds simple, except dating apps are one of the hardest businesses [music] to build because without users, there's no product, and without a great product, there's no [music] users. Yet,",
+    "start": 16,
+    "duration": 9
+  },
+  {
+    "text": "in just 4 and 1/2 months, BPM reached 1 million euro AO run rate, launching only in France. By the end of this video,",
+    "start": 25,
+    "duration": 7
+  },
+  {
+    "text": "you'll learn the exact playbook behind how we solved the cold start problem for a dating app with zero users, how we turn sporty singles into a highquality",
+    "start": 32,
+    "duration": 9
+  },
+  {
+    "text": "dating community, and finally, how we scaled meta ads from €50 per day to per day and hit 1 million AO run rate in 4",
+    "start": 41,
+    "duration": 8
+  },
+  {
+    "text": "and 1/2 months. Every [music] week on this podcast, we talk about growing apps, but the hard part is knowing what to focus on next. So that's exactly why I'm building PostBack, a revenueled",
+    "start": 49,
+    "duration": 8
+  },
+  {
+    "text": "analytics [music] tool for your mobile app. Basically, you can track your app install, subscriptions, and proceeds day per [music] day. The goal is to understand where the traffic that is",
+    "start": 57,
+    "duration": 8
+  },
+  {
+    "text": "bringing money is coming from. So you can track your install locations [music] per city, region, country, or even device models, your current organic accounts performance, Apple ads and Tik",
+    "start": 65,
+    "duration": 9
+  },
+  {
+    "text": "Tok ads campaign performance. You can also [music] build funnels to see where your users are dropping off. This is for example my current onboarding funnel and",
+    "start": 74,
+    "duration": 8
+  },
+  {
+    "text": "finally you can see your users live around the globe. So this is postback.",
+    "start": 82,
+    "duration": 4
+  },
+  {
+    "text": "This will be the first link in the description. Hello Gabrielle, you launched BPM a mobile app that reached 1",
+    "start": 86,
+    "duration": 6
+  },
+  {
+    "text": "million AR run rate in 4.5 month crazy fast and in France only. And it's a dating app so completely different app",
+    "start": 92,
+    "duration": 9
+  },
+  {
+    "text": "that what we are used to on this podcast. How did this strategy start?",
+    "start": 101,
+    "duration": 3
+  },
+  {
+    "text": "Basically, um I started by doing a run club for singles in Paris. My project has always been to make this dating app",
+    "start": 104,
+    "duration": 8
+  },
+  {
+    "text": "for active singles, but I knew I wasn't going to have enough money to make a consumer app. I didn't have any community, so I was like, let's try to make a community first, then launched",
+    "start": 112,
+    "duration": 9
+  },
+  {
+    "text": "the app. That's why I built the Run Club. And the Run Club worked well. A lot of relationships actually started there. It was a nice first step into the",
+    "start": 121,
+    "duration": 8
+  },
+  {
+    "text": "dating business. So your app is a dating app which is really complex because uh as you told me in the first call your",
+    "start": 129,
+    "duration": 7
+  },
+  {
+    "text": "value is through the users. So if you do not have user your app has pretty much no value. So how did you do to avoid the empty app problem where you would just",
+    "start": 136,
+    "duration": 9
+  },
+  {
+    "text": "have a few users and it [music] would not be interesting for new users to come in because no one to find there.",
+    "start": 145,
+    "duration": 5
+  },
+  {
+    "text": "So in consumer apps I would um separate them into two categories. The one where the product is actually the product and another one with where the product is",
+    "start": 150,
+    "duration": 8
+  },
+  {
+    "text": "the users. So when you go on a calorie tracking app, the product is the product. It doesn't matter if there is a thousand other users or a million other users. You're between you and yourself.",
+    "start": 158,
+    "duration": 9
+  },
+  {
+    "text": "On a social app, whether it's B real, Bump, or BPM, the product is actually the users. If there is 10 users on the",
+    "start": 167,
+    "duration": 7
+  },
+  {
+    "text": "app or a million, it changes the whole thing. So basically, the run club helped a lot. Uh cuz I reached a community of like a,000 followers on Instagram. Our",
+    "start": 174,
+    "duration": 9
+  },
+  {
+    "text": "waiting list was around 4,000 people before the app was live. So when I launched the app, we used the waiting",
+    "start": 183,
+    "duration": 6
+  },
+  {
+    "text": "list. It made us maybe 500 installs over the f first weekend and afterwards we began to spend a bit on paid acquisition",
+    "start": 189,
+    "duration": 10
+  },
+  {
+    "text": "that like it was, you know, €20 or €50 per day. So it wasn't that much, but it was still something. We did a few tricks on the app uh as well to be able to have",
+    "start": 199,
+    "duration": 8
+  },
+  {
+    "text": "this sort of virtuous circle and not the vicious one where uh someone goes into the app, sees no one, deletes the app.",
+    "start": 207,
+    "duration": 7
+  },
+  {
+    "text": "All those social apps usually struggle a lot to like earn money because it's really really hard to monetize social",
+    "start": 214,
+    "duration": 7
+  },
+  {
+    "text": "apps. We can talk about for instance that struggled for a long long time before making money. You have the ads approach but in your app it would make",
+    "start": 221,
+    "duration": 9
+  },
+  {
+    "text": "no sense. How did you approach the monetization part of your app in a purely social category of apps? My",
+    "start": 230,
+    "duration": 7
+  },
+  {
+    "text": "personal opinion is quite biased but I would I don't believe in monetizing a social app. Like for me there is no",
+    "start": 237,
+    "duration": 7
+  },
+  {
+    "text": "other category apart from dating that can monetize users in the social app category. Uh in general for us uh we",
+    "start": 244,
+    "duration": 8
+  },
+  {
+    "text": "didn't have a lot of money. So I had like 50k at the beginning of the adventure and I couldn't afford to spend a lot of time and money without having any return on on investment or revenue.",
+    "start": 252,
+    "duration": 11
+  },
+  {
+    "text": "So a month after we launched the app, we started monetizing it on the 23rd of January. It was a Friday, two days",
+    "start": 263,
+    "duration": 7
+  },
+  {
+    "text": "afterwards. So like on Monday after the first weekend we had already like a,000 in MR which is fun. How did we do it? I mean just like any other dating app we",
+    "start": 270,
+    "duration": 9
+  },
+  {
+    "text": "have subscription. It's a premium app you can use it but you have limited features uh in the free tier but it's still uh usable. What did you put behind",
+    "start": 279,
+    "duration": 9
+  },
+  {
+    "text": "the pay wall first? And I guess if you put too many things behind it it will be very hard to convert. People would not find value quickly enough and they will",
+    "start": 288,
+    "duration": 8
+  },
+  {
+    "text": "just quit the app. So how did you iterate and what did you put behind the payroll? the two main drivers of a dating app in terms of subscriptions",
+    "start": 296,
+    "duration": 7
+  },
+  {
+    "text": "reasons like why does the user actually pay the subscription it's first to be able to send more likes and to be able",
+    "start": 303,
+    "duration": 7
+  },
+  {
+    "text": "to see who liked your profile. So that's our two main drivers of revenue and uh we put them be in in premium features.",
+    "start": 310,
+    "duration": 9
+  },
+  {
+    "text": "We have also a few extra pre premium features but it's not what's driving the most of of our revenue. In dating apps, the user quality matters a lot because",
+    "start": 319,
+    "duration": 9
+  },
+  {
+    "text": "again, as you told us a few minutes ago, the real value of your app is through your users. How do you control the users",
+    "start": 328,
+    "duration": 7
+  },
+  {
+    "text": "at the start? We wanted to make an app where the UX was nice where the profiles were all 100% verified and it was really",
+    "start": 335,
+    "duration": 7
+  },
+  {
+    "text": "important to us. You know, I think it makes the difference now. The work we had at the beginning was really important. So, we started doing everything by hand. Basically, we had",
+    "start": 342,
+    "duration": 8
+  },
+  {
+    "text": "our our back office on on our uh our computers and we saw like each profile that was coming in our our database. We",
+    "start": 350,
+    "duration": 7
+  },
+  {
+    "text": "would review it, see if it was a real profile like you and me or if it was a scammer, a fake profile, a profile with",
+    "start": 357,
+    "duration": 7
+  },
+  {
+    "text": "bad pictures that would damage the UX in general. It would go up to sometimes 500 profiles a day when we had 500 installs a day. It was becoming to be a bit",
+    "start": 364,
+    "duration": 9
+  },
+  {
+    "text": "painful and it took some time, but I knew it was very important for us. 90% is automatic now. We talked a bit about genders already, but when I created this",
+    "start": 373,
+    "duration": 8
+  },
+  {
+    "text": "interview, I was thinking a lot about it. How do you manage gender balance?",
+    "start": 381,
+    "duration": 4
+  },
+  {
+    "text": "Because I can see some ads performing very well for women for instance, and suddenly you have a peak of women landing on the app and you do not have",
+    "start": 385,
+    "duration": 7
+  },
+  {
+    "text": "enough males. So, how do you manage the balance between the two genders?",
+    "start": 392,
+    "duration": 4
+  },
+  {
+    "text": "So, they will never be not enough men in a dating app. That's not something possible. There will always be enough",
+    "start": 396,
+    "duration": 6
+  },
+  {
+    "text": "men. So basically the uh big uh stake is to get enough women on the app.",
+    "start": 402,
+    "duration": 6
+  },
+  {
+    "text": "Basically you want to have ratio of between 70 or 60% of men and 30 to 40%",
+    "start": 408,
+    "duration": 6
+  },
+  {
+    "text": "of women. Women are used to like less profiles than men. So they need more profiles to swipe than men need woman",
+    "start": 414,
+    "duration": 9
+  },
+  {
+    "text": "profiles to to swipe through. In terms of numbers, I think it's like a woman likes approximately 5% of the profiles that she sees and a man likes",
+    "start": 423,
+    "duration": 8
+  },
+  {
+    "text": "approximately 25% or 30% of the profiles that he sees. And the funny story behind the number of the woman is if you put",
+    "start": 431,
+    "duration": 7
+  },
+  {
+    "text": "100 profiles in front of the woman, she likes 5% of them. All right, let's say that in the 100 profiles, there is 50 very good-looking guys, 50 average guys,",
+    "start": 438,
+    "duration": 8
+  },
+  {
+    "text": "she will like 5%. If you switch the 50 average guys to 50 good-looking and you have 100% of good-looking men, 100 good-looking men, she will still only",
+    "start": 446,
+    "duration": 9
+  },
+  {
+    "text": "like 5% of the men cuz women are just used to those kind of way of liking on the dating apps. That's quite funny.",
+    "start": 455,
+    "duration": 7
+  },
+  {
+    "text": "You started meta ads with €50 per day as you told us and currently you're running at more than per day. What metrics told",
+    "start": 462,
+    "duration": 7
+  },
+  {
+    "text": "you to scale? Did you had like instant return on ad spend? That's quite good actually because you do not have trials.",
+    "start": 469,
+    "duration": 6
+  },
+  {
+    "text": "So you know exactly at the end of the day, okay, I spent that much, I earned that much. But how did it went? The the scaling phase of spending more and more",
+    "start": 475,
+    "duration": 7
+  },
+  {
+    "text": "on meta. Basically, how it went is we were at €50 per day in France. So we tried different stuff. I want to spend in a clean way. That's how I call it,",
+    "start": 482,
+    "duration": 9
+  },
+  {
+    "text": "the €50. If I'm satisfied with the €50 and high I what metrics I have with the €50, I'm going to stack another €50 on",
+    "start": 491,
+    "duration": 7
+  },
+  {
+    "text": "top of it and see how it goes at €100 per day. If I'm good at €100, I'm going to go to 300, then 500, then 700. And",
+    "start": 498,
+    "duration": 7
+  },
+  {
+    "text": "each time there there's something like a week, two weeks, 3 weeks before I'm sure that I'm spending correctly, that the creatives work well, that I have the",
+    "start": 505,
+    "duration": 9
+  },
+  {
+    "text": "creative system behind this spend to be able to to give enough to the algorithm.",
+    "start": 514,
+    "duration": 5
+  },
+  {
+    "text": "And whenever I think I'm good, I just increase the spend. And in terms of uh return on ad spend, yeah, we had a really good return on ad spend from the",
+    "start": 519,
+    "duration": 8
+  },
+  {
+    "text": "beginning. uh we had a 14 day payback uh in terms of net rorowas which was really good and that allowed us to scale quite",
+    "start": 527,
+    "duration": 8
+  },
+  {
+    "text": "fast and being able to go from 200 per day to per day in a matter of a couple of months like less than two months.",
+    "start": 535,
+    "duration": 8
+  },
+  {
+    "text": "That brings another question. What is for you the most important metric to track for on boarding? Is it time to first value as you said where men want",
+    "start": 543,
+    "duration": 7
+  },
+  {
+    "text": "to swipe as fast as possible or is it completion rate or is it conversion rates to start a trial? What do you attract the most?",
+    "start": 550,
+    "duration": 7
+  },
+  {
+    "text": "The important one for us is conversion cuz um we still are uh in terms on the bootstrap philosophy. If I uh spend €10",
+    "start": 557,
+    "duration": 8
+  },
+  {
+    "text": "to for instance get 10 users and there are three that turn inside the onboarding that's like €3 that I lost.",
+    "start": 565,
+    "duration": 6
+  },
+  {
+    "text": "All right. So I I do want to make the most out of my money. Yeah, we like the number of profiles is still the most important thing on the app. So we need",
+    "start": 571,
+    "duration": 9
+  },
+  {
+    "text": "to look at this conversion rate as maximum as possible. But you know we have a good run right now. I'm not really worried about it cuz when a user",
+    "start": 580,
+    "duration": 8
+  },
+  {
+    "text": "turns on the onboarding that means he doesn't have a lot of intent. That means he is not going to convert on the pay wall afterwards. That's for sure. That means he won't necessarily use the app.",
+    "start": 588,
+    "duration": 9
+  },
+  {
+    "text": "That means for us he might not be someone that practices sports. Maybe when he saw the sports screens he was like ah that's not for me. I don't do uh",
+    "start": 597,
+    "duration": 8
+  },
+  {
+    "text": "sports in general. So yeah it's both a natural filter the onboarding and something that you want to optimize to get enough profiles. It's quite a the",
+    "start": 605,
+    "duration": 7
+  },
+  {
+    "text": "tiny balance. Yeah. Talking about meta ads and how they work, you're probably optimizing. I'm even sure you're optimizing for an event. What kind of events do you optimize for for your ads?",
+    "start": 612,
+    "duration": 10
+  },
+  {
+    "text": "Did you try multiple ones? Do you optimize for the regular purchase or do you have onboarding like profile created or some other values you could have in a a dating app?",
+    "start": 622,
+    "duration": 8
+  },
+  {
+    "text": "At the beginning, I was doing the ads.",
+    "start": 630,
+    "duration": 2
+  },
+  {
+    "text": "So, the campaigns were all installs campaign. It's actually the worst that you could do cuz it's not the best users in terms of willingness to pay. At the",
+    "start": 632,
+    "duration": 8
+  },
+  {
+    "text": "beginning, it was only installs campaign. Then I moved to a deeper event in the funnel which is exactly what you said a profile created on the app. So",
+    "start": 640,
+    "duration": 8
+  },
+  {
+    "text": "when the users actually completes the onboarding we still do have installs campaign cuz sometimes the cost of a profile created from an installs",
+    "start": 648,
+    "duration": 8
+  },
+  {
+    "text": "campaign is better than the cost of a profile created on a campaign optimized for the this event. So we keep the the",
+    "start": 656,
+    "duration": 8
+  },
+  {
+    "text": "campaigns optimized for installs. We have campaigns optimized for profiles created and we have campaigns optimized for subscriptions of course so paying users.",
+    "start": 664,
+    "duration": 10
+  },
+  {
+    "text": "What worked best for you and even did you try both between images and videos?",
+    "start": 674,
+    "duration": 5
+  },
+  {
+    "text": "[music]",
+    "start": 679,
+    "duration": 0
+  },
+  {
+    "text": "I didn't do a single static ad since the beginning of BPM. Like I'm literally 100% on video. I always have this thing",
+    "start": 679,
+    "duration": 8
+  },
+  {
+    "text": "in the back of my head that tells me do static, do static, do static cuz I never tried it. But it's just I never did it.",
+    "start": 687,
+    "duration": 6
+  },
+  {
+    "text": "I have to do it. I have to implement new statics because it's you know it's a different mood for the user. Sometime he will see a static afterwards he will see",
+    "start": 693,
+    "duration": 8
+  },
+  {
+    "text": "a video he will be like all right that's like two times an ad or a post from BPM maybe I'll download it you know it plays",
+    "start": 701,
+    "duration": 6
+  },
+  {
+    "text": "in terms of branding of um getting people to know your app and I still didn't do it but I need to and I I really need to. And my final question, I",
+    "start": 707,
+    "duration": 9
+  },
+  {
+    "text": "ask that to every guest. For someone launching an app from zero, what would be your advice if they start from scratch? Do simple stuff, like really simple.",
+    "start": 716,
+    "duration": 8
+  },
+  {
+    "text": "Don't try to put everything into your app just because you can, just because tells you, oh, it would be nice to add this. No, build one feature only and",
+    "start": 724,
+    "duration": 8
+  },
+  {
+    "text": "stick to this. It's way better to make a very targeted app for something really specific instead of doing a broad app.",
+    "start": 732,
+    "duration": 7
+  },
+  {
+    "text": "So, do simple stuff. Test it quite fast like uh don't put too much time into the pixel perfect screen or having the best pay wall or stuff. So test fast.",
+    "start": 739,
+    "duration": 10
+  },
+  {
+    "text": "Perfect. Thank you so much Gabrielle for everything that you shared today.",
+    "start": 749,
+    "duration": 4
+  },
+  {
+    "text": "Thank you Arthur. That will create an amazing",
+    "start": 753,
+    "duration": 3
+  }
+]

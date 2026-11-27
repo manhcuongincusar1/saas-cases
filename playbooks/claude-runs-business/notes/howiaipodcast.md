@@ -5,7 +5,7 @@ speaker: "Grace Clarke (khách mời; AI educator, cựu marketing consultant) t
 title: "Claude runs my entire business"
 date: 2026-08-10
 url: https://www.youtube.com/watch?v=o_eg2TtXAO0
-transcript: youtube-other/howiaipodcast/2026-08-10_claude-runs-my-entire-business/transcript.md
+transcript: youtube/howiaipodcast/2026-08-10_claude-runs-my-entire-business/transcript.md
 views: 20817
 duration: "43:09"
 kind: interview

@@ -1,0 +1,87 @@
+{
+  "videoId": "VIjWSaddAAg",
+  "title": "Building the tool that makes YOUR app RANK",
+  "channel": "Arthur Spalanzani",
+  "channelHandle": "@arthurspalanzani",
+  "channelId": "UCNVltXzLgXHxy_ztIPeN4Iw",
+  "description": "Get more downloads + track Apple Ads ROAS: https://appsprint.app/mac\n\nRun ads that learn from paying users: https://appsprint.app/mac\n\nJoin the app founder community: https://appsprint.app/community\nBook a call with me 1-1: https://appsprint.app/work-together\n\nThe newsletter is where I write more of this:\nhttps://tap-and-swipe.com/?ref=yt-4\n\n---\n\nBe a guest on the podcast:\nhttps://tap-and-swipe.com/share\n\n---\n\nConnect with me:\nhttps://instagram.com/arthurspalanzani\nhttps://linkedin.com/in/arthur-spalanzani\nhttps://x.com/arthursbuilds\n\nLet's build.",
+  "duration": 1187,
+  "publishDate": "2026-03-30",
+  "viewCount": 12053,
+  "url": "https://www.youtube.com/watch?v=VIjWSaddAAg",
+  "coverImage": "imgs/cover.jpg",
+  "thumbnailUrl": "https://i.ytimg.com/vi/VIjWSaddAAg/maxresdefault.jpg",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "isGenerated": true
+  },
+  "transcriptSource": "YouTube transcript panel via Chrome (segments ~8s), SHA-256 verified",
+  "chapters": [
+    {
+      "title": "ASO tool update",
+      "start": 0,
+      "end": 44
+    },
+    {
+      "title": "ASO tool introduction",
+      "start": 44,
+      "end": 120
+    },
+    {
+      "title": "Self-hosting infrastructure",
+      "start": 120,
+      "end": 229
+    },
+    {
+      "title": "App deployment",
+      "start": 229,
+      "end": 305
+    },
+    {
+      "title": "Website SEO improvements",
+      "start": 305,
+      "end": 377
+    },
+    {
+      "title": "API monitoring",
+      "start": 377,
+      "end": 452
+    },
+    {
+      "title": "Customer support patch",
+      "start": 452,
+      "end": 523
+    },
+    {
+      "title": "Feature implementation",
+      "start": 523,
+      "end": 591
+    },
+    {
+      "title": "Competitor analysis",
+      "start": 591,
+      "end": 702
+    },
+    {
+      "title": "Map visualization feature",
+      "start": 702,
+      "end": 891
+    },
+    {
+      "title": "Similar app discovery",
+      "start": 891,
+      "end": 974
+    },
+    {
+      "title": "Community feedback",
+      "start": 974,
+      "end": 1036
+    },
+    {
+      "title": "Future development",
+      "start": 1036,
+      "end": 1187
+    }
+  ]
+}

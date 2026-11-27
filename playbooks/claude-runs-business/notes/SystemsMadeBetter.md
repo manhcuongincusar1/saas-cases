@@ -5,7 +5,7 @@ speaker: "Simon (Systems Made Better / Better Creating), Notion Ambassador, bán
 title: "The Claude + Notion System That Runs My Business"
 date: 2026-05-03
 url: https://www.youtube.com/watch?v=k06CtnONgWE
-transcript: youtube-other/SystemsMadeBetter/2026-05-03_the-claude-notion-system-that-runs-my-business/transcript.md
+transcript: youtube/SystemsMadeBetter/2026-05-03_the-claude-notion-system-that-runs-my-business/transcript.md
 views: 120912
 duration: "37:04"
 kind: product_walkthrough
