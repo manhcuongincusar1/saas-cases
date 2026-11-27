@@ -239,4 +239,4 @@ Xếp theo mức hợp với SaaS/app bán global và hướng organic. Mỗi wo
 
 - Chưa có video nào chiếu **số trước/sau** khi dùng Claude cho SEO hay content. Nếu cần bằng chứng mạnh hơn, nên tìm case study có chiếu GSC hay analytics, thay vì xem thêm video kiểu "Claude runs my business".
 - Chưa lấy, có thể đáng xem: khoá 4 giờ "1-Person Business with Claude" của Albert Olgaard (1,2M view), khoá 3 giờ của KJ Rainey, "1-Person Business with Claude in 30 Days" của Jordan Welch. Nội dung dài, phần lớn là tutorial nhập môn.
-- Cách lấy dữ liệu: `notes/_BRIEF.md` (brief cho subagent), `youtube-other/tools/grab.js` + `build.py` (lấy transcript qua Chrome).
+- Cách lấy dữ liệu: `notes/_BRIEF.md` (brief cho subagent), `youtube/tools/grab.js` + `build.py` (lấy transcript qua Chrome).

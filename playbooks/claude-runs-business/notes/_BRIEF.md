@@ -13,7 +13,7 @@ Mục tiêu cuối: một playbook để **một solo founder (ở VN, làm remo
 - Ghi file bằng tool Write. Không dùng heredoc, không `rm`, không lệnh Bash dài. Không tạo subagent.
 
 ## Định dạng file note
-Đường dẫn: `/Users/nguyencuong/Desktop/SAAS/playbooks/claude-runs-business/notes/<handle>.md` (handle = tên thư mục kênh trong youtube-other, ví dụ `nicksaraev.md`).
+Đường dẫn: `/Users/nguyencuong/Desktop/SAAS/playbooks/claude-runs-business/notes/<handle>.md` (handle = tên thư mục kênh trong youtube, ví dụ `nicksaraev.md`).
 
 ```markdown
 ---
